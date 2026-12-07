@@ -162,6 +162,5 @@ E-E-A-T 本身不是一個單一的排名因素，而是用來說明內容經驗
 ## 延伸閱讀
 
 * [SEO 自學怎麼開始？先理解 Google 原理，再從用戶搜尋需求開始](/blog/seo-self-study-guide/)
-* [免費 SEO 工具推薦：GSC、GA4 搭配 AI，先把網站看懂](/blog/free-seo-tools/)
 * [SEO 內部連結怎麼做？用主題集群把網站權重集中到核心頁面](/blog/seo-internal-links/)
 * [SEO 與網站經營主題總覽](/topics/marketing-brand/?sub=content-seo)

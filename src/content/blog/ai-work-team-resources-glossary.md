@@ -64,5 +64,5 @@ sources:
 
 - [AI 工作流程與工具主題總覽](/topics/work-ai/)
 - [職場 AI Prompt 指令範本庫：研究、寫作、會議與客服可直接複製](/blog/ai-work-team-resources-prompts/)
-- [AI 工作流程模板下載：13 組可直接複製的提示詞](/blog/ai-work-team-resources-templates/)
+- [AI 工作流程模板下載：12 組可直接複製的提示詞](/blog/ai-work-team-resources-templates/)
 - [AI 生成內容如何查證？資料安全、內容檢查與結果驗證](/blog/ai-output-quality-check/)
