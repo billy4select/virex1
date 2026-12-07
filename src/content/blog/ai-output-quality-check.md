@@ -107,5 +107,5 @@ AI 可以協助完成工作，但最後交出去的東西，還是要由自己�
 
 - [上班族如何使用 AI？日常工作應用與入門教學（2027）](/blog/ai-work-start-guide/)
 - [如何培養判斷力？從實務經驗與持續觀察開始](/blog/judgment-in-ai-era/)
-- [AI 會議紀錄與專案管理：議程、進度追蹤、週報與 SOP 模板](/blog/ai-work-team-workflows-meeting-notes/)
+- [AI 工作流程如何測試與優化？從錯誤案例修正 AI 工作規範](/blog/ai-work-team-lesson-06/)
 - [工作方法與 AI 主題總覽](/topics/work-ai/)
