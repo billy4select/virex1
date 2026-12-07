@@ -117,11 +117,7 @@ matrixRole: diagnosis
 ## 延伸閱讀
 
 - [商業模式主題總覽](/topics/business-thinking/?sub=business-models)
-- [MVP 怎麼驗證？產品需求、付費意願與損益兩平計算](/blog/mvp-validation-and-break-even-guide/)（想驗證想法）
 - [產品定價策略怎麼訂？成本、競爭與價值定價比較與實戰建議](/blog/pricing-strategy-value-based-guide/)（想知道價格怎麼訂）
-- [業績預估怎麼做？4 種營收預估方法、公式與可直接套用的試算範例](/blog/sales-forecast-4-methods/)（想估算未來收入）
 - [如何分析一家公司？用公開資訊看懂企業策略與商業模式](/blog/analyze-company-strategy-public-info/)（想分析特定企業）
-- [業績下滑原因怎麼分析？從流量、轉換率、客單價與回購找問題](/blog/marketing-diagnosis/)（想檢查經營成果）
 - [目標客群怎麼找？從現有客戶與競品使用者做 TA 分析](/blog/audience-is-not-a-label/)
-- [AI 如何改變商業模式？成本結構與競爭優勢的變化](/blog/how-ai-changes-cost-and-competition/)
 - [營收與經營分析主題總覽](/topics/business-thinking/?sub=market-strategy)
