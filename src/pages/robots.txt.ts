@@ -10,6 +10,7 @@ User-agent: *
 Content-Signal: search=yes,ai-train=no
 Allow: /
 Disallow: /api/
+Disallow: /search
 
 # 第二部分：針對特定 AI 爬蟲的「統一」設定
 # 允許這些爬蟲有助於你的內容出現在 AI 搜尋結果中（帶連結）
