@@ -408,3 +408,32 @@
 /topics/%E8%87%AA%E5%AA%92%E9%AB%94%E8%88%87%E5%80%8B%E4%BA%BA%E4%BA%8B%E6%A5%AD/threads-growth/ /topics/marketing-brand/ 301
 /topics/%E8%87%AA%E5%AA%92%E9%AB%94%E8%88%87%E5%80%8B%E4%BA%BA%E4%BA%8B%E6%A5%AD/threads-growth /topics/marketing-brand/ 301
 
+# 2026-12-07 GSC health audit: missing trailing-slash pairs, legacy paths, and typo slugs -> 301
+/ai-work-team/workflows/solo-case/ /blog/ai-work-team-workflows-market-research/ 301
+/ai-work-team/workflows/tasks/trend-brief/ /blog/ai-work-team-workflows-market-research/ 301
+/ai-work-team/workflows/tasks/tool-swap-log/ /blog/ai-work-team-lesson-06/ 301
+/ai-work-team/workflows/tasks/tool-swap-log /blog/ai-work-team-lesson-06/ 301
+/topics/ai-workflow/ai-tool-stack/ /topics/work-ai/ 301
+/topics/ai-workflow/ai-tool-stack /topics/work-ai/ 301
+/topics/book-guides/books-growth-expression/ /topics/learning-thinking/ 301
+/topics/book-guides/books-growth-expression /topics/learning-thinking/ 301
+/topics/career/portable-skills/ /topics/learning-thinking/ 301
+/topics/career/portable-skills /topics/learning-thinking/ 301
+/topics/marketing/ads-cost-and-budget/ /topics/marketing-brand/ 301
+/topics/marketing/ads-cost-and-budget /topics/marketing-brand/ 301
+/marketing/positioning/ /blog/marketing-positioning/ 301
+/marketing/positioning /blog/marketing-positioning/ 301
+/seo/technical/ /blog/website-speed-seo-checks/ 301
+/seo/technical /blog/website-speed-seo-checks/ 301
+/2023/05/Buy-Domain.html /blog/seo-self-study-guide/ 301
+/2023/05/free-blogging-platform.html /blog/self-media-first-month-positioning-or-posting/ 301
+/2026/03/30-day-content-ideas-inspiration-library.html /blog/threads-what-to-post/ 301
+/2026/03/hreads-vs-instagram-2026-strategy-comparison.html /topics/marketing-brand/ 301
+/2026/03/threads-vs-instagram-2026-strategy-comparison.html /topics/marketing-brand/ 301
+/2023/04/Structured-Thinking.html /blog/visible-thinking-book-notes/ 301
+/blog/otebooklm-slide-deck-review/ /blog/notebooklm-complete-guide-2026/ 301
+/blog/otebooklm-slide-deck-review /blog/notebooklm-complete-guide-2026/ 301
+/blog/notebooklm-slide-deck-review/ /blog/notebooklm-complete-guide-2026/ 301
+/blog/notebooklm-slide-deck-review /blog/notebooklm-complete-guide-2026/ 301
+
+
