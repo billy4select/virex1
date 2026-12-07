@@ -34,9 +34,6 @@ sources:
     url: https://support.google.com/drive/answer/176692?hl=zh-Hant
 pillar: ai-workflow
 matrixRole: howto
-crossPillars:
-  - threads
-  - seo
 ---
 
 很多人第一次用 NotebookLM，會滿懷期待把電腦裡三、四十份檔案一口氣全丟進去，想說以後問它就好——結果問了兩句卻發現回答超空泛，甚至比自己翻資料還慢。

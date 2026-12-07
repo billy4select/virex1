@@ -32,10 +32,7 @@ sources:
   - label: Google PageSpeed Insights 官方檢測工具
     url: https://pagespeed.web.dev/
 pillar: seo
-matrixRole: tool
-crossPillars:
-  - threads
-  - monetization
+matrixRole: howto
 ---
 
 先講結論：**網站速度在 SEO 裡是「基本門檻」，不是「100 分競賽」。**

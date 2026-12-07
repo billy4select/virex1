@@ -6,8 +6,8 @@ author: '比利陳｜行銷裡的路人甲'
 category: "個人品牌與內容經營"
 pillar: 'seo'
 crossPillars:
-  - 'ai-workflow'
-matrixRole: 'howto'
+  - ai-workflow
+matrixRole: tool
 ---
 
 網路上有很多免費 SEO 工具推薦文章，一次整理十幾款甚至幾十款工具，看起來每一款都有用，但如果只是把工具全部註冊一遍，最後可能還是不知道該怎麼改善網站。對個人網站或中小型品牌來說，我認為不需要一開始就準備很多 SEO 工具。

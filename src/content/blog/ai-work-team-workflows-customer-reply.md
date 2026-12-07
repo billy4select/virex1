@@ -30,7 +30,7 @@ sources:
   - label: OpenAI 說明中心：商業溝通提示詞最佳實務
     url: https://help.openai.com/
 pillar: ai-workflow
-matrixRole: tool
+matrixRole: howto
 crossPillars:
   - monetization
 ---
