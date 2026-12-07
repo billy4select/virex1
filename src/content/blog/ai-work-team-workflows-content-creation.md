@@ -31,7 +31,7 @@ sources:
   - label: Google Search Central：建立實用且以使用者為優先的內容
     url: https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=zh-tw
 pillar: ai-workflow
-matrixRole: tool
+matrixRole: howto
 crossPillars:
   - seo
   - threads

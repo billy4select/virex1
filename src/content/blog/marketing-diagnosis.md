@@ -28,10 +28,9 @@ sources:
     url: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
   - label: "Google Analytics Help：Engagement rate and bounce rate"
     url: "https://support.google.com/analytics/answer/12195621"
-pillar: positioning
+pillar: monetization
 matrixRole: diagnosis
 crossPillars:
-  - monetization
   - seo
 ---
 

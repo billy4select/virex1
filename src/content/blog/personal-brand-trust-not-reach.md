@@ -4,9 +4,7 @@ description: '經營個人品牌不用一開始就想好所有定位或硬凹人
 publishedDate: '2026-10-26'
 author: '比利陳｜行銷裡的路人甲'
 category: "個人品牌與內容經營"
-pillar: 'positioning'
-crossPillars:
-  - 'ai-workflow'
+pillar: threads
 matrixRole: 'howto'
 ---
 

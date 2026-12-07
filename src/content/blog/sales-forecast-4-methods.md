@@ -26,10 +26,7 @@ faq:
     a: >-
       先用同業基準加兩週小預算實測。花一兩萬塊測出真實的點擊成本、進站轉換率與客單價，再用漏斗回推法算出放大後需要的預算與天花板，比憑感覺喊數字可靠得多。
 pillar: monetization
-matrixRole: tool
-crossPillars:
-  - positioning
-  - seo
+matrixRole: howto
 testedAt: "2026 年依品牌年度預算編列、銷售漏斗轉換率與歷史營收試算實務整理"
 testNotes: "比較歷史趨勢、漏斗回推、管線加權與市場滲透四種預估模型，驗證交叉對撞與保守／基準／樂觀區間的實用性。"
 sources:

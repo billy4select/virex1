@@ -31,9 +31,7 @@ sources:
   - label: Notion 官方說明中心：會議與專案文件管理
     url: https://www.notion.com/help
 pillar: ai-workflow
-matrixRole: tool
-crossPillars:
-  - positioning
+matrixRole: howto
 ---
 
 **先說結論**：會議紀錄跟專案追蹤之所以沒人想看，是因為它們常常只是「冗長的流水帳」，看不出**誰決定了什麼、誰要在哪天前交出什麼**。把 AI 放進專案節奏裡，先依會議目的決定紀錄重點，從**會前議程 → 錄音與會後紀錄 → 當天人工核對與同步 → 進度追蹤與週報 → 穩定後寫成 SOP** 全部固定欄位，就能把討論真正變成可執行的進度。

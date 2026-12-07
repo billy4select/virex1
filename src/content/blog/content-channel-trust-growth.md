@@ -30,10 +30,9 @@ sources:
     url: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
   - label: "Think with Google：Marketing & Business Insights"
     url: "https://www.thinkwithgoogle.com/"
-pillar: positioning
+pillar: threads
 matrixRole: howto
 crossPillars:
-  - threads
   - monetization
 ---
 

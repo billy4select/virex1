@@ -30,10 +30,9 @@ sources:
   - label: OpenAI 說明中心：ChatGPT 資料分析與檔案上傳
     url: https://help.openai.com/
 pillar: ai-workflow
-matrixRole: tool
+matrixRole: howto
 crossPillars:
-  - threads
-  - seo
+  - monetization
 ---
 
 電商商品頁、蝦皮賣場、App 商店或粉專底下，其實藏著最值錢的市場研究資料——買家自己花錢後寫下的真實評論。
