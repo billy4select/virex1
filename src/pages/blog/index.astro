@@ -1,0 +1,59 @@
+---
+import MarketingLayout from '@/layouts/MarketingLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import BlogTopicNav from '@/components/blog/BlogTopicNav.astro';
+import ThemePostRow from '@/components/blog/ThemePostRow.astro';
+import BlogSearch from '@/components/blog/BlogSearch.astro';
+import { POSTS_PER_PAGE, sortByDate, getPublishedPosts } from '@/lib/blog';
+import { getThemeCounts } from '@/lib/themes';
+
+const allPosts = await getPublishedPosts();
+const sortedPosts = sortByDate(allPosts);
+const filterItems = getThemeCounts(sortedPosts).map(({ theme, count }) => ({ theme, count }));
+---
+
+<MarketingLayout title="全部文章" description="比利陳的全部文章。依四大知識主題篩選，或直接搜尋想了解的問題。">
+  <Breadcrumbs containerClass="max-w-4xl" items={[{ label: '首頁', href: '/' }, { label: '全部文章' }]} />
+
+  <section class="page-band">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+        <p class="text-sm font-semibold tracking-[0.15em] text-primary">全站文章總覽</p>
+        <span class="h-3.5 w-px bg-border" aria-hidden="true"></span>
+        <p class="text-xs font-medium tabular-nums text-text-muted sm:text-sm">
+          全部 {sortedPosts.length} 篇
+        </p>
+      </div>
+      <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-[-0.025em] text-text md:text-4xl lg:text-5xl" data-blog-heading>
+        全部文章
+      </h1>
+      <p class="mt-5 max-w-[65ch] text-base leading-relaxed text-text-muted md:text-lg" data-blog-description>
+        完整收錄網站現有文章。可依四大分類篩選，或直接用關鍵字搜尋想了解的問題；若想照主題結構閱讀，可前往
+        <a href="/topics/" class="font-semibold text-primary hover:underline">知識地圖</a>。
+      </p>
+      <BlogSearch
+        id="blog-index-search"
+        wrapperClass="mt-8 mb-0 max-w-2xl"
+        placeholder="搜尋文章標題或內容……"
+        pageMode
+      />
+    </div>
+  </section>
+
+  <section class="bg-background pb-20 pt-12 md:pt-14" data-blog-browse>
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <BlogTopicNav items={filterItems} totalCount={sortedPosts.length} variant="pills" />
+      <section
+        id="blog-list"
+        class="mt-8 border-t border-border"
+        data-blog-list
+        data-page-size={POSTS_PER_PAGE}
+        aria-label="所有文章"
+      >
+        {sortedPosts.map((post) => <ThemePostRow post={post} />)}
+      </section>
+      <nav class="mt-10 flex flex-wrap items-center justify-center gap-2" data-blog-pagination aria-label="文章分頁"></nav>
+    </div>
+  </section>
+  <script is:inline src="/js/blog-index.js" defer></script>
+</MarketingLayout>

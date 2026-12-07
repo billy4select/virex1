@@ -1,0 +1,44 @@
+---
+/**
+ * BlogTagNav - 文章分類列（全部都是真正的連結，三種頁面共用）
+ * 取代原本只在第 1 頁運作的 JS 篩選。
+ */
+import { tagUrl } from '@/lib/blog';
+
+interface Props {
+  tags: { name: string; count: number }[];
+  /** 'all' 或目前的標籤名稱 */
+  current?: string;
+}
+
+const { tags, current = 'all' } = Astro.props;
+
+const base =
+  'inline-flex max-w-full items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-medium leading-snug transition-[color,background-color,border-color,transform] duration-150 active:scale-[0.97]';
+const on = 'border-primary bg-primary/10 font-semibold text-primary';
+const off =
+  'border-border bg-surface text-text-muted hover:border-primary/40 hover:bg-primary/5 hover:text-primary';
+---
+
+<nav aria-label="文章分類" class="flex flex-wrap items-center gap-2">
+  <a
+    href="/blog/"
+    aria-current={current === 'all' ? 'page' : undefined}
+    class:list={[base, current === 'all' ? on : off]}
+  >
+    <span>全部文章</span>
+  </a>
+
+  {
+    tags.map((tag) => (
+      <a
+        href={tagUrl(tag.name)}
+        aria-current={current === tag.name ? 'page' : undefined}
+        class:list={[base, current === tag.name ? on : off]}
+      >
+        <span>{tag.name}</span>
+        <span class="shrink-0 whitespace-nowrap tabular-nums opacity-70">{tag.count}</span>
+      </a>
+    ))
+  }
+</nav>

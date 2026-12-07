@@ -1,0 +1,95 @@
+---
+import MarketingLayout from '@/layouts/MarketingLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import FAQSection from '@sections/content/FAQSection.astro';
+import CTA from '@sections/marketing/CTA.astro';
+import { siteConfig } from '@/config';
+
+const faqCategories = [
+  {
+    name: '關於這個網站',
+    faqs: [
+      {
+        question: '比利陳｜行銷裡的路人甲主要寫什麼內容？',
+        answer:
+          '這是一位十年行銷人整理實戰經驗、閱讀心得與日常觀察的地方，不追逐每天的 AI 新聞，也不鼓吹盲目離職。內容圍繞四大主題——工作方法與 AI、個人品牌與內容經營、商業思考與自我經營，以及學習、職涯與個人成長——希望陪你從現有工作與能力出發，找到能實際落地的方法，讓工作與生活多一些值得探索的可能。',
+      },
+      {
+        question: '第一次來這裡，建議從哪裡開始看？',
+        answer:
+          '如果想依自己現在的狀態挑一篇長文馬上讀，可以先看「這裡開始」；想依四大核心主題與學習路線系統性閱讀，可以直接逛「知識地圖」。',
+      },
+      {
+        question: '網站的文章與電子報是 AI 寫的嗎？',
+        answer:
+          '站上的文章與 Substack 電子報都由比利陳本人思考、定調與撰寫；研究整理與架構校對過程中會善用 AI 輔助，但核心觀點、實測驗證與最終定案皆由真人把關。',
+      },
+      {
+        question: '我該如何訂閱最新內容？',
+        answer:
+          '最推薦免費訂閱我的 Substack 電子報（billy4select.substack.com），每週會寄出一封實戰思考與精選筆記；也可以追蹤 Threads 或 YouTube 同步收到更新。',
+      },
+    ],
+  },
+  {
+    name: '內容授權與參考來源',
+    faqs: [
+      {
+        question: '我可以轉載或引用站上的文章與資源嗎？',
+        answer:
+          '歡迎在非商業用途下分享文章連結，或直接取用「免費資源」頁面的指令範本、實戰工作流與模板。若是全文轉載，請事先來信取得授權，並在文首註明原文出處與作者。',
+      },
+      {
+        question: '工具教學與評測的資料有依據嗎？',
+        answer:
+          '涉及 AI 工具、平台規格、廣告或 SEO 實測的文章，我會盡量標註實測時間與官方參考來源。如果發現平台改版或內容有誤，非常歡迎來信提醒我更新。',
+      },
+    ],
+  },
+  {
+    name: '交流與聯絡方式',
+    faqs: [
+      {
+        question: '有提供專欄邀稿、演講或合作交流嗎？',
+        answer:
+          '歡迎內容交流、專欄邀稿、書籍／產品實測合作或企業內訓洽談。請透過聯絡頁面或直接寄信到 billy4select@gmail.com 說明需求，我會盡快回覆。',
+      },
+      {
+        question: '怎麼聯絡到比利陳本人？',
+        answer:
+          '最快的方式是透過「聯絡我」頁面的表單，或直接寫信到 billy4select@gmail.com；日常短篇交流也常出沒在 Threads（@billy4select）。',
+      },
+    ],
+  },
+];
+---
+
+<MarketingLayout
+  title={`常見問題 - ${siteConfig.name}`}
+  description="關於比利陳｜行銷裡的路人甲的常見問題：網站定位、新手閱讀路線、電子報訂閱、內容授權與聯絡方式。"
+>
+  <Breadcrumbs containerClass="max-w-4xl" items={[{ label: '首頁', href: '/' }, { label: '常見問題' }]} />
+
+  <section class="page-band">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <p class="text-sm font-semibold tracking-[0.15em] text-primary">常見問答</p>
+      <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-[-0.025em] text-text md:text-4xl lg:text-5xl">
+        常見問題
+      </h1>
+      <p class="mt-4 max-w-[65ch] text-base leading-relaxed text-text-muted md:text-lg">
+        整理大家最常問的幾個問題。找不到答案的話，歡迎直接
+        <a href="/contact/" class="font-semibold text-primary hover:underline">寫信與我聯絡</a>。
+      </p>
+    </div>
+  </section>
+
+  <FAQSection categories={faqCategories} variant="accordion" background="default" />
+
+  <CTA
+    title="還有其他疑問？"
+    description="可以直接寫信給我，或先免費訂閱每週一封的 Substack 電子報。"
+    action={{ label: '前往聯絡頁面', href: '/contact/' }}
+    secondaryAction={{ label: '免費訂閱 Substack 電子報', href: 'https://billy4select.substack.com/' }}
+    background="muted"
+  />
+</MarketingLayout>

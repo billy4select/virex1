@@ -1,0 +1,92 @@
+---
+import { getCollection } from 'astro:content';
+import MarketingLayout from '@/layouts/MarketingLayout.astro';
+import Hero from '@sections/marketing/Hero.astro';
+import TopicGrid from '@/components/home/TopicGrid.astro';
+import ThinkingSection from '@/components/home/ThinkingSection.astro';
+import AboutSection from '@/components/home/AboutSection.astro';
+import ReaderFeedback from '@/components/home/ReaderFeedback.astro';
+import ThemePostRow from '@/components/blog/ThemePostRow.astro';
+import { sortByDate, getPublishedPosts } from '@/lib/blog';
+import { getThemeCounts } from '@/lib/themes';
+import { getHomeTopics, homeLatestExcludedSlugs, homeThinkingPosts, homepageConfig } from '@/lib/homepage';
+import { siteConfig } from '@/config';
+
+const allPosts = await getPublishedPosts();
+const sortedPosts = sortByDate(allPosts);
+const latestPosts = sortedPosts
+  .filter((post) => !homeLatestExcludedSlugs.has(post.id))
+  .slice(0, homepageConfig.latestCount);
+
+const postById = new Map(allPosts.map((post) => [post.id, post]));
+const thinkingPosts = homeThinkingPosts
+  .map((id) => postById.get(id))
+  .filter((post): post is NonNullable<typeof post> => Boolean(post))
+  .slice(0, homepageConfig.thinkingCount);
+
+const homeTopics = getHomeTopics(getThemeCounts(allPosts));
+
+type TestimonialEntry = import('astro:content').CollectionEntry<'testimonials'>;
+
+const allTestimonials: TestimonialEntry[] = await getCollection(
+  'testimonials',
+  ({ data }: TestimonialEntry) => !data.draft
+);
+const featuredTestimonials = allTestimonials.filter((item: TestimonialEntry) => item.data.featured);
+const readerFeedback = (featuredTestimonials.length > 0 ? featuredTestimonials : allTestimonials)
+  .sort((a: TestimonialEntry, b: TestimonialEntry) => a.data.order - b.data.order)
+  .slice(0, homepageConfig.feedbackCount)
+  .map((item: TestimonialEntry) => ({
+    quote: item.data.quote,
+    author: item.data.author,
+    role: item.data.role,
+    company: item.data.company,
+    avatar: item.data.avatar,
+  }));
+---
+
+<MarketingLayout title={siteConfig.name} description={siteConfig.description}>
+  <Hero
+    eyebrow="十年行銷人的經驗與分享"
+    title={'找到讓工作與生活\n變得更好的方法。'}
+    subtitle="分享 AI 應用、內容經營、商業思考與職涯學習，整理能直接派上用場的做法與觀察。"
+    primaryCTA={{ label: '探索知識地圖', href: '/topics/' }}
+    secondaryCTA={{ label: '從這裡開始', href: '/start-here/' }}
+    minHeight="large"
+  />
+
+  <TopicGrid topics={homeTopics} />
+
+  {thinkingPosts.length > 0 && <ThinkingSection posts={thinkingPosts} />}
+
+  <section id="latest" class="bg-background py-12 md:py-16" aria-labelledby="latest-title">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div class="min-w-0 max-w-[65ch]">
+          <h2 id="latest-title" class="text-2xl font-extrabold tracking-[-0.02em] text-text md:text-3xl">
+            最新文章
+          </h2>
+        </div>
+        <a
+          href="/blog/"
+          class="group inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold tabular-nums text-primary transition-[color,transform] duration-150 hover:text-primary-dark active:scale-[0.97]"
+        >
+          <span>全部 {allPosts.length} 篇</span>
+          <span
+            aria-hidden="true"
+            class="inline-block transition-transform duration-150 group-hover:translate-x-0.5"
+          >
+            →
+          </span>
+        </a>
+      </div>
+      <div class="mt-8 border-t border-border">
+        {latestPosts.map((post) => <ThemePostRow post={post} />)}
+      </div>
+    </div>
+  </section>
+
+  {readerFeedback.length > 0 && <ReaderFeedback testimonials={readerFeedback} />}
+
+  <AboutSection postCount={allPosts.length} />
+</MarketingLayout>
