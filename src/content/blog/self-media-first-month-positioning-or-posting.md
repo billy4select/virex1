@@ -30,11 +30,10 @@ sources:
     url: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
   - label: "Substack Help Center：Creator Guide"
     url: "https://support.substack.com/"
-pillar: positioning
+pillar: threads
 matrixRole: howto
 crossPillars:
   - monetization
-  - threads
 ---
 
 剛開始經營自媒體，很多人會先問：「我應該先想好定位，還是先開始發文？」我通常會先問對方另一個問題：「那你為什麼想做自媒體？」有人想賺錢，有人希望被更多人看見，有人想認識志同道合的朋友，也有人只是看到別人在經營，自己也想試試看。

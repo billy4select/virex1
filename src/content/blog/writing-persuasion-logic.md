@@ -30,10 +30,9 @@ sources:
     url: https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=zh-tw
   - label: Google Search Central：搜尋排名系統指南
     url: https://developers.google.com/search/docs/appearance/ranking-systems-guide?hl=zh-tw
-pillar: seo
+pillar: threads
 matrixRole: howto
 crossPillars:
-  - threads
   - monetization
 ---
 

@@ -28,11 +28,8 @@ sources:
     url: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
   - label: "Harvard Business Review：Knowledge Work & Productivity"
     url: "https://hbr.org/"
-pillar: ai-workflow
+pillar: positioning
 matrixRole: howto
-crossPillars:
-  - positioning
-  - monetization
 ---
 
 知識工作不像運動，有明確的動作可以反覆練習，也很少有一套標準答案可以直接套用；同樣一份工作，不同的人可能採取不同的方法，最後也不一定只有一種正確結果。

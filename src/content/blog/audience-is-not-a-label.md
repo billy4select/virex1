@@ -28,11 +28,8 @@ sources:
     url: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
   - label: "Think with Google：Marketing & Business Insights"
     url: "https://www.thinkwithgoogle.com/"
-pillar: positioning
+pillar: monetization
 matrixRole: howto
-crossPillars:
-  - monetization
-  - seo
 ---
 
 想知道自己的目標客群是誰，可以先從已經存在的市場找答案。如果已經有客戶，就了解他們當初為什麼找上你、購買前遇到什麼問題；如果還沒有客戶，可以先研究競品，看看實際使用者為什麼選擇它、使用後有哪些不滿意，以及還想解決什麼問題。

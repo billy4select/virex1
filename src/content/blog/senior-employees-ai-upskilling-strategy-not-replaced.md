@@ -28,11 +28,10 @@ sources:
     url: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
   - label: "Anthropic：Prompt Engineering Overview"
     url: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
-pillar: ai-workflow
+pillar: positioning
 matrixRole: howto
 crossPillars:
-  - positioning
-  - monetization
+  - ai-workflow
 ---
 
 如果 AI 已經能完成你目前工作內容的 70%，你確實應該擔心自己會不會被取代。不用急著安慰自己，認為 AI 還不夠成熟，或是資深員工一定有 AI 無法取代的能力——當一個人原本負責的工作，有很大一部分已經能交給 AI 處理，公司當然有可能重新評估這個職位的必要性。
