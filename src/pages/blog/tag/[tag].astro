@@ -9,20 +9,21 @@ import { getTagStats, sortByDate, getPublishedPosts } from '@/lib/blog';
 export async function getStaticPaths() {
   const posts = await getPublishedPosts();
   const tags = getTagStats(posts);
+  const commonTags = tags.filter(({ count }) => count >= 2);
 
-  return tags.map(({ name }) => ({
+  return tags.map(({ name, count }) => ({
     params: { tag: name },
     props: {
       posts: sortByDate(
         posts.filter((p) => (p.data.tags || []).map((t: string) => String(t).trim()).includes(name))
       ),
-      tags,
+      navTags: count >= 2 ? commonTags : [...commonTags, { name, count }],
     },
   }));
 }
 
 const { tag } = Astro.params;
-const { posts, tags } = Astro.props;
+const { posts, navTags } = Astro.props;
 ---
 
 <MarketingLayout
@@ -47,7 +48,7 @@ const { posts, tags } = Astro.props;
       </div>
 
       <div class="border-b border-border pb-7">
-        <BlogTagNav tags={tags} current={tag} />
+        <BlogTagNav tags={navTags} current={tag} />
       </div>
     </div>
   </section>

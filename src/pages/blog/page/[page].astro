@@ -1,5 +1,6 @@
 ---
 import type { GetStaticPaths } from 'astro';
+import { siteConfig } from '@/config';
 import { POSTS_PER_PAGE, getPublishedPosts } from '@/lib/blog';
 
 export const getStaticPaths = (async () => {
@@ -14,7 +15,7 @@ export const getStaticPaths = (async () => {
 
 const { page } = Astro.props as { page: number };
 const target = `/blog/?page=${page}`;
-const canonical = 'https://www.billy4select.com/blog/';
+const canonical = new URL('/blog/', siteConfig.url).href;
 ---
 
 <!doctype html>
@@ -23,7 +24,7 @@ const canonical = 'https://www.billy4select.com/blog/';
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>正在前往所有文章</title>
-    <meta name="robots" content="noindex,follow" />
+    <meta name="robots" content="noindex, follow" />
     <link rel="canonical" href={canonical} />
     <meta http-equiv="refresh" content={`0;url=${target}`} />
   </head>
