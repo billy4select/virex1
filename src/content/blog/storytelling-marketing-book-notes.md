@@ -215,5 +215,5 @@ crossPillars:
 ## 延伸閱讀
 
 - 想把故事和信任放在一起看，可以讀[內容行銷如何建立品牌信任？從曝光、轉換到長期關係](/blog/content-channel-trust-growth/)。
-- 同教學的書籍閱讀：[《溝通的黃金法則》](/blog/laws-of-communication-book-notes/)、[《流量池》](/blog/traffic-pool-book-notes/)、[《看得見的高效思考》](/blog/visible-thinking-book-notes/)
+- 同主題的書籍閱讀：[《溝通的黃金法則》](/blog/laws-of-communication-book-notes/)、[《流量池》](/blog/traffic-pool-book-notes/)、[《看得見的高效思考》](/blog/visible-thinking-book-notes/)
 - [書籍導讀與個人成長主題總覽](/topics/learning-thinking/?sub=book-notes)

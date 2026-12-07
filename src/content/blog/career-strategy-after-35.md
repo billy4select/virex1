@@ -100,7 +100,7 @@ matrixRole: 'howto'
 
 AI 正在改變部分工作的完成方式，值得把它納入職涯盤點。但轉職時仍然要回到自己想做什麼、目前有哪些能力、下一份工作需要什麼，以及家庭和經濟能否承擔變化。
 
-如果你想了解 AI 對個人工作內容的影響，可以另外看[AI 會取代我的工作嗎？資深員工如何重新定位](/blog/senior-employees-ai-upskilling-strategy-not-replaced/)；如果你是負責帶團隊的中階主管，則可參考[中階主管如何調整團隊的 AI 工作方式](/blog/senior-employees-ai-upskilling-strategy-not-replaced/)。這兩類問題值得深入討論，但不需要讓 AI 成為所有職涯選擇的唯一標準。
+如果你想了解 AI 對個人工作內容的影響，或是中階主管如何調整工作重心，可以另外看[AI 會取代我的工作嗎？資深員工與中階主管如何重新定位](/blog/senior-employees-ai-upskilling-strategy-not-replaced/)。這類問題值得深入討論，但不需要讓 AI 成為所有職涯選擇的唯一標準。
 
 ## 七、轉職前，重新盤點自己能帶走的市場價值
 
