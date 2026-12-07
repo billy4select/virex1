@@ -96,6 +96,14 @@ SEO 仍然是重要的流量入口。每個主題都需要清楚的搜尋意圖�
 - **視覺與 OG 圖**：`public/og/` 涵蓋 `75/75` 篇文章（100%）。
 - **實測證據欄位**：`45/75` 篇具備 `testedAt`（其餘 30 篇多為書籍導讀、觀念型與 AI 工作團隊系列，無需為補齊欄位而虛構測試日期）。
 
+### 四大公開分類與五大內部內容群（分類權威）
+
+- **四大公開分類**由 `src/lib/themes.ts` 管理，供知識地圖、分類頁與文章篩選使用。
+- **五大內部內容群**由 `src/lib/content-matrix.ts` 與文章 frontmatter 的 `pillar` 管理，用於內容規劃、文章角色與跨群延伸。
+- 兩套分類用途不同，不需一對一對應；調整 `pillar` 不代表要調整公開 `category`。
+- 五大內容群目前為：`positioning` 個人探索與能力發展、`ai-workflow` 工作方法與 AI、`threads` 個人品牌與內容經營、`seo` SEO 與網站經營、`monetization` 商業思考與自我經營。
+- `pillar`、`matrixRole`、`crossPillars` 的詳細範圍、排除條件與修改檢查，以根目錄 `CONTENT_TAXONOMY.md` 為準；新增或搬動文章前先閱讀該文件。
+
 ### 六大主要入口與功能定位
 
 依第二階段上線後的正式程式碼與 `src/config/navigation.ts`：

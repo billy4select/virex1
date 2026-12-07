@@ -155,3 +155,12 @@
 
 
 
+
+
+## 8. 四大公開分類與五大內部內容群
+
+- **權威定義**：根目錄 `CONTENT_TAXONOMY.md` 是四大公開分類、五大內部內容群，以及 `pillar`、`matrixRole`、`crossPillars` 判斷方式的唯一詳細規範。新增或調整文章矩陣欄位前必須先閱讀。
+- **兩套系統用途不同**：`category` 對應 `src/lib/themes.ts` 的四大公開知識分類，服務網站導覽；`pillar` 對應 `src/lib/content-matrix.ts` 的五大內部內容群，服務內容規劃與矩陣導覽。兩者不需一對一對應，修改 `pillar` 不得自動修改 `category`。
+- **文章矩陣欄位**：每篇文章選一個主要 `pillar`；`matrixRole` 依文章實際用途選擇 `hub`、`diagnosis`、`howto` 或 `tool`；`crossPillars` 僅保留有明確延伸價值的其他內容群，且不得包含自己的 `pillar`。
+- **避免誤判**：依文章主要要解決的問題分類，不依工具名稱、關鍵字或次要用途分類；不要求每篇文章都有 `crossPillars`，也不為了補齊矩陣而任意指定 `hub`。
+- **公開入口**：內部 pillar 不要求各自擁有獨立網址；`hubHref` 是公開瀏覽入口，不代表該頁只包含單一 pillar。詳細邊界與修改檢查見 `CONTENT_TAXONOMY.md`。

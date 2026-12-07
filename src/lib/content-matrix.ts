@@ -14,11 +14,11 @@ export interface PillarMeta {
 export const MATRIX_PILLARS: Record<MatrixPillar, PillarMeta> = {
   positioning: {
     id: 'positioning',
-    name: '個人定位與能力盤點',
-    shortName: '定位與盤點',
+    name: '個人探索與能力發展',
+    shortName: '能力與探索',
     hubHref: '/positioning-guide/',
-    hubLabel: '進入「個人定位與能力盤點」整理頁',
-    summary: '盤點現有工作經驗、建立閱讀與知識管理系統，逐步增加工作與生活的選擇權。',
+    hubLabel: '進入「個人探索與能力發展」整理頁',
+    summary: '從工作經驗、能力盤點、學習與判斷出發，探索職涯、工作與生活的其他可能。',
   },
   'ai-workflow': {
     id: 'ai-workflow',
@@ -34,14 +34,14 @@ export const MATRIX_PILLARS: Record<MatrixPillar, PillarMeta> = {
     shortName: '個人品牌與內容',
     hubHref: '/topics/marketing-brand/',
     hubLabel: '瀏覽個人品牌與內容經營文章',
-    summary: '透過日常短文、電子報與自有網站累積觀點與長期信任。',
+    summary: '透過個人品牌、內容策略與不同平台，讓讀者逐漸認識、理解並信任自己的觀點。',
   },
   seo: {
     id: 'seo',
     name: 'SEO 與網站經營',
     shortName: 'SEO 與網站',
     hubHref: '/topics/marketing-brand/',
-    hubLabel: '瀏覽個人品牌與內容經營文章',
+    hubLabel: '瀏覽 SEO 與網站經營文章',
     summary: '從搜尋意圖、結構化寫作到技術排查，把文章累積成可長期被搜尋的內容資產。',
   },
   monetization: {
