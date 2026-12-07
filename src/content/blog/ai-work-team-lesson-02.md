@@ -7,7 +7,7 @@ category: "工作方法與 AI"
 pillar: 'ai-workflow'
 crossPillars:
   - 'positioning'
-matrixRole: 'howto'
+matrixRole: 'tool'
 ---
 
 想找免費 AI 工具，ChatGPT、Gemini、Claude、Grok、Perplexity 都是可以考慮的選擇。但如果你只是想找一個通用型 AI，我會建議先從 ChatGPT 開始，它可以處理文章寫作、程式、圖片生成、資料分析等不同任務，對多數剛開始使用 AI 的人來說，已經能滿足不少需求。

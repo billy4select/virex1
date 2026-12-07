@@ -32,9 +32,9 @@ const collectionSchema = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
   '@id': `${canonical}#collection`,
-  name: '個人定位與能力盤點指南',
+  name: '個人探索與能力發展指南',
   description:
-    '個人定位、能力盤點、個人知識管理（PKM）與書籍導讀整理，從現有工作與能力出發，逐步增加工作與生活的選擇權。',
+    '個人探索、能力盤點、個人知識管理（PKM）與書籍導讀整理，從現有工作與能力出發，逐步增加工作與生活的選擇權。',
   url: canonical,
   inLanguage: 'zh-Hant-TW',
   author: { '@id': entityConfig.ids.person },
@@ -67,7 +67,7 @@ const faqSchema = {
 ---
 
 <MarketingLayout
-  title={`個人定位與能力盤點指南 - ${siteConfig.name}`}
+  title={`個人探索與能力發展指南 - ${siteConfig.name}`}
   description="從現有工作與能力出發，透過能力盤點、個人知識管理（PKM）與書籍導讀，逐步增加工作與生活的選擇權。"
   structuredData={[collectionSchema, faqSchema]}
 >
@@ -76,15 +76,15 @@ const faqSchema = {
     items={[
       { label: '首頁', href: '/' },
       { label: '知識地圖', href: '/topics/' },
-      { label: '個人定位與能力盤點' },
+      { label: '個人探索與能力發展' },
     ]}
   />
 
   <section class="page-band">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      <p class="text-sm font-semibold tracking-[0.15em] text-primary">主題整理 · 個人定位與能力盤點</p>
+      <p class="text-sm font-semibold tracking-[0.15em] text-primary">主題整理 · 個人探索與能力發展</p>
       <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-[-0.025em] text-text md:text-4xl lg:text-5xl">
-        個人定位與能力盤點指南：從現有工作出發，看見更多可能
+        個人探索與能力發展指南：從現有工作出發，看見更多可能
       </h1>
 
       <!-- 首屏核心摘要框 -->
@@ -103,7 +103,7 @@ const faqSchema = {
 
   <PillarMatrixSection
     pillar="positioning"
-    heading="個人定位與能力盤點精選文章總整理"
+    heading="個人探索與能力發展精選文章總整理"
     intro="先從現況盤點看清自己的能力與條件，再用實戰方法建立個人知識與定位系統。"
     crossPillars={['threads', 'ai-workflow', 'monetization']}
   />
