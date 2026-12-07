@@ -11,7 +11,7 @@
 >    - 只有當修改影響以下事項時，才需要同步更新 `AI_CONTEXT.md`：網站定位與作者角色、網站架構與主要入口、文章數量／分類及內容現況、技術架構與開發規則、待辦事項及決策狀態、重要專案里程碑。
 >    - 一般文章內容、圖片、文案、連結或局部修正，不需要因此更新 `AI_CONTEXT.md`。
 
-- **最後更新**：2026-12-07（PR #97 已合併上線；本次完成 2026-12-07 GSC 完整 SEO 索引與轉址健康度檢核：於 `public/_redirects` 補齊 26 條缺漏 301 轉址並消滅所有未成對帶斜線規則、於 `robots.txt.ts` 明確加上 `Disallow: /search`，驗證全站 canonical／sitemap 0 錯誤）
+- **最後更新**：2026-12-07（PR #97 已合併上線；另於審查分支 `content/taxonomy-matrix-audit-20261207` 完成四大公開分類與五大內部內容群的規範整理，以及 22 篇文章矩陣欄位校正；尚未合併至 `main` 或部署）
 - **專案倉庫**：`billy4select/virex1`
 - **正式網站**：`https://www.billy4select.com`
 - **品牌與主要作者**：比利陳｜行銷裡的路人甲（定義於 `src/config/site.ts`、`src/config/entity.ts`）
@@ -255,6 +255,7 @@ SEO 仍然是重要的流量入口。每個主題都需要清楚的搜尋意圖�
 
 | 日期 | 任務摘要 | 改動檔案 | 狀態 |
 | --- | --- | --- | --- |
+| 2026-12-07 | 內容分類與文章矩陣校正：新增 `CONTENT_TAXONOMY.md`，明確區分四大公開分類與五大內部內容群，補上 `pillar`／`matrixRole`／`crossPillars` 判斷規則；調整 11 篇文章主要 pillar 與 11 篇文章角色／跨群關係 | `CONTENT_TAXONOMY.md`, `AGENTS.md`, `AI_CONTEXT.md`, `src/lib/content-matrix.ts`, `src/content/blog/*.md` (22 篇) | 審查分支，尚未合併 |
 | 2026-12-07 | 2026-12-07 GSC 完整 SEO 索引與轉址健康度檢核：補齊 `public/_redirects` 26 條缺漏 301（含 2 條未成對帶斜線規則、7 組舊專題／行銷／SEO／工作流路徑、舊 Blogger 與拼字錯誤 slug；無對應舊文維持 404 不硬轉首頁）；於 `robots.txt.ts` 明確加上 `Disallow: /search`；確認全站 297 頁 canonical、93 筆 sitemap 與 421 條 301 規則 0 錯誤 | `public/_redirects`, `src/pages/robots.txt.ts`, `AI_CONTEXT.md` | 待確認上線 |
 | 2026-12-06 | GSC「遭到『noindex』標記排除」（346 筆）清理：移除舊 `/topics/` 單層與兩層靜態 `Astro.redirect` 殼頁（解決 HTTP 200 + `noindex` HTML 與 sitemap 汙染），於 `public/_redirects` 補齊 63 組（126 條）真正 HTTP 301（含縮減後 NotebookLM 導向 `/blog/notebooklm-complete-guide-2026/`）；精簡 `/blog/tag/*` 導覽列為 >= 2 篇常用標籤並於 `BlogLayout` 補空標籤防呆；統一 `/blog/page/*` `noindex, follow` 與 canonical | `src/pages/topics/[topic].astro`, `src/pages/topics/[topic]/[slug].astro` (刪除), `public/_redirects`, `src/pages/blog/tag/[tag].astro`, `src/layouts/BlogLayout.astro`, `src/pages/blog/page/[page].astro`, `AI_CONTEXT.md` | 已上線 (PR #97) |
 | 2026-12-06 | GSC 路由與 301 轉址清理：補上 5 組（10 條）`/blog/src/content/blog/` 歷史錯誤路徑 301 轉址、將 `/2025/06/Threads-algorithm.html` 改導向 `/blog/threads-no-traffic-diagnosis/` 並移除 `@pending-confirm`；2 條 2023 生活雜記舊網址（`/2023/07/ATM.html`、`/2023/07/pay-except-convenience-store.html`）依 SEO 建議暫維持 404 待確認 | `public/_redirects`, `AI_CONTEXT.md` | 已上線 |
