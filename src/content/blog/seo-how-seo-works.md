@@ -5,8 +5,6 @@ publishedDate: '2026-10-31'
 author: '比利陳｜行銷裡的路人甲'
 category: "個人品牌與內容經營"
 pillar: 'seo'
-crossPillars:
-  - 'positioning'
 matrixRole: 'howto'
 ---
 

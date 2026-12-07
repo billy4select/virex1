@@ -36,7 +36,6 @@ pillar: seo
 matrixRole: diagnosis
 crossPillars:
   - ai-workflow
-  - positioning
 ---
 
 文章發布一段時間，Google 卻搜尋不到；或者明明已經被 Google 收錄，卻始終沒有排名和流量。遇到這些情況，先不要急著重寫文章，也不需要馬上增加更多內容。

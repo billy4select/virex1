@@ -23,9 +23,6 @@ faq:
     a: 用「事實、推論、待驗證」三欄記錄。每一個策略推論至少找兩個不同來源的公開證據互相印證，並寫下接下來要觀察什麼新訊號來確認或推翻。
 pillar: monetization
 matrixRole: howto
-crossPillars:
-  - positioning
-  - seo
 testedAt: "2026 年以公開財報、年報、徵才頁與定價方案分析多家上市櫃與軟體／電商品牌實務整理"
 testNotes: "透過徵才職缺、定價方案、通路內容與公開財報四大線索交叉比對，建立非財會背景也能 30 分鐘上手的企業策略拆解流程。"
 sources:

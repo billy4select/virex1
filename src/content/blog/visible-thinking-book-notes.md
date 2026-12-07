@@ -28,7 +28,6 @@ pillar: positioning
 matrixRole: howto
 crossPillars:
   - threads
-  - monetization
 ---
 
 你可能有過這種經驗：腦袋裡有很多想法，也看過不少資料，對某個議題研究了一段時間，但當別人問「所以你的重點是什麼？」，你卻不知道該從哪裡開始說。

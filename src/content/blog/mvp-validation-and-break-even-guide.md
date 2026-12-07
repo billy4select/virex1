@@ -29,9 +29,6 @@ sources:
     url: "https://www.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs"
 pillar: monetization
 matrixRole: howto
-crossPillars:
-  - positioning
-  - seo
 ---
 
 想做副業、個人品牌或知識產品，很多人第一個想到的就是先投入製作——可能是錄一套線上課程、開發一個 AI 工具，或是整理一份可以販售的數位模板。但在投入大量時間與金錢之前，先確認自己是否有興趣與能力、市場是否存在真實需求，以及產品能不能回收成本，往往能少走很多冤枉路。

@@ -30,7 +30,6 @@ pillar: ai-workflow
 matrixRole: howto
 crossPillars:
   - positioning
-  - seo
 ---
 
 AI 可以幫忙寫報告、整理資料、製作圖文，也能協助分析問題；但產出看起來完整，不代表真的能拿來使用。我使用 AI 時，會先考慮兩件事：這些資料能不能提供給 AI？以及 AI 最後產出的東西，能不能解決我要處理的問題？至於內容是否正確、要不要修改，最後還是由自己判斷。

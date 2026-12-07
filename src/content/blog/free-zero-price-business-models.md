@@ -27,8 +27,7 @@ faq:
 pillar: monetization
 matrixRole: howto
 crossPillars:
-  - positioning
-  - seo
+  - threads
 ---
 
 如果有兩個商品，一個賣 10 元，另一個完全免費，你會選哪一個？

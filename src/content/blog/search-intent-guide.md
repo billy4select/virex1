@@ -34,7 +34,6 @@ sources:
 pillar: seo
 matrixRole: howto
 crossPillars:
-  - threads
   - monetization
 series: "SEO 從零開始"
 seriesOrder: 2

@@ -5,8 +5,6 @@ publishedDate: '2026-10-28'
 author: '比利陳｜行銷裡的路人甲'
 category: "學習、職涯與個人成長"
 pillar: 'positioning'
-crossPillars:
-  - 'monetization'
 matrixRole: 'howto'
 ---
 

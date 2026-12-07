@@ -27,8 +27,7 @@ faq:
 pillar: monetization
 matrixRole: howto
 crossPillars:
-  - positioning
-  - seo
+  - threads
 ---
 
 現在做自媒體或網路行銷，最常聽到的一句話就是「流量很重要」。品牌需要流量，電商需要流量，自媒體需要流量，連傳統企業也開始投入社群平台。於是大家研究 SEO、社群演算法、短影音、廣告投放與內容行銷，想讓更多人看見自己。

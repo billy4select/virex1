@@ -35,7 +35,6 @@ sources:
 pillar: threads
 matrixRole: howto
 crossPillars:
-  - positioning
   - monetization
 ---
 

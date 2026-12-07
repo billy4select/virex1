@@ -34,9 +34,6 @@ sources:
     url: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
 pillar: threads
 matrixRole: diagnosis
-crossPillars:
-  - positioning
-  - monetization
 ---
 
 經營 Threads 一段時間，貼文瀏覽數始終只有一兩百，可能會開始懷疑是不是自己不會寫文章，或是帳號被演算法限制了。於是開始研究各種發文技巧——有人說第一句要有吸引力，有人說要多分享故事，也有人整理出一套套容易引起討論的內容公式。這些方法確實可以參考，但我看過太多套著標準公式，最後還是沒有流量的貼文了。

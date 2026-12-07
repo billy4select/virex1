@@ -27,8 +27,7 @@ faq:
 pillar: monetization
 matrixRole: howto
 crossPillars:
-  - positioning
-  - seo
+  - threads
 ---
 
 你可能有過這種經驗。

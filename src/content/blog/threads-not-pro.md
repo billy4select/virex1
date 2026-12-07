@@ -34,9 +34,6 @@ sources:
     url: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
 pillar: threads
 matrixRole: howto
-crossPillars:
-  - positioning
-  - monetization
 ---
 
 想經營 Threads，卻不知道該分享什麼？很多人還沒開始，就先煩惱帳號定位、人設、受眾和內容主題，甚至要求自己只能專注在一兩個領域；但如果你連自己想長期分享什麼都還不知道，又怎麼可能在開始之前就把定位想清楚？

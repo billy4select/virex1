@@ -14,7 +14,6 @@ pillar: ai-workflow
 matrixRole: tool
 crossPillars:
   - threads
-  - seo
 testedAt: "2026 年於 ChatGPT、Claude 與 Gemini 逐條實測研究、寫作、會議與客服 Prompt 範本"
 testNotes: "測試各範本在真實工作素材下的輸出結構完整度，保留可直接複製替換變數的高穩定指令框架。"
 sources:

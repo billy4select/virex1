@@ -28,9 +28,6 @@ sources:
     url: "https://stripe.com/resources/more/pricing-models-101"
 pillar: monetization
 matrixRole: howto
-crossPillars:
-  - positioning
-  - threads
 ---
 
 產品或服務到底應該賣多少錢？很多人在推出商品時，第一個想到的可能是成本加上利潤，或是直接參考競爭對手的價格。但實際上，定價會牽涉商品定位、市場行情、品牌信任度、促銷安排與後續調價空間。

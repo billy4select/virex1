@@ -31,7 +31,6 @@ faq:
 pillar: monetization
 matrixRole: howto
 crossPillars:
-  - positioning
   - seo
 series: "行銷從診斷開始"
 seriesOrder: 1

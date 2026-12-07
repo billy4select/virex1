@@ -26,7 +26,6 @@ faq:
 pillar: monetization
 matrixRole: diagnosis
 crossPillars:
-  - positioning
   - seo
 series: "行銷從診斷開始"
 seriesOrder: 7

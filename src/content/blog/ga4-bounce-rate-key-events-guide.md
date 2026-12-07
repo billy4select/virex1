@@ -38,7 +38,6 @@ pillar: seo
 matrixRole: howto
 crossPillars:
   - monetization
-  - positioning
 ---
 
 打開 GA4，發現某個網頁的跳出率很高，應該怎麼辦？有人會建議增加網頁內容、改善使用者體驗，或是重新設計頁面；但在動手修改之前，我通常會先看流量來源，因為訪客為什麼進來，會直接影響他進站後的行為。

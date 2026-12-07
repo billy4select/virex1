@@ -8,7 +8,7 @@
  *
  * 致命錯誤（Exit Code 1）：
  *   1. 缺少必填 frontmatter（title, description, publishedDate, author, category, pillar, matrixRole）
- *   2. YAML 語法異常（成對引號未閉合、frontmatter 未閉合、publishedDate / updatedDate 無法解析為合法日期、pillar / matrixRole 非法值）
+ *   2. YAML 語法異常（成對引號未閉合、frontmatter 未閉合、publishedDate / updatedDate 無法解析為合法日期、pillar / matrixRole / crossPillars 非法值或重複／自指）
  *   3. category 不在四大核心主題內
  *   4. 全文出現已停用的 kit.com
  *   5. /images/... 圖片不存在於 public/，或 /blog/...、/topics/... 內部連結指向不存在頁面或舊版路徑
@@ -181,6 +181,7 @@ function parseFrontmatter(content) {
       data: {},
       body: content,
       errors: ['檔案開頭缺少 YAML frontmatter 分隔線 (---)'],
+      crossPillarsMeta: { present: false, items: [], invalidType: false },
     };
   }
 
@@ -190,6 +191,7 @@ function parseFrontmatter(content) {
       data: {},
       body: '',
       errors: ['YAML frontmatter 未正確以 --- 閉合'],
+      crossPillarsMeta: { present: false, items: [], invalidType: false },
     };
   }
 
@@ -197,7 +199,9 @@ function parseFrontmatter(content) {
   const body = content.slice(match[0].length);
   const lines = rawYaml.split(/\r?\n/);
   const data = {};
+  const crossPillarsMeta = { present: false, items: [], invalidType: false };
 
+  let currentTopKey = null;
   let currentBlockKey = null;
   let blockIndent = null;
   let blockLines = [];
@@ -236,6 +240,21 @@ function parseFrontmatter(content) {
 
     // 縮排行（陣列元素或巢狀物件欄位）
     if (/^\s+/.test(line)) {
+      if (currentTopKey === 'crossPillars') {
+        const listMatch = trimmed.match(/^-\s*(.*)$/);
+        if (!listMatch) {
+          crossPillarsMeta.invalidType = true;
+        } else {
+          const { value: itemVal, error: itemErr } = parseQuotedScalar(listMatch[1]);
+          if (itemErr) {
+            errors.push(`YAML 第 ${lineNo} 行（crossPillars）語法異常：${itemErr}`);
+          } else if (itemVal !== null && itemVal !== '') {
+            crossPillarsMeta.items.push(itemVal);
+          }
+        }
+        continue;
+      }
+
       const subMatch = trimmed.match(/^(?:-\s+)?(?:([A-Za-z0-9_-]+)\s*:\s*)?(.*)$/);
       if (subMatch) {
         const subVal = subMatch[2] ?? '';
@@ -258,17 +277,25 @@ function parseFrontmatter(content) {
 
     const key = topMatch[1];
     const rest = topMatch[2].trim();
+    currentTopKey = key;
 
     if (rest === '|' || rest === '>' || rest === '|-' || rest === '>-') {
       currentBlockKey = key;
       blockIndent = null;
       blockLines = [];
+      if (key === 'crossPillars') {
+        crossPillarsMeta.present = true;
+        crossPillarsMeta.invalidType = true;
+      }
       continue;
     }
 
     if (rest === '') {
       // 可能是下一行開始的陣列或物件
       data[key] = '__NESTED__';
+      if (key === 'crossPillars') {
+        crossPillarsMeta.present = true;
+      }
       continue;
     }
 
@@ -278,12 +305,30 @@ function parseFrontmatter(content) {
       data[key] = null;
     } else {
       data[key] = value;
+      if (key === 'crossPillars') {
+        crossPillarsMeta.present = true;
+        if (typeof value === 'string' && value.startsWith('[') && value.endsWith(']')) {
+          const inner = value.slice(1, -1).trim();
+          if (inner !== '') {
+            for (const rawItem of inner.split(',')) {
+              const { value: itemVal, error: itemErr } = parseQuotedScalar(rawItem);
+              if (itemErr) {
+                errors.push(`YAML 第 ${lineNo} 行（crossPillars）語法異常：${itemErr}`);
+              } else if (itemVal !== null && itemVal !== '') {
+                crossPillarsMeta.items.push(itemVal);
+              }
+            }
+          }
+        } else if (value !== 'null' && value !== '~') {
+          crossPillarsMeta.invalidType = true;
+        }
+      }
     }
   }
 
   flushBlock();
 
-  return { data, body, errors };
+  return { data, body, errors, crossPillarsMeta };
 }
 
 /**
@@ -605,7 +650,12 @@ function main() {
     const fileErrors = [];
 
     // 1. 解析 Frontmatter 與 YAML 語法
-    const { data, body, errors: yamlErrors } = parseFrontmatter(content);
+    const {
+      data,
+      body,
+      errors: yamlErrors,
+      crossPillarsMeta,
+    } = parseFrontmatter(content);
     for (const err of yamlErrors) {
       fileErrors.push(err);
     }
@@ -654,7 +704,7 @@ function main() {
       );
     }
 
-    // 5. pillar / matrixRole 枚舉值驗證
+    // 5. pillar / matrixRole / crossPillars 驗證
     if (
       data.pillar &&
       data.pillar !== '__NESTED__' &&
@@ -668,6 +718,30 @@ function main() {
       !VALID_MATRIX_ROLES.has(data.matrixRole)
     ) {
       fileErrors.push(`matrixRole 值無效：「${data.matrixRole}」`);
+    }
+    if (crossPillarsMeta.present) {
+      if (crossPillarsMeta.invalidType) {
+        fileErrors.push(
+          `[${slug}] crossPillars 格式無效：必須為陣列清單（可留空或不設定）`
+        );
+      } else {
+        const seenCross = new Set();
+        for (const cp of crossPillarsMeta.items) {
+          if (!VALID_PILLARS.has(cp)) {
+            fileErrors.push(
+              `[${slug}] crossPillars 包含無效值：「${cp}」（允許值：${[...VALID_PILLARS].join(' / ')}）`
+            );
+          } else if (data.pillar && cp === data.pillar) {
+            fileErrors.push(
+              `[${slug}] crossPillars 不可包含文章自身的 pillar：「${cp}」`
+            );
+          }
+          if (seenCross.has(cp)) {
+            fileErrors.push(`[${slug}] crossPillars 包含重複值：「${cp}」`);
+          }
+          seenCross.add(cp);
+        }
+      }
     }
 
     // 6. 禁用已停用的 kit.com

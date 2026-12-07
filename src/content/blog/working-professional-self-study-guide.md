@@ -32,9 +32,6 @@ sources:
     url: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
 pillar: positioning
 matrixRole: howto
-crossPillars:
-  - ai-workflow
-  - threads
 ---
 
 很多上班族想利用下班時間學習，卻常常不知道該從哪裡開始。有人買了線上課程，有人訂閱電子報、追蹤各種教學頻道，也有人每天利用通勤時間看書、聽 Podcast，希望能持續吸收新知識。這些方式都沒有問題，但有時候我們會花很多時間學習，卻不知道學到的東西什麼時候才能派上用場。

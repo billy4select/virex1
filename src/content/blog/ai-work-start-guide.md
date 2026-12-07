@@ -35,9 +35,6 @@ sources:
     url: "https://ai.google.dev/gemini-api/docs"
 pillar: ai-workflow
 matrixRole: howto
-crossPillars:
-  - positioning
-  - seo
 ---
 
 上班族想開始使用 AI，常會先遇到幾個問題：該用 ChatGPT、Gemini 還是 Claude？要不要先學 Prompt？有哪些工作適合交給 AI？這些問題都可以研究，但如果還沒有實際用過 AI，很容易花了不少時間看工具介紹，卻仍然不知道它能不能幫上自己的工作。

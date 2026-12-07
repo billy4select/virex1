@@ -34,9 +34,6 @@ sources:
     url: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
 pillar: positioning
 matrixRole: howto
-crossPillars:
-  - monetization
-  - threads
 ---
 
 收到新的工作機會，很多人第一時間會比較薪水、職稱、公司規模，以及未來有沒有更好的發展；但我認為，轉職前應該先想一件事：現在的工作有什麼地方需要改變？如果目前的工作穩定，收入也符合需求，生活沒有受到太大影響，那為什麼一定要換工作？

@@ -5,8 +5,6 @@ publishedDate: '2026-10-16'
 author: '比利陳｜行銷裡的路人甲'
 category: "工作方法與 AI"
 pillar: 'ai-workflow'
-crossPillars:
-  - 'positioning'
 matrixRole: 'howto'
 ---
 

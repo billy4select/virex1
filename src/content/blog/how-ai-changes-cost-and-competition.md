@@ -21,8 +21,7 @@ faq:
 pillar: monetization
 matrixRole: howto
 crossPillars:
-  - positioning
-  - seo
+  - ai-workflow
 ---
 
 多數企業談 AI，都在聊「可以用來做什麼」：寫文案、回客服、整理會議、生圖片。

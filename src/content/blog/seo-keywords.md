@@ -31,7 +31,6 @@ sources:
 pillar: seo
 matrixRole: howto
 crossPillars:
-  - positioning
   - monetization
 ---
 

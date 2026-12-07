@@ -26,7 +26,6 @@ pillar: threads
 matrixRole: howto
 crossPillars:
   - monetization
-  - positioning
 testedAt: "2026 年以自營 Threads 帳號導流至官網（www.billy4select.com）與 Substack 電子報實測整理"
 testNotes: "實測不同發文頻率、留言區互動與 4 種導流連結位置的點擊表現，驗證低壓自然導流與不推銷轉化節奏。"
 sources:

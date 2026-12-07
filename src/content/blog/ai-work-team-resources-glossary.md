@@ -12,8 +12,6 @@ series: "打造 AI 工作團隊"
 seriesOrder: 13
 pillar: ai-workflow
 matrixRole: tool
-crossPillars:
-  - positioning
 testedAt: "2026 年彙整大型語言模型官方技術文件與職場導入實務常見名詞"
 testNotes: "對照 OpenAI、Anthropic 與 Google 官方術語定義，將 Prompt、幻覺、上下文視窗等概念轉譯為職場白話與實務影響。"
 sources:
