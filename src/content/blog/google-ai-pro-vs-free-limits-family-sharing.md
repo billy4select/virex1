@@ -1,6 +1,6 @@
 ---
-title: "Google AI Pro（Gemini）值得買嗎（2027）？費用與額度實測"
-description: "Google AI Pro（Gemini）每月 NT$ 650 值得買嗎？這篇以整批上傳檔案、5 小時額度的實際消耗為基礎，比較 ChatGPT、Claude 的費用，並整理家庭共享規則與買後的工作流設定。"
+title: "Google AI Pro（Gemini）值得買嗎（2027）？費用、真實體驗與適用需求整理"
+description: "Google AI Pro 每月 NT$ 650 值得訂嗎？本文結合實際訂閱後的真實體驗（含生圖、寫程式與 Antigravity 專案協作感受），對照 2026 年 12 月台灣官方方案、5 TB 雲端與家庭共享規則，幫你判斷自己適不適合。"
 publishedDate: 2026-11-27T12:00:00+08:00
 updatedDate: 2026-11-28T10:30:00+08:00
 author: "比利陳｜行銷裡的路人甲"
@@ -16,191 +16,155 @@ draft: false
 schemaType: Article
 faq:
   - q: Google AI Pro 跟免費版最重要的差別是什麼？
-    a: 最大的差距在「脈絡視窗」與「用量額度」。免費版脈絡視窗只有 3.2 萬詞元，Google AI Pro 拉到 100 萬詞元（約差 31 倍），用量額度也是免費版標準限制的 4 倍，同時解鎖 Workspace 側邊欄與高階額度 NotebookLM，處理大型檔案或長對話時穩定度差很多。
-  - q: 為什麼用 Google AI Pro 整理檔案，5 小時額度好像掉得很快？
-    a: 因為 Gemini 是以「運算量」計費，每 5 小時重設一次（另有每週上限）。如果在同一個長對話裡反覆傳檔、請它整理並打包下載，系統每輪都要重新讀取前面所有歷史紀錄與檔案內容，消耗自然會加快；換任務時直接開新對話、非複雜任務把思考深度維持在低／中，額度會耐用許多。
-  - q: Google AI Pro 開家庭共享，家人的額度是各自獨立還是共用？
-    a: 依 Google One 官方說明，最多可與 5 位家人共享 Gemini App、NotebookLM 與 Workspace 進階 AI 功能（彼此檔案與對話隱私完全獨立）；但 5 TB 雲端空間、AI 點數與 Google Flow／Google Antigravity 的用量上限是全家共用同一個總池；另外 YouTube Premium Lite、Google Colab 等福利則僅限方案管理者本人使用。
-  - q: 我以前建好的 Gems 去哪裡了？會整個消失嗎？
-    a: 個人 Google 帳號（18 歲以上）的 Gems 已於 2026 年 11 月 17 日轉為唯讀，並於 2026 年 12 月 17 日移除，功能全面升級為「技能（Skills）」（企業與學校 Workspace 帳號為 2027 年轉換）。系統會協助轉換既有 Gems，但部分上傳的知識庫檔案可能不會自動移轉，務必將舊版 Gems 的重要參考檔備份下來，再重新掛載到新的 Skills 中。
-  - q: 如果之後取消訂閱 Google AI Pro，雲端硬碟超過 15 GB 的資料會被刪掉嗎？
-    a: 不會立刻被刪除，在當期計費結束前仍可正常使用。期滿後若容量超過 15 GB，帳號會進入超額凍結狀態：無法上傳新檔案、無法備份新相片，且 Gmail 會停止接收與寄出新信件，直到你清理空間回 15 GB 以下或重新訂閱為止。
+    a: 依 Google 官方說明，主要差距在「脈絡視窗」、「用量額度」與周邊生態系權益。免付費版脈絡視窗為 32K 詞元，Google AI Pro 提高到 100 萬詞元（1M）並提供免費版 4 倍用量，同時包含 5 TB 雲端空間、Workspace 內建 Gemini、高階額度 Gemini Notebook（原 NotebookLM），以及付費版 Google Antigravity 的 5 小時重設額度。
+  - q: 為什麼用 Google AI Pro 時會覺得額度消耗得比較快？
+    a: 依 Google 官方說明，Gemini 應用程式是以「運算量」計費，系統每 5 小時重設一次用量，直到達到每週上限。對話越長、任務越複雜，每一輪消耗的運算量就越高。換任務時開新對話、依難度選擇模式與思考深度，通常能讓額度更耐用。
+  - q: Google AI Pro 開家庭共享，家人的額度與福利怎麼分？
+    a: 依 Google One 官方規則，方案管理者最多可與 5 位家人共享（合計 6 人）：每位成員先用完自己的 15 GB 個人空間，再共同使用 5 TB 共享空間（檔案與對話隱私各自獨立）；AI 點數可共享但僅管理者能加購；Gemini、Gemini Notebook 與 Workspace AI 成員可使用；但 YouTube Premium Lite 個人方案與 Google Home Premium 僅限方案管理者本人，無法共享給家人。
+  - q: 原本已經訂閱 YouTube Premium，訂閱 Google AI Pro 還能用附帶的 YouTube Premium Lite 嗎？
+    a: 依 Google 台灣官方訂閱頁說明，若帳戶已訂閱 YouTube Premium 或同等方案，Google AI Pro 套裝內含的 YouTube Premium Lite 個人方案將無法啟用；此外，在 Google AI Pro 試用期間也無法使用這項福利。
+  - q: 舊版 Gemini Gems 會怎麼轉換成 Skills（技能）？
+    a: 依 Google 官方公告，個人 Google 帳戶自 2026 年 11 月起開始從 Gems 轉換為技能（Skills，個人帳戶於 2026 年 11 月 17 日轉為唯讀，並預計於 2026 年 12 月 17 日移除）；工作與學校帳戶則規劃於 2027 年分批轉換。單一技能檔案總容量上限為 100 MB，部分舊格式可能不支援，建議提前備份重要檔案。
   - q: 訂閱 Google AI Pro（NT$ 650）之後，包含免費呼叫 Gemini API 嗎？
-    a: 不包含。Google AI Pro 是面向個人 App 與 Workspace 的訂閱服務，與開發者串接程式使用的 Gemini API 屬於完全分開的計費體系。
-testedAt: 2026 年 11 月實測於 Google AI Pro 訂閱方案（網頁版繁體中文介面，適用 2027 年）
-testNotes: 以單一長對話視窗連續上傳多份檔案、反覆整理並打包下載為實測情境，功能操作、方案規格與家庭共享規則對照 Google 官方說明中心與各家公開定價頁整理。
+    a: 不包含。Google AI Pro 是面向個人 App、Workspace 與相關產品的訂閱服務，與開發者串接程式使用的 Gemini API 屬於分開計費體系。
+testNotes: "依作者實際訂閱並使用 Google AI Pro（含 Gemini 對話、生圖、寫程式與 Google Antigravity 專案協作）的主觀體驗與適用需求判斷整理；台灣官方定價、5 TB 容量、家庭共享、Gemini Notebook、Skills 與 Antigravity 方案規格均於 2026 年 12 月對照各家官方頁面查證。"
 sources:
-  - label: Google Gemini 官方方案與用量限制說明
-    url: https://support.google.com/gemini/answer/16275805?hl=zh-Hant
-  - label: Google One — Google AI Pro 方案官方介紹
-    url: https://one.google.com/intl/zh-TW_tw/about/google-ai-plans/
-  - label: Google One 家庭群組共享規則官方說明
-    url: https://support.google.com/googleone/answer/9004015?hl=en&co=GENIE.Platform%3DDesktop
-  - label: Google Gemini 官方生產力說明（技能 Skills、排程動作、Canvas 與 Workspace 整合）
-    url: https://gemini.google/tw/overview/productivity/?hl=zh-TW
+  - label: Google 台灣 Gemini 官方訂閱頁（Google AI Plus／Pro／Ultra）
+    url: https://gemini.google/tw/subscriptions/?hl=zh-TW
+  - label: Google Gemini 官方說明：方案用量限制與脈絡視窗
+    url: https://support.google.com/gemini/answer/16275805?hl=en
+  - label: Google Antigravity 官方文件：Plans 與配額規則
+    url: https://antigravity.google/docs/plans/
+  - label: Google Gemini 官方說明：關於從 Gem 轉換為技能（Skills）
+    url: https://support.google.com/gemini/answer/18560919?hl=zh-Hant
+  - label: Google Help：Learn about Gemini Notebook's plans
+    url: https://support.google.com/gemininotebook/answer/16213268?hl=en
+  - label: Google One 官方說明：家庭群組共享規則
+    url: https://support.google.com/googleone/answer/9004015?hl=en
+  - label: Google One 官方說明：Google AI Pro 會員與 YouTube Premium Lite 限制
+    url: https://support.google.com/googleone/answer/16476811?hl=en
+  - label: Anthropic 官方定價頁（Claude Plans & Pricing）
+    url: https://claude.com/pricing
+  - label: OpenAI Help Center：What is ChatGPT Plus?
+    url: https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
 pillar: ai-workflow
 matrixRole: tool
 ---
 
-最近實際用了一陣子 **Google AI Pro**（前身為 Gemini Advanced／Google One AI Premium），第一個最有感的體感其實跟大家想的不太一樣：**我覺得它 5 小時的運算額度，消耗速度算是滿快的。**
+討論 **Google AI Pro**（前身為 Gemini Advanced／Google One AI Premium）值不值得訂閱前，我想先誠實交代自己當初訂閱的背景：**我並不是因為認定 Gemini 全面勝過其他 AI 才訂的。**
 
-我平常多數的用法，都是丟一整批檔案進去請它幫我整理、檢查，然後打包成檔案讓我下載。用到一半，心裡自然冒出幾個很實際的問題：
+當初會訂閱，主要是因為剛好遇到 A5 活動半價優惠，加上自己原本就有訂閱 YouTube Premium，當時加價就能同時取得雲端空間，順便體驗付費版 AI。免費版當時在日常問答上還算夠用，但圖片生成、程式能力與使用額度都沒有達到我的期待，所以想實際試試付費版差多少。
 
-- 這樣跑下來，品質跟免費版到底有沒有差？
-- 同樣每個月花台幣 650 元左右，跟 ChatGPT、Claude 比，選哪家最划算？
-- 如果開家庭共享，家人的額度會不會互相吃掉？
-- 真的買了之後，該怎麼設定模型、思考深度跟工作流，才不會把額度白白燒完？
+**先提醒一點**：上面這段是我當初訂閱時的活動優惠與個人考量，**不能直接等同於現在的官方常態方案**。這篇文章會把「現行台灣官方方案規格」與「我實際使用後的真實感受」分開來寫，核心要回答的問題只有一個：**什麼樣的使用需求，才真的適合 Google AI Pro？**
 
-對照 Google 官方方案與用量說明後，我把「**怎麼選最划算 → 買了能做什麼 → 買後怎麼用最省額度 → 家庭共享與常見疑問**」整合成這篇完整指南，給正在評估升級或剛付費上手的人參考。
+## 一、現行台灣官方方案與價格整理（2026 年 12 月查證）
 
-## 一、怎麼選最划算？先看 Google 自家方案，再比別家費用
+![Google AI 免費版、Plus、Pro 與 Ultra 方案定位對照](/images/blog/google-ai-plan-comparison.svg)
 
-![Google AI 免費版、Pro 與 Ultra 方案定位與適用族群對照圖](/images/blog/google-ai-plan-comparison.svg)
+### 1. Google 台灣官方各階方案對照
 
-### 1. Google 自家方案怎麼分？（2027 台灣最新定價）
+依 Google 台灣官方訂閱頁與說明中心（2026 年 12 月查證），Google 個人 AI 方案分為以下階梯：
 
-Google 已將旗下個人 AI 訂閱整併為 **Google AI** 系列方案。先看懂各階差距，才不會為了用不到的功能多花錢：
-
-| 方案名稱 | 台灣官方月費 | 模型與用量上限 | 脈絡視窗（單次讀檔量） | Google One 雲端空間 | 每月 Flow 影音點數 | 適合對象 |
+| 方案名稱 | 台灣官方月費 | Gemini App 用量與模型 | 脈絡視窗 | Google One 雲端空間 | 每月 Flow 點數 | Gemini Notebook（原 NotebookLM） |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **免費版** | NT$ 0 | 標準限制（簡單提問預設自動轉 Flash-Lite） | 3.2 萬詞元（32K） | 15 GB | 有限體驗 | 偶爾查資料、翻譯、寫短文的人 |
-| **Google AI Plus** | NT$ 165 | 免費版 2 倍用量 | 12.8 萬詞元（128K） | 400 GB | 200 點 | 預算有限、日常寫文案與整理一般文件的上班族 |
-| **Google AI Pro** | **NT$ 650** | 免費版 4 倍用量＋開放 Gemini 4 Argon 等進階模型 | **100 萬詞元（1M，約 1,500 頁文字）** | **5 TB**（可與 5 位家人共享） | 1,000 點 | 常丟大批資料整理、需要大雲端空間與 Workspace 整合者 |
-| **Google AI Ultra 5x** | NT$ 3,300 | Pro 的 5 倍用量（約免費版 20 倍） | 100 萬詞元（1M） | 20 TB | 10,000 點 | 頻繁生成 AI 影片、重度開發或常撞 Pro 上限者 |
-| **Google AI Ultra 20x** | NT$ 6,500 | Pro 的 20 倍用量（約免費版 80 倍） | 100 萬詞元（1M） | 30 TB | 25,000 點 | 極高運算與大量商業影音產製需求者 |
+| **免付費** | **NT$ 0** | 標準限制；含 Gemini 4 Hydrogen | 32K 詞元 | 15 GB | 有限體驗 | 100 本／每本 50 來源 |
+| **Google AI Plus** | **NT$ 165** | 免費版 2 倍用量；Gemini 4 Hydrogen | 128K 詞元 | 400 GB（另部分通路提供 2 TB 選項） | 200 點 | 200 本／每本 100 來源 |
+| **Google AI Pro** | **NT$ 650** | 免費版 4 倍用量；Gemini 4 Neon、Gemini 4 Hydrogen | **1M（100 萬詞元，約 1,500 頁）** | **5 TB**（可與 5 位家人共享） | 1,000 點 | **500 本／每本 300 來源** |
+| **Google AI Ultra 5x** | **NT$ 3,300** | Pro 的 5 倍用量；Gemini 4 Carbon、Neon、Hydrogen | 1M（100 萬詞元） | 20 TB 起 | 10,000 點 | 500 本／每本 500 來源（20 TB 方案） |
+| **Google AI Ultra 20x** | **NT$ 6,500** | Pro 的 20 倍用量；Gemini 4 Carbon、Neon、Hydrogen 最高權限 | 1M（100 萬詞元） | 30 TB | 25,000 點 | 500 本／每本 600 來源（30 TB 方案） |
 
-*註：Google AI Pro 公開月費為 NT$ 650，年繳方案或季節性優惠以個人訂閱結帳頁顯示為準。*
+*註：不同 Google 產品介面提供的模型清單不同——以 Google AI Pro 為例，Gemini App 開放 **Gemini 4 Neon 與 Gemini 4 Hydrogen**；Google 搜尋 AI 模式開放 **Gemini 4 Carbon 與 Gemini 4 Neon**；付費版 Google Antigravity 則開放 **Gemini 4 Neon、Gemini 4 Carbon、Gemini 4 Hydrogen** 及付費層級第三方模型。年繳與限時促銷以個人結帳頁顯示為準。*
 
-### 2. 跟免費版相比，回答品質真的比較好嗎？
+### 2. Google AI vs ChatGPT vs Claude 官方方案比較（客觀規格）
 
-老實講，如果你只是拿來問一句簡單問題、寫個信件主旨，免費版跟 Google AI Pro 的回答品質，單看那一兩句其實很難分出天壤之別。
+以下僅整理截至 2026 年 12 月各家官方頁面公開的方案價格與主要功能，不做客觀能力排名：
 
-但只要你開始拿它來「**讀大量資料**」或「**做連續幾十輪的專案整理**」，兩邊的差距就會馬上拉開：
-
-- **脈絡視窗差了約 31 倍**：免費版只有 3.2 萬詞元，丟大檔或長對話很快就會忘記前面講過的規則；Pro 拉到 100 萬詞元（約 1,500 頁文字），一次塞進整包專案資料也不會輕易失憶。
-- **4 倍額度與尖峰期優先權**：免費版在尖峰期較早被限流，跑幾輪檔案處理或 Deep Research 就會卡住；Pro 不只給 4 倍用量，額度用完時還能切到 Flash-Lite 續聊，或依需求額外加購 AI 點數。
-
-所以付費買 Google AI Pro，買到的多半不是「單句話變聰明十倍」，而是**一次塞進大批資料不失憶的容量，加上更穩定的工作續航力**。如果你連免費工具都還沒跑順，可以先看我整理的 [免費 AI 工具推薦與比較：ChatGPT、Gemini、Claude 怎麼選](/blog/ai-work-team-lesson-02/)，確定自己常撞到上限再升級。
-
-### 3. Google AI vs ChatGPT vs Claude 怎麼選？
-
-如果把台灣目前最主流的三家付費 AI 放在一起比，從入門檔到主力檔各有定位：
-
-| 比較項目 | Google AI（Gemini） | ChatGPT | Claude |
+| 比較項目 | Google AI | ChatGPT（OpenAI） | Claude（Anthropic） |
 | :--- | :--- | :--- | :--- |
-| **最便宜付費入門檔** | **Google AI Plus：NT$ 165／月**（三家門檻最低） | **ChatGPT Go：NT$ 270–290／月**（US$ 8） | 無低價檔，最低即為 Pro |
-| **主力付費方案月費** | **Google AI Pro：NT$ 650／月** | **ChatGPT Plus：NT$ 690／月**（US$ 20，僅月繳） | **Claude Pro：US$ 20／月**（約 NT$ 600–636；年繳 US$ 200，月均約 US$ 17） |
-| **重度／頂級方案** | Ultra 5x NT$ 3,300／20x NT$ 6,500 | Pro 100／200／500 美元（台灣 NT$ 3,300 起） | Max US$ 100／Ultra US$ 200 |
-| **核心優勢** | Google 生態系整合、1M 長脈絡、Deep Research、NotebookLM 高額度 | 功能最均衡、GPT-6 進階推理、深度研究、內建 Codex 與無廣告體驗 | 長文中文自然度與邏輯細膩度佳、內建 Claude Code、Artifacts 與文件協作強 |
-| **附加周邊價值** | **5 TB 雲端空間**、Gmail／Docs 側邊欄、Flow 影音點數、YouTube Premium Lite（限本人） | 完整影像生成與即時語音互動生態 | 無生圖或影音功能，專注文字、檔案建立與程式開發 |
+| **低價付費入門檔** | **Google AI Plus：NT$ 165／月** | **ChatGPT Go**（低價入門，無限日常文字聊天；台灣實際售價依定價頁／結帳頁顯示） | 無低價入門檔，最低即為 Pro |
+| **主力付費方案** | **Google AI Pro：NT$ 650／月** | **ChatGPT Plus：US$ 20／月**（月繳；台灣支援多幣別計費，實際台幣依結帳頁為準） | **Claude Pro：US$ 20／月**（月繳）或 **US$ 200／年**（年繳，月均約 US$ 17） |
+| **高階方案** | Ultra 5x NT$ 3,300／Ultra 20x NT$ 6,500 | Pro 100（US$ 100）／Pro 200（US$ 200）／Pro 500（US$ 500） | Max（US$ 100／月，5x）／Ultra（US$ 200／月，10x 週額度，已驗證帳號無 5 小時上限） |
+| **主要內建功能與額度特色** | 1M 脈絡視窗、**5 TB 雲端**、Workspace 側邊欄、Gemini Notebook、Google Antigravity 代理額度、YouTube Premium Lite 個人方案（受條件限制） | 進階模型、搜尋、生圖、語音、記憶體、專案／自訂 GPT、深度研究、Work、Space、Codex（2026 年 12 月起 Plus／Pro 與 Codex 共用 token 額度，一般即時聊天 Instant chat 不扣共用額度） | 5 小時＋每週動態上限、Projects（含 RAG 知識庫擴充）、Artifacts、Claude Code（1M 上下文視窗依模型而異） |
 
-如果讓我依預算跟工作習慣來挑，其實很好分：
+## 二、實際訂閱後的真實體驗：哪些有感、哪些不如預期？
 
-- **預算只想壓在台幣 300 元以內**：想試水溫選 **Google AI Plus（NT$ 165）** 門檻最低；習慣 ChatGPT 生態可看 **ChatGPT Go**。
-- **主力預算在台幣 650 元上下**：
-  - 工作檔案都在 Google 雲端硬碟、常做大批資料整理與研究，又剛好需要 5 TB 家庭雲端空間 → **Google AI Pro** 綜合 CP 值最高。
-  - 最重視中文長文自然度、深度編輯或寫程式，且願意年繳壓低月費 → **Claude Pro** 最順手。
-  - 想在單一介面搞定聊天、深度推理、生圖與程式輔助 → **ChatGPT Plus** 最均衡。
+以下完全是我個人實際訂閱使用後的主觀感受，不是標準化測試或客觀模型排名：
 
-## 二、如果買了 Google AI Pro，到底可以做什麼？
+1. **額度消耗比原先想像快**：實際使用時，感覺運算額度的消耗速度比原本預期快（屬個人主觀體感，非量化測試）。
+2. **圖片生成：額度變多，但品質仍未達期待**：付費後生圖額度確實增加，但對我來說生成品質並沒有因此達到期待——**真實照片風格相對較弱**，簡單的插圖、插畫風格勉強可用；比較明顯的優點是**圖片中帶英文文字時，正確率相對較高**。
+3. **寫程式的體驗明顯有感**：因為上下文空間變大，多輪修改程式時比較穩定，比較能維持前一版程式碼的結構，也較能理解整個網站的架構。
+4. **Gemini 對話與其他影音功能**：Gemini 對話本身很適合用來諮詢討論；Google AI Pro 雖然塞了很多功能，但每項都有使用限制，像影片、音樂這類功能其實不容易大量使用。
+5. **Google 生態系整合是明顯優勢**：如果你的檔案本來就都在 **Google Drive、Gmail、Google 文件與 Gemini Notebook（原 NotebookLM）** 裡，跨工具整合的順暢度會比單獨用一個聊天工具方便許多。
 
-NT$ 650 買到的不只是聊天框，而是一整組綁在 Google 帳號裡的工作組合包：
+## 三、我認為最有價值的環節：Google Antigravity 專案協作
 
-- **超長文件與跨檔整理**：一次丟入多份 PDF、逐字稿或程式碼做盤點、檢查與打包下載，並可存取強調長流程推論的 Gemini 4 Argon 等進階模型。
-- **Deep Research 深度研究**：自動擬定研究計畫、掃描數十個網頁產出附出處連結的長篇報告，還能一鍵匯出成 Google 文件。
-- **技能 Skills（原 Gems）**：把寫作語氣、週報模板或審稿規則存成可重複呼叫的助手，在任何對話裡隨時喚醒與疊加。
-- **Canvas 協作畫布**：右側獨立編輯區，可反白局部段落改寫，或直接預覽互動式網頁與試算小工具。
-- **Google Workspace 側邊欄**：直接內嵌在 Gmail、Google 文件、試算表與簡報右側，省去反覆複製貼上。
-- **高階額度 Gemini Notebook（原 NotebookLM）**：建立只鎖定上傳來源的專屬研究庫（單本來源上限從 50 個拉高到 300 個），適合查原文引用與生成語音摘要。
-- **雲端空間與影音點數**：含 5 TB Google One 空間、每月 1,000 點 Google Flow 影音創作點數，以及部分帳號隨附的 YouTube Premium Lite（詳見下方家庭共享限制）。
+對我個人而言，Google AI Pro 整套方案裡，**Google Antigravity** 的價值尤其重要——這也是為什麼不該把 Google AI Pro 只看成「比較貴的 Gemini 聊天框」。
 
-## 三、真的買的人該怎麼用？把額度與功能用到極致的實戰教學
+### 1. 先釐清官方授權規則（Antigravity 不是必須付費才能用）
 
-![Google AI Pro 依任務難度分配額度的分工圖](/images/blog/google-ai-pro-workflow-routing.svg)
+依 Google Antigravity 官方文件（`antigravity.google/docs/plans/`，2026 年 12 月查證）：
 
-### 1. 開通後先檢查 2 個設定
+- **個人免付費就能使用**：個人 Google 帳戶免費即可使用 Antigravity（含無限 Tab 補全與 CLI 等功能），提供**每週重設**的額度與 Gemini 4 Hydrogen。
+- **Google AI Plus 與免付費同級**：訂閱 Google AI Plus 在 Antigravity 上拿到的仍是與免付費相同的每週重設等級。
+- **正式付費 Google AI Pro**：升級為**每 5 小時重設**的高配額（直到達每週上限），並開放存取 **Gemini 4 Neon、Gemini 4 Carbon、Gemini 4 Hydrogen** 及付費層級第三方模型（但**標準試用與促銷試用版 Pro 的權益與配額可能低於正式付費版**）。
+- **Google AI Ultra**：享有更高／最高每 5 小時重設額度與完整模型存取（Google Workspace 帳戶不包含 Antigravity 方案）。
 
-1. **開啟 Google Workspace 擴充權限**：到 Gemini 網頁版左下角「設定 → 應用程式（Extensions）」，確認 **Google Workspace（Gmail、雲端硬碟、文件）** 與日曆開關已打開，之後才能在對話框直接抓自己的雲端檔案。
-2. **確認活動紀錄與資安底線**：關閉「保留活動紀錄」可讓對話只留 72 小時且不參與訓練，但會同時停用排程任務與部分技能功能；處理公司機密資料前，務必先去識別化（詳見 [AI 資料安全與機密把關原則](/blog/ai-output-quality-check/)）。
+### 2. 我在網站與專案維護上的實際感受
 
-### 2. 為什麼整理檔案 5 小時額度掉得這麼快？先學會省額度三招
+對有在維護網站或處理多檔案專案的人來說，Antigravity 解決的是一個很實際的痛點：
 
-一開始我也以為額度是照「發問次數」算的，後來對照官方規則才知道，Gemini 是以**實際運算量**計費，每 5 小時重設一次（並搭配每週上限）。
+- **能直接讀取多個專案檔案，理解檔案之間的關係**，而不必每次手動複製貼上單一檔案。
+- **能協助判斷該修改哪個位置**，並在改完之後一起盤點、檢查整體結果。
+- **可直接透過 GitHub 讀取、確認與推送專案資料**，大幅減少來回下載、上傳與搬運檔案的瑣碎動作。
 
-問題往往出在使用習慣上：當你在**同一個對話視窗**裡上傳一整包專案檔、來回討論二十幾輪、請它批次修改再打包下載時，系統**每一輪都必須把前面整串對話紀錄加上檔案內容全部重新讀過一遍**。對話越長，每一句燒掉的運算量就越重。
+如果你平常的工作不碰程式或網站專案，這塊價值你可能完全無感；但只要你有維護網站或程式碼的需求，Antigravity 會是評估 Google AI Pro 時非常關鍵的加分項。
 
-想讓 5 小時額度耐用很多，養成這三個習慣最有效：
+## 四、工具怎麼搭配？Gemini、Antigravity 與四個常見工作流
 
-- **習慣一：做完一批就開新對話**。官方說明直接點明，換一個新主題或整理完一批檔案後，就立刻開一個乾淨的新對話，不要一個視窗從早聊到晚。
-- **習慣二：簡單事用快速模型，困難事才開進階模型**。改錯字、短句翻譯、信件潤飾用輕量快速模式就好；跨檔案分析、複雜推演才切到 Gemini 4 Argon 等高階模型。
-- **習慣三：善用「低／中／高」思考深度（Thinking Effort）**。點擊輸入框下方的模型名稱後，除了切模型，也能調整低、中、高三檔思考深度（預設為低）。別永遠開最高，建議照任務分級：
+![Google AI Pro 依使用情境搭配 Gemini、Antigravity 與 Gemini Notebook 分工圖](/images/blog/google-ai-pro-workflow-routing.svg)
 
-| 思考深度 | 適合的任務類型 | 速度與額度體感 | 常見操作範例 |
-| :--- | :--- | :--- | :--- |
-| **低（Low）** | 明確規則轉換、改錯字、短句翻譯、快速問答 | 反應最快、額度消耗最低，不會過度加戲 | 逐字稿去贅字、段落轉表格、抓出信件裡的日期與金額 |
-| **中（Medium）** | **日常工作主力預設**。有架構的寫作、摘要與一般分析 | 速度與邏輯品質最平衡，涵蓋八成日常工作 | 擬定文章大綱、寫專案週報、草擬客戶回覆、基礎競品整理 |
-| **高（High）** | 多變數決策、抓提案盲點、跨多份長文件比對、程式除錯 | 等待時間長、5 小時額度消耗最快，但推論最嚴謹 | 一次丟入多份財報與訪談找矛盾點、審查企劃漏洞、設計定價策略 |
+除了 Antigravity 之外，Google AI Pro 原本就內建幾個常見工具。以下整理一般通用的設定與分工建議（屬一般方法整理，實際可依自己的任務取用）：
 
-### 3. 分清楚什麼時候用「對話」，什麼時候交給「任務」
+### 1. 省額度的兩個基本習慣
 
-不要把所有事都混在聊天框裡，建議把工作切成兩種節奏：
+依 Google 官方說明，Gemini 以**實際運算量**計算每 5 小時重設額度（並有每週上限）。如果在同一個長對話視窗不斷延續不同任務，每一輪都會重讀前面的歷史紀錄。實務上最簡單的省額度做法是：
 
-- **一般「對話（Chat）」**：適合需要來回討論、看第一步結果再修正第二步的工作，例如腦力激盪、專案改稿、深度分析。
-- **「排程動作（Scheduled actions）」與「任務模式（Tasks）」**：
-  - **排程動作**：適合規則明確的例行情報追蹤。直接在對話框下指令（例如「每週一早上 8:00，整理過去 7 天台灣電商與 AI 工具更新，濃縮在 5 點並附來源」），或在設定中管理，最多可同時啟用 10 個排程任務。由於內容是提前跑好，適合每日行程、未讀信摘要與週報素材，但不適合需要分秒即時報價的股價查詢。
-  - **Chat／Task 雙模式切換**：Google 已逐步推送「Chat（對話）→ Task（任務）」介面切換，讓 AI 在獨立環境下串聯應用程式跑完多步驟待辦。當你的帳號看到此開關時，就把「要討論的」留在 Chat，把「明確要代辦跑流程的」交給 Task。
+- **換任務就開新對話**：不要一個視窗從早聊到晚。
+- **依難度切模式與思考深度**：簡單翻譯或改錯字用輕量快速模式即可，多檔案比對或複雜推演才切到高思考深度。
 
-### 4. 四個最容易回本的核心工作流
+### 2. 四個常見內建工作流（一般用法整理）
 
-#### 工作流 A：Deep Research——按下開始前，先「編輯研究計畫」
+- **工作流 A｜Deep Research（外部研究）**：下指令時先鎖定對象、年份、地區與輸出格式，並在系統列出研究計畫後先「編輯計畫」刪掉離題章節再執行，完成後可匯出至 Google 文件再逐項核對來源。
+- **工作流 B｜技能 Skills（原 Gems，重複 SOP）**：依 Google 官方公告，個人 Google 帳戶自 2026 年 11 月起開始由 Gems 轉換為技能（個人帳戶於 2026 年 11 月 17 日轉為唯讀，並**將於 2026 年 12 月 17 日移除**；工作與學校帳戶則規劃於 **2027 年**分批轉換）。單一技能檔案總容量上限為 **100 MB**，適合存放固定寫作規則或審稿模板，在對話中呼叫使用。
+- **工作流 C｜Canvas ＋ Workspace 側邊欄（局部修稿與辦公整合）**：寫長文時可用 Canvas 在右側反白局部段落微調；在 Gmail、Google 文件或試算表右側開啟 Gemini 側邊欄可直接摘要長信或抓雲端資料。
+- **工作流 D｜Gemini Notebook（原 NotebookLM，內部資料查證）**：適合把多份參考文件放進同一本筆記本做鎖定來源的交叉查詢與引用。官方配額上，免付費為 100 本／每本 50 來源，Google AI Pro 提高到 **500 本／每本 300 來源**（Ultra 20 TB 為每本 500 來源、30 TB 為每本 600 來源）。
 
-不要只丟一句「幫我研究台灣咖啡市場」，這只會拿到像百科全書的空泛長文。正確做法是：
+> 想看完整的筆記本整理與查證做法，可另外參考 [NotebookLM 教學（2027）：功能實測、提問指令與知識庫](/blog/notebooklm-complete-guide-2026/)。
 
-1. 第一句就鎖死**對象、年份、地區、排除項與表格格式**（例如「排除基礎名詞解釋，優先找 2026–2027 台灣公開調查數據並附連結」）。
-2. 系統列出「研究計畫」後，先點**編輯計畫**，刪掉離題章節、補上你最想追問的 1–2 個子題再執行。
-3. 報告生成後立刻點擊**匯出至 Google 文件**，抽查關鍵數字的原始來源連結確認沒過期，就能直接進提案。
+## 五、家庭共享規則與 YouTube Premium Lite 限制（訂前必看）
 
-#### 工作流 B：技能 Skills（原 Gems）——把重複 SOP 存成一鍵呼叫
+![Google AI Pro 家庭群組三種福利分級圖](/images/blog/google-ai-family-sharing-3-tiers.svg)
 
-自 2026 年 11 月 17 日起，個人帳號的舊版 **Gems** 已轉為唯讀，並於 **12 月 17 日移除**，功能全面升級為更彈性的 **技能（Skills）**。
+很多人評估 Google AI Pro 是看中 Google One 最多可與 5 位家庭成員共享（合計 6 人）。依 Google One 官方說明，權益分為三層，務必先看清楚：
 
-- **建立入口**：左側選單「自訂（Customize）→ 技能（Skills）」，除了寫定指令與觸發條件，單一技能最高可掛載 100 MB 的歷史範本檔案（上限可啟用 100 個技能）。
-- **實戰用法**：不用再切去獨立分頁，在任何一般對話輸入 **`/`**（並逐步開放 `@`）就能喚醒，還能**在同一條對話裡同時疊加多個技能**——例如先套用 `/會議摘要` 抓決議，再疊加 `/我的寫作語氣` 直接改寫成對外信件。
+1. **家庭共用池**：**5 TB 雲端儲存空間**與 **AI 點數**由家庭群組共同使用（每位成員會先用完自己的 15 GB 個人空間，才會開始計入 5 TB 共享空間；僅方案管理者可加購 AI 點數或升降方案）。
+2. **家庭成員可使用、且隱私獨立**：**Gemini App**、**Gemini Notebook** 與 **Google Workspace** 進階 AI 功能可供成員使用，且彼此的檔案、相簿與對話紀錄完全隔離，其他人看不到你的紀錄。
+3. **僅限方案管理者本人（不可共享）**：
+   - **YouTube Premium Lite 個人方案**：僅限方案管理者本人使用、不可共享給家人、**試用期間不適用**；而且依 Google 台灣官方訂閱頁說明，**若你原本就已經訂閱 YouTube Premium 或同等方案，這個套裝內含的 YouTube Premium Lite 將無法重複啟用**。
+   - **Google Home Premium** 等其他管理者限定福利亦不共享給家庭成員。
 
-#### 工作流 C：Canvas 局部改稿 ＋ Workspace 側邊欄
+## 六、所以，誰真的適合 Google AI Pro？
 
-- **Canvas 協作畫布**：寫長文或企劃書時打開 Canvas，右側會展開獨立編輯區。只要用滑鼠反白覺得寫太抽象的段落請它單獨改寫，其他滿意段落完全不會被亂動，改完一鍵匯出 Google 文件。
-- **Workspace 側邊欄**：在 Gmail 點右上角 Gemini 圖示摘要長信串並草擬回覆；在 Google 文件用 `@` 抓雲端硬碟舊報告起草新大綱；在試算表請它寫 `QUERY` 或 `XLOOKUP` 公式。記得把雲端檔名加上日期與「定案」標記，避免它抓錯舊版本。
+最後回到最核心的判斷問題：**你到底需不需要訂 Google AI Pro？**
 
-#### 工作流 D：Gemini ＋ NotebookLM（Gemini Notebook）三段接力
+以我自己的使用經驗與判斷來說，**我並不推薦一般人單純看到功能表很滿就跟著訂閱**：
 
-訂閱 Google AI Pro 同時就拿到高階額度的 **Gemini Notebook（原 NotebookLM）**，兩者最強的搭配方式是分工接力：
-
-1. **第一棒（外部廣度搜集）→ Gemini Deep Research**：掃描公開市場報告與競品資訊，一鍵匯出成 Google 文件。
-2. **第二棒（內部深度查證）→ Gemini Notebook**：把那份 Google 文件，連同內部財報、PDF 與訪談逐字稿放進同一本筆記本（Pro 上限達 300 個來源），專心做「只看上傳來源、附原文引用」的交叉比對與語音摘要（操作見 [NotebookLM (Gemini Notebook) 教學](/blog/notebooklm-complete-guide-2026/)）。
-3. **第三棒（正式撰寫與精修）→ 回到 Gemini**：先在一般對話框套用你的寫作技能搭配「中」思考深度產出初稿（因目前 Canvas 模式尚未支援直接呼叫技能），架構與語氣到位後再進 Canvas 做局部微調，最後照 [AI 生成內容的交付前查證做法](/blog/ai-output-quality-check/) 把關交付。
-
-## 四、家人帳號的額度共用嗎？3 種福利分級一次看懂
-
-![Google AI Pro 家庭群組的三種福利分級](/images/blog/google-ai-family-sharing-3-tiers.svg)
-
-很多人訂閱 Google AI Pro 是看中 Google One 可以最多與 5 位家人共享（共 6 人），覺得攤下來很划算。但依 Google One 家庭共享官方說明，並不是每個人都各自拿到一份完整獨立的福利，要分三種狀況看：
-
-1. **全家共用同一個總池（會互相消耗）**
-   5 TB 雲端儲存空間、AI 點數（AI credits），以及部分產品如 **Google Flow** 與 **Google Antigravity** 的用量上限，都是整個家庭群組一起扣同一份總額度，不能把方案上的點數乘以 6 來算。
-2. **家人都能使用、且隱私獨立的 AI 服務**
-   **Gemini App**、**NotebookLM（Gemini Notebook）** 以及 **Google Workspace** 裡的進階 AI 功能，加入家庭群組的成員都可以一起用；而且每個人的雲端檔案、相簿跟對話紀錄完全分開，其他人看不到你的紀錄。
-3. **只限方案管理者本人、無法共享的福利**
-   **YouTube Premium Lite**（或加購項目）、**Google Home Premium**、**Google Colab** 以及 **Google Developer Program** 的進階福利，都只有主帳號本人能用，家人帳號吃不到。
-
-## 五、誰真的需要升到 Google AI Pro？
-
-回到我最常用的篩選標準：**先看你平常的工作瓶頸在哪，不要看功能表很滿就刷卡。**
-
-- **維持免費版或 NT$ 165 Plus 就夠的人**：每天只是偶爾查資料、寫短文案、翻譯信件，還沒遇過檔案塞不下或頻繁撞上限的狀況。
-- **升到 NT$ 650 Google AI Pro 很有感的人**：跟我一樣常常需要一次丟進整個資料夾、長篇 PDF 或幾十份文字檔請 AI 連續整理打包，平時重度依賴 Google Workspace 與 NotebookLM，而且剛好有 5 TB 家庭雲端備份需求。
-
-記得養成「**每換一個任務就開新對話＋依難度切思考深度**」的習慣，才不會把付費額度白白燒在重讀舊紀錄上。
+- **較適合評估 Google AI Pro 的人**：
+  - 本身就有 **5 TB 大容量家庭雲端空間**需求，且日常檔案高度綁在 Google Drive、Gmail、Google 文件與 Gemini Notebook。
+  - 有維護網站或程式專案的需求，會實際用到 **Google Antigravity** 的多檔盤點、GitHub 協作與付費 5 小時重設額度。
+- **建議先緩一緩、依實際需求判斷的人**：
+  - 沒有雲端空間需求、也已經有（或不需要）YouTube Premium，單純只想買一個付費 AI 來用的人。
+  - 如果你是一般創作者，日常主力是**寫文案、內容發想與一般文字工作**，以我目前的個人使用感受來說，**Google AI Pro 的泛用性不如 ChatGPT**——建議先比對自己的核心工作任務，再決定把每月預算花在哪一家。
 
 ## 延伸閱讀
 
@@ -208,4 +172,4 @@ NT$ 650 買到的不只是聊天框，而是一整組綁在 Google 帳號裡的�
 - [免費 AI 工具推薦與比較：ChatGPT、Gemini、Claude、Grok、Perplexity 怎麼選？](/blog/ai-work-team-lesson-02/)
 - [NotebookLM 教學（2027）：功能實測、提問指令與知識庫](/blog/notebooklm-complete-guide-2026/)
 - [AI 生成內容如何查證？資料安全、內容檢查與結果驗證](/blog/ai-output-quality-check/)
-- [Claude vs ChatGPT 怎麼選（2027）？寫提案與長文實測比較](/blog/claude-vs-chatgpt-proposal/)
+- [Claude vs ChatGPT 怎麼選（2027）？文案、長文與工作情境比較](/blog/claude-vs-chatgpt-proposal/)
