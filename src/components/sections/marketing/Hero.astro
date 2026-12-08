@@ -228,18 +228,15 @@ const buttonAlignClass = align === 'left' ? 'justify-start' : 'justify-center';
         title.includes('\n') ? (
           <h1
             class:list={[
-              'hero-stagger-1 font-bold leading-tight tracking-[-0.025em]',
+              'hero-stagger-1 font-bold',
               minHeight === 'large' || minHeight === 'screen'
-                ? 'text-[clamp(1.6rem,6.6vw,3.25rem)]'
-                : 'text-4xl sm:text-5xl lg:text-6xl',
+                ? 'text-[clamp(1.45rem,6.8vw,3.5rem)] leading-[1.3] sm:leading-[1.22] tracking-[-0.02em] sm:tracking-[-0.025em]'
+                : 'text-4xl sm:text-5xl lg:text-6xl leading-tight tracking-[-0.025em]',
               textClasses.heading,
             ]}
           >
-            {title.split('\n').map((line, i, arr) => (
-              <>
-                <span class="inline-block">{line}</span>
-                {i < arr.length - 1 && <br />}
-              </>
+            {title.split('\n').map((line) => (
+              <span class="block">{line}</span>
             ))}
           </h1>
         ) : (

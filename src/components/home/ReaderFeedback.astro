@@ -25,6 +25,7 @@ const getContext = (role: string, company: string) => {
   if (!company) return role;
   if (company === '電子書') return '電子書讀者';
   if (company === '比利社群') return '社群讀者';
+  if (/(?:讀者|夥伴)$/.test(company)) return company;
   return `${company}讀者`;
 };
 ---

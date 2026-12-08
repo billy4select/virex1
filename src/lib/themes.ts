@@ -130,7 +130,7 @@ export const blogThemes: BlogTheme[] = [
     featuredSlugs: ['seo-self-study-guide', 'threads-not-pro'],
     readerQuestion: '如何讓別人理解自己的價值，累積可持續的內容資產？',
     description:
-      '理解如何透過定位、穩定內容輸出與數據判讀，讓別人看懂你的專業價值並累積長期信任。',
+      '從 SEO 與自有網站、社群與內容經營、個人品牌定位到行銷數據診斷，整理如何讓內容被看見、看懂成效並累積長期信任。',
     articleScope:
       '收錄 SEO 與自有網站經營、Threads 與 Substack 內容寫作、個人品牌與受眾定位，以及 GA4 與行銷成效診斷。',
     focusAreas: ['SEO 與網站經營', '社群與內容經營', '個人品牌與定位', '行銷與成效分析'],
@@ -207,7 +207,7 @@ export const blogThemes: BlogTheme[] = [
     featuredSlugs: ['mvp-validation-and-break-even-guide', 'content-to-product-knowledge-business'],
     readerQuestion: '如何看懂一門生意，並把能力轉成服務、產品或收入？',
     description:
-      '拆解一門生意如何理解需求、創造價值與成立營收，並把商業思維轉化成經營個人專業的底層能力。',
+      '從商業模式拆解、需求驗證與定價、一人事業到企業與營收分析，看懂一門生意如何運作，也思考如何經營自己的長期選擇。',
     articleScope:
       '收錄商業模式拆解、MVP 驗證與價值定價、一人公司與知識變現，以及營收預估、企業公開資訊分析與商業策略書評。',
     focusAreas: ['商業模式', '產品與定價', '創業與個人事業', '營收與經營分析'],

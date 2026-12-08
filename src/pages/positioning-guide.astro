@@ -13,16 +13,16 @@ const positioningPosts = sortByDate(await getPublishedPosts()).filter(
 
 const faqs = [
   {
-    q: '我只是公司裡的普通執行人員，沒有管理職經驗，也能找到個人定位嗎？',
-    a: '完全可以。市場上多數讀者或付費者找的不是高高在上的大師，而是「比自己早走兩步、剛解決過同樣問題的實戰者」。你在日常工作中處理掉的繁瑣流程或踩過的坑，對剛入行或中小企業來說就是高價值經驗。',
+    q: '上班已經很忙了，想提升能力或探索其他可能，該從哪裡開始？',
+    a: '先不用急著排滿下班課表或決定遠大方向。可以從盤點每天真正重要與不重要的任務開始，把時間與精力留給關鍵的事；學習上則從工作或生活裡遇到的真實問題切入，利用零碎時間邊做邊整理，比硬撐著背知識更容易持續。',
   },
   {
-    q: '做自媒體或開始個人輸出，應該先定好完美定位再開始，還是邊寫邊找？',
-    a: '建議先花一週做基礎能力盤點，定出一個「假設性方向」就開始輸出。定位不是在書桌前想出來的，而是透過發佈內容觀察讀者回應與提問，在 30 到 60 天內動態校準出來的。',
+    q: '想增加工作之外的選擇，一定要離職、轉職或開始經營自媒體嗎？',
+    a: '不一定。轉職有薪水、通勤與生活節奏的機會成本，經營自媒體或副業也需要長期投入時間，並不保證短期看到收入。這頁整理了轉職評估、35 歲職涯規劃與不離職經營自媒體的利弊分析，幫你先看清現況與代價，再決定適合自己的節奏。',
   },
   {
-    q: '工作多年以後才開始累積個人知識管理或探索其他可能，會太晚嗎？',
-    a: '反而更有優勢。累積了一定工作經驗的人，通常擁有真實的產業脈絡、跨部門溝通經驗與商業判斷力，只要善用 AI 彌補時間與執行落差，整理觀點與建立信任的速度往往更快。',
+    q: '工作多年後面對 AI 變化，該怎麼選要學的技能才不會白忙一場？',
+    a: '不用看到新工具就全部跟風。工作多年累積的實務脈絡與問題判斷本來就是優勢，建議以「目前工作或生活用得上」為篩選標準，搭配極簡的個人知識管理系統把經驗沉澱下來，持續鍛鍊對資訊與 AI 產出的獨立判斷力。',
   },
 ];
 
@@ -34,7 +34,7 @@ const collectionSchema = {
   '@id': `${canonical}#collection`,
   name: '個人探索與能力發展指南',
   description:
-    '個人探索、能力盤點、個人知識管理（PKM）與書籍導讀整理，從現有工作與能力出發，逐步增加工作與生活的選擇權。',
+    '從現有工作與生活狀態出發，整理時間精力取捨、自學與閱讀方法、個人知識管理（PKM）、獨立判斷力與職涯評估，逐步累積更多選擇。',
   url: canonical,
   inLanguage: 'zh-Hant-TW',
   author: { '@id': entityConfig.ids.person },
@@ -68,7 +68,7 @@ const faqSchema = {
 
 <MarketingLayout
   title={`個人探索與能力發展指南 - ${siteConfig.name}`}
-  description="從現有工作與能力出發，透過能力盤點、個人知識管理（PKM）與書籍導讀，逐步增加工作與生活的選擇權。"
+  description="從現有工作與生活狀態出發，整理時間精力取捨、自學與閱讀方法、個人知識管理（PKM）、獨立判斷力與職涯評估，逐步累積更多選擇。"
   structuredData={[collectionSchema, faqSchema]}
 >
   <Breadcrumbs
@@ -91,12 +91,12 @@ const faqSchema = {
       <div class="mt-6 rounded-2xl border border-border bg-background/80 p-5 md:p-6">
         <p class="text-xs font-bold tracking-[0.14em] text-primary">先說結論：這頁整理在解決什麼</p>
         <p class="mt-2 max-w-[65ch] text-sm leading-relaxed text-text md:text-base">
-          個人定位不是憑空想一個響亮的頭銜，而是從你過去累積的工作與生活經驗中，找出「別人覺得困擾、但你已經解決過」的具體問題。透過系統化的能力盤點、個人知識管理（PKM）與持續整理觀點，不必急著推倒重來，就能在既有專業之外逐步累積更多選擇權。
+          探索工作與生活的其他可能，不需要一開始就推倒重來或急著離職。這頁整理的 {positioningPosts.length} 篇文章，從日常最容易卡關的地方出發：怎麼安排時間與精力、如何靠解決真實問題持續自學與建立個人知識管理（PKM）、在 AI 時代守住獨立判斷力，以及面對轉職、35 歲規劃或副業取捨時，怎麼冷靜評估機會成本與生活代價。
         </p>
       </div>
 
       <p class="mt-5 text-sm tabular-nums text-text-muted">
-        收錄 {positioningPosts.length} 篇實戰整理與書籍導讀 · 涵蓋職涯思考、能力盤點、PKM 與閱讀方法
+        收錄 {positioningPosts.length} 篇整理與書籍導讀 · 涵蓋時間取捨、學習與 PKM、判斷力與職涯評估
       </p>
     </div>
   </section>
@@ -104,7 +104,7 @@ const faqSchema = {
   <PillarMatrixSection
     pillar="positioning"
     heading="個人探索與能力發展精選文章總整理"
-    intro="先從現況盤點看清自己的能力與條件，再用實戰方法建立個人知識與定位系統。"
+    intro="先從「痛點診斷」釐清時間精力與副業／自媒體的取捨，再依需求進入學習方法、知識管理、判斷力與職涯規劃。"
     crossPillars={['threads', 'ai-workflow', 'monetization']}
   />
 
@@ -117,7 +117,7 @@ const faqSchema = {
           把值得探索與思考的事情，每週寄給你
         </h2>
         <p class="mt-2 max-w-[65ch] text-sm leading-relaxed text-text-muted md:text-base">
-          訂閱 Substack 電子報，每週收到閱讀拆解、工作觀察與 AI 協作實測筆記；選題、觀點與最終定稿由比利陳本人負責，整理與編輯過程搭配 AI 協助。
+          訂閱 Substack 電子報，每週收到一封閱讀拆解、工作觀察與思考筆記。我會親自決定選題與觀點，整理過程搭配 AI 協助。
         </p>
         <a
           href="https://billy4select.substack.com/"

@@ -5,8 +5,9 @@
  *   node tools/og-image.mjs            只產缺少的（建置時用，很快）
  *   node tools/og-image.mjs --force    全部重產
  *   node tools/og-image.mjs --slug xxx 只產某一篇
+ *   node tools/og-image.mjs --default  重產全站預設分享圖 public/og-default.png
  *
- * 產出 public/og/<slug>.png，文章頁 OG/Twitter 圖指向這裡。
+ * 產出 public/og/<slug>.png（文章頁）或 public/og-default.png（非文章頁）。
  * 字型：assets/fonts/NotoSansTC-{Regular,Black}.ttf（OFL，已隨 repo 附上）。
  */
 import fs from 'node:fs';
@@ -238,13 +239,183 @@ function template({ title, description, category, date }) {
   };
 }
 
+/** 全站預設 OG 圖模板（public/og-default.png，1200×630），沿用相同紙張色、品牌橘與字型規範 */
+function defaultSiteTemplate(avatarDataUri) {
+  return {
+    type: 'div',
+    props: {
+      style: {
+        width: W,
+        height: H,
+        boxSizing: 'border-box',
+        display: 'flex',
+        flexDirection: 'row',
+        alignItems: 'center',
+        justifyContent: 'space-between',
+        background: '#f8f5ef',
+        padding: '64px 72px 64px 82px',
+        position: 'relative',
+        fontFamily: 'Noto Sans TC',
+      },
+      children: [
+        {
+          type: 'div',
+          props: {
+            style: {
+              position: 'absolute',
+              left: 0,
+              top: 0,
+              bottom: 0,
+              width: 12,
+              background: DEFAULT_ACCENT,
+            },
+          },
+        },
+        {
+          type: 'div',
+          props: {
+            style: {
+              display: 'flex',
+              flexDirection: 'column',
+              justifyContent: 'center',
+              maxWidth: 660,
+            },
+            children: [
+              {
+                type: 'div',
+                props: {
+                  style: {
+                    fontSize: 24,
+                    fontWeight: 900,
+                    letterSpacing: 1.5,
+                    color: DEFAULT_ACCENT,
+                  },
+                  children: '比利陳｜行銷裡的路人甲',
+                },
+              },
+              {
+                type: 'div',
+                props: {
+                  style: {
+                    marginTop: 28,
+                    display: 'flex',
+                    flexDirection: 'column',
+                    fontSize: 58,
+                    fontWeight: 900,
+                    lineHeight: 1.28,
+                    letterSpacing: -1,
+                    color: '#17130f',
+                  },
+                  children: [
+                    { type: 'span', props: { children: '讓工作與生活，' } },
+                    { type: 'span', props: { children: '多一些值得探索的可能。' } },
+                  ],
+                },
+              },
+              {
+                type: 'div',
+                props: {
+                  style: {
+                    marginTop: 28,
+                    fontSize: 25,
+                    fontWeight: 400,
+                    lineHeight: 1.6,
+                    color: '#6b625a',
+                  },
+                  children: 'AI 應用・內容經營・商業思考・職涯與學習',
+                },
+              },
+              {
+                type: 'div',
+                props: {
+                  style: {
+                    marginTop: 38,
+                    width: 108,
+                    height: 4,
+                    borderRadius: 999,
+                    background: DEFAULT_ACCENT,
+                  },
+                },
+              },
+              {
+                type: 'div',
+                props: {
+                  style: {
+                    marginTop: 22,
+                    fontSize: 23,
+                    fontWeight: 400,
+                    color: '#6b625a',
+                    letterSpacing: 0.4,
+                  },
+                  children: 'www.billy4select.com',
+                },
+              },
+            ],
+          },
+        },
+        {
+          type: 'div',
+          props: {
+            style: {
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              width: 332,
+              height: 332,
+              borderRadius: '50%',
+              border: `6px solid ${DEFAULT_ACCENT}`,
+              padding: 10,
+              background: '#f8f5ef',
+              flexShrink: 0,
+            },
+            children: [
+              {
+                type: 'img',
+                props: {
+                  src: avatarDataUri,
+                  width: 300,
+                  height: 300,
+                  style: {
+                    width: 300,
+                    height: 300,
+                    borderRadius: '50%',
+                    objectFit: 'cover',
+                  },
+                },
+              },
+            ],
+          },
+        },
+      ],
+    },
+  };
+}
+
 async function main() {
   const args = process.argv.slice(2);
   const force = args.includes('--force');
+  const onlyDefault = args.includes('--default');
   const slugArg = args.includes('--slug') ? args[args.indexOf('--slug') + 1] : null;
 
   const regular = fs.readFileSync(path.join(FONT_DIR, 'NotoSansTC-Regular.ttf'));
   const black = fs.readFileSync(path.join(FONT_DIR, 'NotoSansTC-Black.ttf'));
+
+  if (onlyDefault) {
+    const avatarPng = await sharp(path.join(ROOT, 'public/avatar.webp')).resize(300, 300).png().toBuffer();
+    const avatarDataUri = `data:image/png;base64,${avatarPng.toString('base64')}`;
+    const svg = await satori(defaultSiteTemplate(avatarDataUri), {
+      width: W,
+      height: H,
+      fonts: [
+        { name: 'Noto Sans TC', data: regular, weight: 400, style: 'normal' },
+        { name: 'Noto Sans TC', data: black, weight: 900, style: 'normal' },
+      ],
+    });
+    const defaultOut = path.join(ROOT, 'public/og-default.png');
+    await sharp(Buffer.from(svg)).png({ compressionLevel: 9 }).toFile(defaultOut);
+    console.log('[og] 已更新預設分享圖 → public/og-default.png');
+    return;
+  }
 
   fs.mkdirSync(OUT_DIR, { recursive: true });
 

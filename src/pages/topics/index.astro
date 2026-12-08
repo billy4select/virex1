@@ -15,17 +15,18 @@ interface DomainSeriesEntry {
   badge: string;
   title: string;
   description: string;
-  entrySlug: string;
+  entrySlug?: string;
+  href?: string;
   meta: string;
 }
 
 const domainSeriesEntries: Record<string, DomainSeriesEntry> = {
   'work-ai': {
-    badge: '完整教學',
-    title: '打造 AI 工作團隊：從免費 AI 工具到實際工作流程',
-    description: '依序走完免費工具選擇、角色設定、背景文件、跨 AI 接力與實戰模板。',
-    entrySlug: 'ai-work-team-lesson-02',
-    meta: '從工具選型開始',
+    badge: '學習路線',
+    title: '打造 AI 工作夥伴：從日常入門到角色分工與把關',
+    description: '前往「工作方法與 AI」頂部的四步閱讀路線，依序走完題目挑選、背景文件、角色分工與交付查證。',
+    href: '/topics/work-ai/',
+    meta: '4 步閱讀路線',
   },
   'marketing-brand': {
     badge: '系列專題',
@@ -40,7 +41,8 @@ const allPosts = await getPublishedPosts();
 const postById = new Map(allPosts.map((post) => [post.id, post]));
 const topicGroups = getThemeCounts(allPosts).map(({ theme, count }) => {
   const rawSeries = domainSeriesEntries[theme.slug];
-  const seriesPost = rawSeries ? postById.get(rawSeries.entrySlug) : undefined;
+  const seriesPost = rawSeries?.entrySlug ? postById.get(rawSeries.entrySlug) : undefined;
+  const seriesHref = rawSeries?.href ?? (seriesPost ? postUrl(seriesPost.id) : undefined);
   return {
     theme,
     count,
@@ -53,12 +55,12 @@ const topicGroups = getThemeCounts(allPosts).map(({ theme, count }) => {
       .map((slug) => postById.get(slug))
       .filter((post): post is NonNullable<typeof post> => Boolean(post)),
     seriesEntry:
-      rawSeries && seriesPost
+      rawSeries && seriesHref
         ? {
             badge: rawSeries.badge,
             title: rawSeries.title,
             description: rawSeries.description,
-            href: postUrl(seriesPost.id),
+            href: seriesHref,
             meta: rawSeries.meta,
           }
         : undefined,
@@ -110,7 +112,7 @@ const otherEntries = [
         知識地圖
       </h1>
       <p class="mt-5 max-w-[65ch] text-base leading-relaxed text-text-muted md:text-lg">
-        從工作方法與 AI、個人品牌與內容經營，到商業思考與職涯學習——四大領域彼此串聯，幫你依想解決的問題找到系統性的閱讀入口。
+        站上文章整理成四大領域與 15 個子主題，你可以從感興趣的方向或眼前遇到的問題出發，找到適合自己的閱讀入口。
       </p>
     </div>
   </section>
