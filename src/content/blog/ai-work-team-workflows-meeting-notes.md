@@ -67,6 +67,8 @@ matrixRole: howto
 | **AI 紀錄整理員** | 嚴格區分「已決定／討論中／只是想法」，抽出任務、依賴對象與風險 | 一頁決策摘要＋任務表 |
 | **AI 溝通編輯** | 把摘要濃縮成一段可直接貼到 Slack／LINE／Email 的會後同步訊息 | 會後通知短訊 |
 
+![AI 會議紀錄 5 步驟工作流與人機分工圖：收齊素材、補背景去敏感、AI 提煉決策任務、當天人工核對、雲端留存與發通知，並標示 SOP 門檻與機密會議邊界](/images/blog/ai-work-team-workflows-meeting-notes-01-workflow.svg)
+
 ### 可直接複製的核心 Prompt：會議紀錄與行動追蹤助理
 
 ```text
