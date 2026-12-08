@@ -11,13 +11,14 @@
 >    - 只有當修改影響以下事項時，才需要同步更新 `AI_CONTEXT.md`：網站定位與作者角色、網站架構與主要入口、文章數量／分類及內容現況、技術架構與開發規則、待辦事項及決策狀態、重要專案里程碑。
 >    - 一般文章內容、圖片、文案、連結或局部修正，不需要因此更新 `AI_CONTEXT.md`。
 
-- **最後更新**：2026-12-08（PR #97–#105 已合併至 `main`；並於工作目錄完成邊界文章 `pillar`／`crossPillars` 校正、`AI_CONTEXT.md` 統計同步與相關文件更新，待作者審查）
+- **最後更新**：2026-12-08（PR #97–#106 已合併至 `main`；並完成邊界文章 `pillar`／`crossPillars` 校正、`AI_CONTEXT.md` 統計同步、文件標示更新與第一批 8 張文章 SVG 配圖新增）
 - **專案倉庫**：`billy4select/virex1`
 - **正式網站**：`https://www.billy4select.com`
 - **品牌與主要作者**：比利陳｜行銷裡的路人甲（定義於 `src/config/site.ts`、`src/config/entity.ts`）
 - **技術棧**：Astro 5 + Tailwind CSS v4 + Cloudflare Pages（Wrangler）+ Pagefind 全文檢索 + Satori OG 圖產生器
 - **文章編輯與 SEO 權威規範**：根目錄 `AGENTS.md` 第 4 節（全站唯一文章編輯與 SEO 優化原則；修訂任何文章前必讀，嚴禁以 AI 一般 SEO 寫作習慣覆寫作者原意）
 - **設計規範書**：根目錄 `DESIGN.md`（風格 B：俐落工具書／現代知識庫＋Emil Kowalski 設計工程原則；前端修改前必讀）
+- **文章 SVG 配圖規範**：`docs/image-generation-guide.md`（全站唯一文章配圖 SVG 技術、視覺、命名與檢查規範；新增或製作文章配圖前必讀，另附最小結構起手範本 `docs/templates/article-svg-template.svg`）
 
 ---
 
@@ -146,7 +147,7 @@ SEO 仍然是重要的流量入口。每個主題都需要清楚的搜尋意圖�
 - 根目錄 `DESIGN.md` 為全站視覺、版面、色票、字體編號、Emil Kowalski 動效工程原則、行動端原生體驗與高頻微文案（Microcopy）的**唯一設計規範來源**。
 - **必讀原則**：凡涉及 `.astro`、`.css`、版面調整或互動元件的新增與修改，動手前必須完整閱讀 `DESIGN.md`。
 - 結構底線：保留 `data-pagefind-ignore`、`#site-header`（`h-16`）、`#main-content`、每頁單一 `<h1>`、`@media (hover: hover)` 隔離與 `prefers-reduced-motion` 相容性。
-- 職責邊界：網站定位與內容策略由本檔維護，`DESIGN.md` 僅維護視覺與介面規範。
+- 職責邊界：網站定位與內容策略由本檔維護，`DESIGN.md` 僅維護視覺與介面規範，文章內嵌 SVG 配圖規範由 `docs/image-generation-guide.md` 獨立維護。
 
 ---
 
@@ -255,6 +256,7 @@ SEO 仍然是重要的流量入口。每個主題都需要清楚的搜尋意圖�
 
 | 日期 | 任務摘要 | 改動檔案 | 狀態 |
 | --- | --- | --- | --- |
+| 2026-12-08 | 建立全站共用文章 SVG 配圖規範（PR #106）：盤點現有 166 張 SVG 畫布／色票／字級與常見溢位問題，新增 `docs/image-generation-guide.md` 與最小起手範本 `docs/templates/article-svg-template.svg`，並於 `AGENTS.md` 與 `AI_CONTEXT.md` 建立規範入口 | `docs/image-generation-guide.md`, `docs/templates/article-svg-template.svg`, `AGENTS.md`, `AI_CONTEXT.md` | 已合併上線 (PR #106) |
 | 2026-12-08 | 內容審計與作者訪談修訂（PR #103–#105）：套用 Phase 1／Phase 2 內容審計修正並移除未核實 `testedAt`（實測欄位口徑更新為 `20/75`）；依作者確認經驗對齊多篇 `testNotes`、官方規格與 8 張 SVG 圖表 | `src/content/blog/*.md`, `public/images/blog/*.svg`, `src/components/blog/ArticleEvidence.astro` | 已合併上線 (PR #103–#105) |
 | 2026-12-07–08 | 全站內部連結、重複連結與過期錨文字三批次清理（PR #100–#102）：依序修正 Batch 1–3 站內過期／錯配錨文字與重複段落 | `src/content/blog/*.md` (21 篇) | 已合併上線 (PR #100–#102) |
 | 2026-12-07 | PR #99 驗收收尾與 `crossPillars` 防呆（`a9959dc`、`74cd9f7`）：同步 `positioning` 入口頁與網站地圖名稱、將 `ai-work-team-lesson-02` 角色校為 `tool`、清理 41 篇 `crossPillars` 並於 `check-content.mjs` 補上 `crossPillars` 驗證 | `src/pages/positioning-guide.astro`, `src/pages/site-map.astro`, `src/content/blog/*.md`, `tools/check-content.mjs`, `AI_CONTEXT.md` | 已合併上線 |
@@ -264,4 +266,3 @@ SEO 仍然是重要的流量入口。每個主題都需要清楚的搜尋意圖�
 | 2026-12-06 | GSC 路由與 301 轉址清理：補上 5 組（10 條）`/blog/src/content/blog/` 歷史錯誤路徑 301 轉址、將 `/2025/06/Threads-algorithm.html` 改導向 `/blog/threads-no-traffic-diagnosis/` 並移除 `@pending-confirm`；2 條 2023 生活雜記舊網址（`/2023/07/ATM.html`、`/2023/07/pay-except-convenience-store.html`）依 SEO 建議暫維持 404 待確認 | `public/_redirects`, `AI_CONTEXT.md` | 已上線 |
 | 2026-12-04 | 新增 5 篇核心文章收尾（PR #90）：補齊 5 篇 frontmatter（`author`、`pillar`、`matrixRole`、單行 `description`）與 `/topics/` 主題頁內鏈，登記進 `topic-curation.ts` 與 `themes.ts`，補齊 5 張 `public/og/*.png` 與 `tools/og-manifest.json`（全站 70 → 75 篇） | `src/content/blog/*.md` (5 篇), `src/lib/topic-curation.ts`, `src/lib/themes.ts`, `public/og/*.png` (5 張), `tools/og-manifest.json`, `AI_CONTEXT.md` | 已合併上線 (PR #90) |
 | 2026-12-03 | 知識地圖優化：調整頁首眉標（「探索本站內容」）、副標與動態統計資訊；重新評估並替換「工作方法與 AI」（改為 `ai-work-team-lesson-06`）與「學習、職涯與個人成長」（改為 `judgment-in-ai-era`）代表文章；新增「打造 AI 工作團隊」完整教學與「SEO 從零開始」系列專題入口 | `src/pages/topics/index.astro`, `src/lib/themes.ts`, `AI_CONTEXT.md` | 已合併上線 (PR #88) |
-| 2026-12-03 | 全站整合任務：於 `AGENTS.md` 第 4 節建立全站唯一「文章編輯與 SEO 優化原則」權威規範並消解與 `AI_CONTEXT.md` 衝突；同步完成首頁主視覺、精選文章區塊、關於比利陳與電子報產製描述統一優化 | `AGENTS.md`, `AI_CONTEXT.md`, `src/pages/index.astro`, `src/components/home/ThinkingSection.astro`, `src/components/home/AboutSection.astro`, `src/lib/homepage.ts` | 已上線 (PR #87) |
