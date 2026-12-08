@@ -150,7 +150,7 @@ const isCategoryPath =
 const breadcrumbItems = [{ name: '首頁', item: new URL('/', siteConfig.url).href }];
 
 if (isBlogPath) {
-  breadcrumbItems.push({ name: '文章', item: new URL('/blog/', siteConfig.url).href });
+  breadcrumbItems.push({ name: '全部文章', item: new URL('/blog/', siteConfig.url).href });
 }
 
 if (isCategoryPath) {

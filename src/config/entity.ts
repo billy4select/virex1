@@ -75,24 +75,24 @@ export const entityConfig = {
   externalProfiles: [
     {
       id: 'portaly',
-      name: 'Portaly 作品與連結總覽',
+      name: 'Portaly 作品與書單頁',
       handle: 'portaly.cc/billyselect4',
       href: 'https://portaly.cc/billyselect4',
-      description: '五本獨立出版電子書、免費資源與全平台官方入口。',
+      description: '五本獨立出版電子書、站外資源與全平台官方入口。',
     },
     {
       id: 'youtube',
       name: 'YouTube',
       handle: '@billyselect4',
       href: 'https://www.youtube.com/@billyselect4',
-      description: 'AI、自媒體、行銷與商業相關的長篇拆解內容。',
+      description: 'AI 應用、內容經營、行銷與商業思考相關的長篇拆解內容。',
     },
     {
       id: 'substack',
       name: 'Substack 電子報',
       handle: 'billy4select.substack.com',
       href: 'https://billy4select.substack.com/',
-      description: '每週一封真人撰寫的電子報，分享工作方法、AI 實測、商業思考與閱讀觀察。',
+      description: '每週一封電子報，分享工作方法、AI 實測、商業思考與閱讀觀察；選題、觀點與最終定稿由本人負責，AI 協助整理與編輯。',
     },
     {
       id: 'threads',

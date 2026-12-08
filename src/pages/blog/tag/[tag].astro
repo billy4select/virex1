@@ -35,7 +35,7 @@ const { posts, navTags } = Astro.props;
     containerClass="max-w-4xl"
     items={[
       { label: '首頁', href: '/' },
-      { label: '文章', href: '/blog/' },
+      { label: '全部文章', href: '/blog/' },
       { label: `#${tag}` },
     ]}
   />
@@ -61,7 +61,7 @@ const { posts, navTags } = Astro.props;
 
       <div class="mt-16 pt-8 border-t border-border">
         <a href="/blog/" class="text-sm font-semibold text-primary hover:opacity-70 transition-opacity">
-          ← 查看所有文章
+          ← 查看全部文章
         </a>
       </div>
     </div>

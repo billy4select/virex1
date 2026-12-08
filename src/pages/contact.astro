@@ -3,10 +3,7 @@ import MarketingLayout from '@/layouts/MarketingLayout.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
 import ContactForm from '@forms/ContactForm.astro';
 import { Icon } from 'astro-icon/components';
-import { siteConfig, contact, contactMethods, contactFAQs } from '@/config';
-
-// 如果你沒有實體辦公室，這部分可以視情況移除
-const office = contact.address;
+import { siteConfig, contactMethods, contactFAQs } from '@/config';
 ---
 
 <MarketingLayout
@@ -60,18 +57,6 @@ const office = contact.address;
               }
             </div>
           </div>
-
-          {office && (
-            <div class="rounded-2xl border border-border bg-surface p-6">
-              <h2 class="text-lg font-extrabold tracking-[-0.02em] text-text">服務據點</h2>
-              <div class="mt-3 flex items-start gap-3 text-sm text-text-muted">
-                <Icon name="lucide:map-pin" aria-hidden="true" class="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-                <address class="not-italic leading-relaxed">
-                  {office.city}, {office.country}
-                </address>
-              </div>
-            </div>
-          )}
 
           <div class="rounded-2xl border border-border bg-surface p-6">
             <h2 class="text-lg font-extrabold tracking-[-0.02em] text-text">常見問題</h2>

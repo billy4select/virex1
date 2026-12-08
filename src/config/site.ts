@@ -12,7 +12,7 @@ export const name = '比利陳｜行銷裡的路人甲';
 
 /** 網站描述：SEO 用，出現在搜尋結果 */
 export const description =
-  '十年行銷人的經驗整理與分享。從 AI 工具、內容輸出、商業思考到持續學習，整理可實際使用的工作方法、閱讀心得與觀察，讓工作與生活多一些值得探索的可能。';
+  '10 年行銷人的經驗與思考。用 AI 整理思緒、用定位放大價值，分享 AI 應用、內容經營、商業思考與職涯學習中能直接派上用場的做法與觀察。';
 
 /** 正式網址 */
 export const url = 'https://www.billy4select.com';
@@ -43,5 +43,5 @@ export const social: SocialLinks = {
 export const legal: LegalConfig = {
   privacyEmail: 'billy4select@gmail.com',
   legalEmail: 'billy4select@gmail.com',
-  lastUpdated: '2026-11-25',
+  lastUpdated: '2026-12-08',
 };

@@ -39,12 +39,12 @@ const sourceMetaByAuthor: Record<string, SourceMeta> = {
   },
   東: {
     label: '電子書讀者',
-    linkLabel: '自媒體與個人事業',
+    linkLabel: '個人品牌與內容經營',
     href: '/topics/marketing-brand/',
   },
   instarwin: {
     label: '電子書讀者',
-    linkLabel: 'AI 工作流程與工具',
+    linkLabel: '工作方法與 AI',
     href: '/topics/work-ai/',
   },
   CabLate: {
@@ -60,7 +60,7 @@ const schema = {
   '@id': `${canonical}#collection`,
   name: '讀者的真實回饋：電子書、實戰專題與社群心得',
   description:
-    '來自比利陳（行銷裡的路人甲）電子書讀者與行銷實戰社群夥伴的真實心得回饋，看看大家怎麼把方法放進日常工作裡。',
+    '來自「比利陳｜行銷裡的路人甲」電子書讀者與社群夥伴的真實心得回饋，看看大家怎麼把方法放進日常工作裡。',
   url: canonical,
   inLanguage: 'zh-Hant-TW',
   author: { '@id': entityConfig.ids.person },
@@ -71,7 +71,7 @@ const schema = {
 
 <MarketingLayout
   title={`讀者的真實回饋：電子書、實戰專題與社群心得 - ${siteConfig.name}`}
-  description="來自比利陳（行銷裡的路人甲）電子書讀者與行銷實戰社群夥伴的真實心得回饋，看看大家怎麼把方法放進日常工作裡。"
+  description="來自「比利陳｜行銷裡的路人甲」電子書讀者與社群夥伴的真實心得回饋，看看大家怎麼把方法放進日常工作裡。"
   structuredData={[schema]}
 >
   <Breadcrumbs containerClass="max-w-4xl" items={[{ label: '首頁', href: '/' }, { label: '讀者回饋' }]} />
@@ -159,14 +159,14 @@ const schema = {
         </h2>
         <div class="mt-4 max-w-[65ch] space-y-4 text-sm leading-7 text-text-muted md:text-base">
           <p>
-            如果你也是第一次來到這個網站，想先看看我平常怎麼拆解行銷跟 AI 工作流程，可以從
+            如果你也是第一次來到這個網站，想依目前的狀態從 AI 應用、內容經營、商業思考或職涯學習挑幾篇起步，可以先從
             <a
               href="/start-here/"
               class="font-semibold text-primary underline decoration-primary/35 underline-offset-4 transition-colors hover:text-primary-dark"
             >
-              從這裡開始
+              這裡開始
             </a>
-            挑一條路線逛。
+            找到適合自己的閱讀起點。
           </p>
           <p>
             想直接看完整電子書清單，可以到我的
@@ -179,7 +179,7 @@ const schema = {
               data-conversion-category="讀者回饋"
               class="font-semibold text-primary underline decoration-primary/35 underline-offset-4 transition-colors hover:text-primary-dark"
             >
-              個人資源與書單頁
+              Portaly 作品與書單頁
             </a>
             ；習慣每週收一篇實戰筆記的話，歡迎訂閱
             <a
@@ -193,14 +193,7 @@ const schema = {
             >
               比利陳 Substack 電子報
             </a>
-            。如果你讀完站上的文章有任何心得或建議，也歡迎透過
-            <a
-              href="/contact/"
-              class="font-semibold text-primary underline decoration-primary/35 underline-offset-4 transition-colors hover:text-primary-dark"
-            >
-              聯絡頁面
-            </a>
-            寫信跟我聊聊。
+            。
           </p>
         </div>
 

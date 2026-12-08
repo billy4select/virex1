@@ -13,7 +13,7 @@ export const contact: ContactInfo = {
   supportEmail: 'billy4select@gmail.com', // 統一使用你的 Email
   salesEmail: 'billy4select@gmail.com',
   address: {
-    street: '行銷實戰與 AI 思維研究室', // 這會出現在法律條款的地址欄位
+    street: '',
     city: '台北',
     state: '台灣',
     zip: '100',
@@ -31,8 +31,8 @@ export const contactMethods: ContactMethod[] = [
   },
   {
     icon: 'lucide:message-circle',
-    label: 'Line 社群',
-    value: '加入行銷討論群',
+    label: 'LINE 社群',
+    value: 'LINE 社群（行銷討論群）',
     href: 'https://line.me/ti/g2/RSL2m-6lcwDLR6RJ-XfMGMZnomMixnbD3jrBUw',
   },
   {
@@ -47,15 +47,15 @@ export const contactMethods: ContactMethod[] = [
 export const contactFAQs: ContactFAQ[] = [
   {
     question: '請問比利通常多久會回覆？',
-    answer: '我會在看到訊息後的 24 小時內盡快回覆。如果是電子郵件或 Line 社群討論，通常回覆速度會最快。',
+    answer: '我會在看到訊息後盡快回覆（通常在 24 小時內），透過表單或電子郵件來信最容易聯絡到我。',
   },
   {
-    question: '有提供企業顧問或行銷諮詢服務嗎？',
+    question: '目前有提供企業顧問、企業內訓或一對一諮詢嗎？',
     answer:
-      '有的。關於 10 年整合行銷實戰經驗的企業內訓或個人品牌諮詢，請直接來信洽詢。',
+      '目前沒有提供企業內訓、企業顧問或個人品牌諮詢等服務。如果對文章內容有想法、發現資料錯誤，或有其他交流事宜，歡迎直接來信。',
   },
   {
-    question: '如何獲取最新的 AI 時代判斷力與行銷邏輯？',
-    answer: '除了訂閱我的電子報，也歡迎加入我的 Line 社群，我們會在裡面進行即時的產業動態討論。',
+    question: '想固定追蹤新文章與觀察，建議怎麼訂閱？',
+    answer: '可以免費訂閱每週一封的 Substack 電子報，也可以在 Threads 或透過網站 RSS 追蹤最新內容。',
   },
 ];
