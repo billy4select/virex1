@@ -21,8 +21,7 @@ faq:
     a: 非常值得，前提是「離你的產品或專業很近」。搜尋量小但情境具體的長尾詞（例如「Threads 發三個月沒流量」）競爭低、意圖準，轉換率常比大詞高一個檔次。
   - q: 兩個相近的關鍵字應該寫成兩篇文章還是合併成一篇？
     a: 丟進 Google 實際搜尋這兩個詞：如果第一頁出現的結果有超過一半是同一批文章，代表 Google 認定它們屬同一種搜尋意圖，應該合成一篇主力文，不要拆兩篇自相殘殺。
-testedAt: 2026 年以自營網站（www.billy4select.com）關鍵字選題與 GSC 查詢報表實測整理
-testNotes: 結合真實客服／讀者提問、Google 搜尋建議與 GSC 實際曝光查詢，歸納零付費工具的長尾關鍵字發掘流程。
+testNotes: "依平常規劃文章題目時參考 Google 搜尋建議、自己想到的問題與 AI 建議的實際選題經驗，並結合常見免費工具整理長尾關鍵字發掘流程。"
 sources:
   - label: Google Search Console 官方說明：成效報表查詢分析
     url: https://support.google.com/webmasters/answer/7576553?hl=zh-Hant

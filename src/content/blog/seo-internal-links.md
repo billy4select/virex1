@@ -21,8 +21,7 @@ faq:
     a: 孤島頁是全站沒有任何其他頁面連過去的網頁。只靠 Sitemap 通知 Google、站內卻零連入，爬蟲會判定這頁不重要，極容易卡在「已檢索，目前未建立索引」。
   - q: 兩篇文章寫到非常相近的主題，應該互相連結還是直接合併？
     a: 如果兩篇在回答同一個搜尋意圖、目標關鍵字高度重疊，互連反而會造成站內互搶（Keyword Cannibalization）。應該把精華併成一篇主力文，舊網址設 301 永久轉址。
-testedAt: 2026 年以自營網站（www.billy4select.com）主題集群改版與孤島頁清理實測
-testNotes: 整合 84 篇文章與 8 大主題書櫃的實際內鏈配置經驗，並對照 Google Search Central 連結最佳實務整理。
+testNotes: "參考 AK 分享並透過 AI 學習與理解 SEO 內鏈方法，同時對照 Google Search Central 連結最佳實務，實際應用於自營網站（www.billy4select.com）盤點與改版的整理紀錄。"
 sources:
   - label: Google Search Central：讓 Google 可檢索您的連結（連結最佳實務）
     url: https://developers.google.com/search/docs/crawling-indexing/links-crawlable?hl=zh-tw

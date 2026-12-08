@@ -14,8 +14,7 @@ pillar: ai-workflow
 matrixRole: tool
 crossPillars:
   - threads
-testedAt: "2026 年於 ChatGPT、Claude 與 Gemini 逐條實測研究、寫作、會議與客服 Prompt 範本"
-testNotes: "測試各範本在真實工作素材下的輸出結構完整度，保留可直接複製替換變數的高穩定指令框架。"
+testNotes: "依日常工作使用 AI 指令、先由 AI 生成再依實際結果微調的經驗，整理出供讀者直接複製與依需求調整的公版 Prompt 範本。"
 sources:
   - label: "Anthropic 官方文件：Prompt Engineering 最佳實務"
     url: "https://docs.anthropic.com/"
