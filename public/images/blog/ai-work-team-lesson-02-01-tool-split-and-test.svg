@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" width="960" height="390" role="img" aria-labelledby="t-l02 d-l02">
+  <title id="t-l02">免費 AI 工具選型邏輯：六工具任務分工與同任務實測法</title>
+  <desc id="d-l02">左側整理作者現階段對 ChatGPT、Gemini、Claude、Grok、Perplexity 與 ElevenLabs 的實務分工；右側呈現不靠別人評測、改以同一個熟悉任務實測並依額度與資安調整的選型步驟。</desc>
+  <defs>
+    <style>.f{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  </defs>
+  <rect width="960" height="390" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="26" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="46" class="f" fill="#18181B" font-size="18" font-weight="800">免費 AI 工具怎麼選？依任務分工，並用同一個任務實際測試</text>
+  <text x="52" y="68" class="f" fill="#52525B" font-size="12.5">工具強項會隨版本更新變動，先解決眼前問題再決定是否多工具搭配或付費</text>
+
+  <!-- Left panel: 6 tools split -->
+  <rect x="36" y="88" width="532" height="276" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <text x="54" y="114" class="f" fill="#18181B" font-size="14.5" font-weight="800">現階段六款工具實務分工（非固定排名）</text>
+
+  <!-- Row 1 -->
+  <rect x="54" y="128" width="240" height="68" rx="8" fill="#FFF3EB" stroke="#EA580C" stroke-width="1.8"/>
+  <text x="68" y="150" class="f" fill="#EA580C" font-size="13.5" font-weight="800">ChatGPT（新手通用起點）</text>
+  <text x="68" y="170" class="f" fill="#52525B" font-size="12">創意發想、視覺細節、一般工作</text>
+  <text x="68" y="186" class="f" fill="#52525B" font-size="11.5">涵蓋文章、圖片、企劃與程式</text>
+
+  <rect x="310" y="128" width="240" height="68" rx="8" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1.5"/>
+  <text x="324" y="150" class="f" fill="#18181B" font-size="13.5" font-weight="800">Gemini</text>
+  <text x="324" y="170" class="f" fill="#52525B" font-size="12">大量、快速的基礎工作</text>
+  <text x="324" y="186" class="f" fill="#52525B" font-size="11.5">如先產多張基礎圖測試方向</text>
+
+  <!-- Row 2 -->
+  <rect x="54" y="206" width="240" height="68" rx="8" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1.5"/>
+  <text x="68" y="228" class="f" fill="#18181B" font-size="13.5" font-weight="800">Claude</text>
+  <text x="68" y="248" class="f" fill="#52525B" font-size="12">程式開發與工程修改</text>
+  <text x="68" y="264" class="f" fill="#52525B" font-size="11.5">反覆修改專案須留意額度</text>
+
+  <rect x="310" y="206" width="240" height="68" rx="8" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1.5"/>
+  <text x="324" y="228" class="f" fill="#18181B" font-size="13.5" font-weight="800">Grok</text>
+  <text x="324" y="248" class="f" fill="#52525B" font-size="12">工程與程式工作的替補</text>
+  <text x="324" y="264" class="f" fill="#52525B" font-size="11.5">Claude 額度不足時直接接手</text>
+
+  <!-- Row 3 -->
+  <rect x="54" y="284" width="240" height="66" rx="8" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1.5"/>
+  <text x="68" y="306" class="f" fill="#18181B" font-size="13.5" font-weight="800">Perplexity</text>
+  <text x="68" y="326" class="f" fill="#52525B" font-size="12">外部研究、蒐集不同網站資料</text>
+  <text x="68" y="342" class="f" fill="#52525B" font-size="11.5">整理完仍須親自查證來源</text>
+
+  <rect x="310" y="284" width="240" height="66" rx="8" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1.5"/>
+  <text x="324" y="306" class="f" fill="#18181B" font-size="13.5" font-weight="800">ElevenLabs</text>
+  <text x="324" y="326" class="f" fill="#52525B" font-size="12">專門處理語音生成與旁白</text>
+  <text x="324" y="342" class="f" fill="#52525B" font-size="11.5">不必為了語音更換文字 AI</text>
+
+  <!-- Right panel: Same-task test + limits -->
+  <rect x="588" y="88" width="336" height="276" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2"/>
+  <rect x="606" y="106" width="136" height="22" rx="11" fill="#FBBF24"/>
+  <text x="674" y="121" text-anchor="middle" class="f" fill="#18181B" font-size="11.5" font-weight="800">自己測出最適工具</text>
+
+  <text x="606" y="154" class="f" fill="#FFFFFF" font-size="14" font-weight="800">1. 拿同一個熟悉任務實測</text>
+  <text x="606" y="174" class="f" fill="#D4D4D8" font-size="12">• 餵相同指令與資料給不同工具</text>
+  <text x="606" y="194" class="f" fill="#D4D4D8" font-size="12">• 只看「答案是否符合期待」</text>
+  <text x="606" y="214" class="f" fill="#D4D4D8" font-size="12">• 確認符合方向後能否繼續微調</text>
+
+  <line x1="606" y1="232" x2="906" y2="232" stroke="#3F3F46" stroke-width="1"/>
+
+  <text x="606" y="256" class="f" fill="#FFFFFF" font-size="14" font-weight="800">2. 免費額度不足的兩種做法</text>
+  <text x="606" y="276" class="f" fill="#D4D4D8" font-size="12">• 換替補工具接手，不讓工作停住</text>
+  <text x="606" y="296" class="f" fill="#D4D4D8" font-size="12">• 確認已高頻日常使用再考慮付費</text>
+
+  <line x1="606" y1="312" x2="906" y2="312" stroke="#3F3F46" stroke-width="1"/>
+  <text x="606" y="336" class="f" fill="#FBBF24" font-size="12.5" font-weight="700">資安提醒：公司機密先走資安政策，</text>
+  <text x="606" y="354" class="f" fill="#FBBF24" font-size="12.5" font-weight="700">不確定就先去識別化或避免上傳。</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="b8-t b8-d">
+  <title id="b8-t">知識變現四階段起步路徑：從專業服務找到第一位客戶再逐步產品化</title>
+  <desc id="b8-d">呈現知識變現的四個務實起步階段：先觀察誰需要你的專業與流量來源、從做得到的形式起步賣「解決問題」找第一位付費客戶、服務過客戶後觀察反覆出現的需求再決定是否模組化，並先參考市場低標賺到第一筆再逐步調整模式。</desc>
+  <defs><style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif; }
+      .bg { fill: #FFFBF5; }
+      .ink { fill: #18181B; }
+      .muted { fill: #52525B; }
+      .accent { fill: #EA580C; }
+      .card { fill: #FFFFFF; stroke: #18181B; stroke-width: 1.8; }
+      .card-focus { fill: #FFF3EB; stroke: #EA580C; stroke-width: 2.2; }
+      .card-dark { fill: #18181B; }</style><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B" /></marker></defs>
+  <rect class="bg" width="960" height="360" rx="14" />
+  <rect x="36" y="28" width="6" height="26" rx="2" class="accent" />
+  <text x="52" y="48" class="font ink" font-size="18" font-weight="800">知識變現起步順序：先幫第一位客戶解決問題，再談產品化</text>
+  <text x="924" y="47" text-anchor="end" class="font muted" font-size="12" font-weight="600">演進流程圖</text>
+
+  <rect x="36" y="84" width="198" height="178" rx="12" class="card" />
+  <rect x="54" y="100" width="66" height="22" rx="11" fill="#18181B" />
+  <text x="87" y="115" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">階段 01</text>
+  <text x="54" y="150" class="font ink" font-size="15" font-weight="800">看誰需要你的專業</text>
+  <text x="54" y="178" class="font muted" font-size="12.5">從工作客戶、常請</text>
+  <text x="54" y="200" class="font muted" font-size="12.5">教你的人或搜尋需</text>
+  <text x="54" y="222" class="font muted" font-size="12.5">求出發，不閉門造品</text>
+
+  <line x1="234" y1="173" x2="260" y2="173" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+
+  <rect x="266" y="84" width="198" height="178" rx="12" class="card-focus" />
+  <rect x="284" y="100" width="66" height="22" rx="11" class="accent" />
+  <text x="317" y="115" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">階段 02</text>
+  <text x="284" y="150" class="font ink" font-size="15" font-weight="800">找第一位付費客戶</text>
+  <text x="284" y="178" class="font muted" font-size="12.5">賣的是「解決問題」</text>
+  <text x="284" y="200" class="font muted" font-size="12.5">從做得到的形式起步</text>
+  <text x="284" y="222" class="font accent" font-size="12.5" font-weight="700">新人先參考市場低標</text>
+
+  <line x1="464" y1="173" x2="490" y2="173" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+
+  <rect x="496" y="84" width="198" height="178" rx="12" class="card" />
+  <rect x="514" y="100" width="66" height="22" rx="11" fill="#18181B" />
+  <text x="547" y="115" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">階段 03</text>
+  <text x="514" y="150" class="font ink" font-size="15" font-weight="800">從實戰觀察產品化</text>
+  <text x="514" y="178" class="font muted" font-size="12.5">服務完檢視哪些問題</text>
+  <text x="514" y="200" class="font muted" font-size="12.5">反覆出現、哪些步驟</text>
+  <text x="514" y="222" class="font muted" font-size="12.5">值得模組化或做模板</text>
+
+  <line x1="694" y1="173" x2="720" y2="173" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+
+  <rect x="726" y="84" width="198" height="178" rx="12" class="card-dark" />
+  <rect x="744" y="100" width="66" height="22" rx="11" fill="#FBBF24" />
+  <text x="777" y="115" text-anchor="middle" class="font ink" font-size="11.5" font-weight="800">階段 04</text>
+  <text x="744" y="150" class="font" fill="#FFFFFF" font-size="15" font-weight="800">再慢慢調商業模式</text>
+  <text x="744" y="178" class="font" fill="#D4D4D8" font-size="12.5">客戶常回饋超值時，</text>
+  <text x="744" y="200" class="font" fill="#D4D4D8" font-size="12.5">再延伸服務品項或</text>
+  <text x="744" y="222" class="font" fill="#FBBF24" font-size="12.5" font-weight="700">逐步調整價格結構</text>
+
+  <rect x="36" y="282" width="888" height="50" rx="10" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1.4" />
+  <text x="56" y="312" class="font ink" font-size="12.5" font-weight="800">關鍵觀念：</text>
+  <text x="128" y="312" class="font muted" font-size="12.5">新人可讓多數知識保持免費以打開能見度，付費聚焦在協助執行、診斷、判斷或陪跑，不必等完整 SOP 才開始。</text>
+</svg>

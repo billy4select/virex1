@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="b7-t b7-d">
+  <title id="b7-t">三種常見產品定價方式比較：成本加價、競爭定價與價值定價</title>
+  <desc id="b7-d">三欄比較成本加價法（守住底線）、競爭定價法（對照市場類似商品價格）與價值定價法（衡量消費者認為商品值多少錢），並於底部提醒定價時同步考慮商品角色、促銷價格空間、合理調價理由與消費者實際反應。</desc>
+  <defs><style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif; }
+      .bg { fill: #FFFBF5; }
+      .ink { fill: #18181B; }
+      .muted { fill: #52525B; }
+      .accent { fill: #EA580C; }
+      .card { fill: #FFFFFF; stroke: #18181B; stroke-width: 1.8; }
+      .card-focus { fill: #FFF3EB; stroke: #EA580C; stroke-width: 2.2; }
+      .card-dark { fill: #18181B; }</style></defs>
+  <rect class="bg" width="960" height="360" rx="14" />
+  <rect x="36" y="28" width="6" height="26" rx="2" class="accent" />
+  <text x="52" y="48" class="font ink" font-size="18" font-weight="800">三種常見產品定價方式：成本守底線，市場與價值定空間</text>
+  <text x="924" y="47" text-anchor="end" class="font muted" font-size="12" font-weight="600">三欄比較圖</text>
+
+  <!-- 3 cards w=280, gap=24 => 280*3 + 48 = 888 (x=36, 340, 644) -->
+  <rect x="36" y="84" width="280" height="178" rx="12" class="card" />
+  <rect x="54" y="100" width="84" height="22" rx="11" fill="#18181B" />
+  <text x="96" y="115" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">方法 01</text>
+  <text x="54" y="150" class="font ink" font-size="16" font-weight="800">成本加價法</text>
+  <text x="54" y="178" class="font muted" font-size="13">• 先算清楚需要多少成本</text>
+  <text x="54" y="202" class="font muted" font-size="13">• 加上預期毛利得出售價</text>
+  <line x1="54" y1="222" x2="298" y2="222" stroke="#E4E4E7" stroke-width="1.2" />
+  <text x="54" y="244" class="font ink" font-size="12.5" font-weight="700">作用：守住不虧錢的底線</text>
+
+  <rect x="340" y="84" width="280" height="178" rx="12" class="card" />
+  <rect x="358" y="100" width="84" height="22" rx="11" fill="#18181B" />
+  <text x="400" y="115" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">方法 02</text>
+  <text x="358" y="150" class="font ink" font-size="16" font-weight="800">競爭定價法</text>
+  <text x="358" y="178" class="font muted" font-size="13">• 參考市場上類似商品價格</text>
+  <text x="358" y="202" class="font muted" font-size="13">• 了解買家心中的價格區間</text>
+  <line x1="358" y1="222" x2="602" y2="222" stroke="#E4E4E7" stroke-width="1.2" />
+  <text x="358" y="244" class="font ink" font-size="12.5" font-weight="700">作用：對齊市場競爭位置</text>
+
+  <rect x="644" y="84" width="280" height="178" rx="12" class="card-focus" />
+  <rect x="662" y="100" width="84" height="22" rx="11" class="accent" />
+  <text x="704" y="115" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">方法 03</text>
+  <text x="662" y="150" class="font ink" font-size="16" font-weight="800">價值定價法</text>
+  <text x="662" y="178" class="font muted" font-size="13">• 看消費者認為值多少錢</text>
+  <text x="662" y="202" class="font muted" font-size="13">• 回到商品解決什麼問題</text>
+  <line x1="662" y1="222" x2="906" y2="222" stroke="#EA580C" stroke-opacity="0.3" stroke-width="1.2" />
+  <text x="662" y="244" class="font accent" font-size="12.5" font-weight="700">作用：依真實價值拉開空間</text>
+
+  <!-- Bottom considerations -->
+  <rect x="36" y="280" width="888" height="56" rx="10" class="card-dark" />
+  <text x="56" y="304" class="font" fill="#FBBF24" font-size="12.5" font-weight="800">實戰定價同步考量：</text>
+  <text x="180" y="304" class="font" fill="#FFFFFF" font-size="12.5" font-weight="600">先確認商品在品牌中的角色，並把促銷價格空間一起算進去</text>
+  <text x="56" y="324" class="font" fill="#D4D4D8" font-size="12">價格可以調整但應有合理理由；最後是否值回票價，還是要看消費者的實際反應。</text>
+</svg>

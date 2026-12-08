@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" role="img" aria-labelledby="t-l04 d-l04">
+  <title id="t-l04">用 AI 訪談建立個人背景說明書（數位分身）與雙層跨工具保存架構</title>
+  <desc id="d-l04">三欄呈現建立個人 AI 背景設定文件的實戰流程：一、透過具體情境一問一答釐清五個核心問題；二、分成精簡版放進自訂指令與完整文件帶到 ChatGPT、Claude、Gemini 使用；三、長期觀察多次出現的真實變化再提醒更新。</desc>
+  <defs>
+    <style>.f{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+    <marker id="arr-l04" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/>
+    </marker>
+  </defs>
+  <rect width="960" height="380" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="26" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="46" class="f" fill="#18181B" font-size="18" font-weight="800">建立個人 AI 背景說明書：訪談整理 → 雙層保存 → 動態更新</text>
+  <text x="52" y="68" class="f" fill="#52525B" font-size="12.5">換工具或開新對話不必重頭自我介紹，讓不同 AI 都能參考同一份真實背景</text>
+
+  <!-- Col 1 -->
+  <rect x="36" y="90" width="276" height="224" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <rect x="52" y="106" width="110" height="22" rx="11" fill="#18181B"/>
+  <text x="107" y="121" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">01 訪談代替硬寫</text>
+  <text x="52" y="152" class="f" fill="#18181B" font-size="15" font-weight="800">釐清五個核心問題</text>
+  <text x="52" y="178" class="f" fill="#52525B" font-size="12.5">• 你是誰（經歷與專業領域）</text>
+  <text x="52" y="198" class="f" fill="#52525B" font-size="12.5">• 你怎麼思考與分析問題</text>
+  <text x="52" y="218" class="f" fill="#52525B" font-size="12.5">• 你怎麼決策與取捨條件</text>
+  <text x="52" y="238" class="f" fill="#52525B" font-size="12.5">• 你對議題有哪些明確觀點</text>
+  <text x="52" y="258" class="f" fill="#52525B" font-size="12.5">• 希望 AI 如何合作與邊界</text>
+  <text x="52" y="290" class="f" fill="#EA580C" font-size="12" font-weight="700">一次問一題，不陷入無止盡追問</text>
+  <line x1="312" y1="202" x2="338" y2="202" stroke="#18181B" stroke-width="2" marker-end="url(#arr-l04)"/>
+
+  <!-- Col 2 -->
+  <rect x="342" y="90" width="276" height="224" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2"/>
+  <rect x="358" y="106" width="110" height="22" rx="11" fill="#EA580C"/>
+  <text x="413" y="121" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">02 雙層保存複用</text>
+  <text x="358" y="152" class="f" fill="#18181B" font-size="15" font-weight="800">拆成精簡版與完整文件</text>
+
+  <rect x="358" y="166" width="244" height="58" rx="8" fill="#FFFFFF" stroke="#EA580C" stroke-width="1.2"/>
+  <text x="370" y="186" class="f" fill="#EA580C" font-size="12.5" font-weight="800">精簡版 → 自訂指令</text>
+  <text x="370" y="206" class="f" fill="#52525B" font-size="11.5">放最核心背景與偏好，套用日常對話</text>
+
+  <rect x="358" y="234" width="244" height="66" rx="8" fill="#FFFFFF" stroke="#18181B" stroke-width="1.2"/>
+  <text x="370" y="254" class="f" fill="#18181B" font-size="12.5" font-weight="800">完整版 → 存成文件跨工具用</text>
+  <text x="370" y="274" class="f" fill="#52525B" font-size="11.5">ChatGPT Projects / Claude Projects</text>
+  <text x="370" y="290" class="f" fill="#52525B" font-size="11.5">與 Gemini Gems 皆可當知識文件</text>
+  <line x1="618" y1="202" x2="644" y2="202" stroke="#18181B" stroke-width="2" marker-end="url(#arr-l04)"/>
+
+  <!-- Col 3 -->
+  <rect x="648" y="90" width="276" height="224" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2"/>
+  <rect x="664" y="106" width="110" height="22" rx="11" fill="#FBBF24"/>
+  <text x="719" y="121" text-anchor="middle" class="f" fill="#18181B" font-size="11.5" font-weight="800">03 隨經驗更新</text>
+  <text x="664" y="152" class="f" fill="#FFFFFF" font-size="15" font-weight="800">不是建立一次永不變</text>
+  <text x="664" y="178" class="f" fill="#D4D4D8" font-size="12.5">• 不因單次回答不同就改寫</text>
+  <text x="664" y="202" class="f" fill="#D4D4D8" font-size="12.5">• 觀察多次出現的相同趨勢</text>
+  <text x="664" y="226" class="f" fill="#D4D4D8" font-size="12.5">• 請 AI 主動提醒是否更新</text>
+  <text x="664" y="250" class="f" fill="#D4D4D8" font-size="12.5">• 最後仍由自己決定要不要改</text>
+  <text x="664" y="290" class="f" fill="#FBBF24" font-size="12" font-weight="700">重大決策仍須回到當下條件確認</text>
+
+  <!-- Footer -->
+  <rect x="36" y="330" width="888" height="32" rx="8" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1.5"/>
+  <text x="480" y="350" text-anchor="middle" class="f" fill="#52525B" font-size="12">提醒：數位分身無法讓 AI 100% 替代你判斷，但能讓它先站在你的脈絡上思考</text>
+</svg>

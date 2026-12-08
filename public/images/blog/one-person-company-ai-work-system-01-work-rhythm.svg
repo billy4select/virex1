@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 396" width="960" height="396" role="img" aria-labelledby="b9-t b9-d">
+  <title id="b9-t">一人公司 AI 協作分工與時間精力管理運作圖</title>
+  <desc id="b9-d">左側呈現一人公司導入 AI 的三步務實分工（先聊方向、讓 AI 實跑一次再決定分工、穩定後固定規範）；右側呈現比工具管理更重要的時間精力安排（精神好時做思考決策、精神弱時做例行整理）與對外交付人工逐字把關原則。</desc>
+  <defs><style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif; }
+      .bg { fill: #FFFBF5; }
+      .ink { fill: #18181B; }
+      .muted { fill: #52525B; }
+      .accent { fill: #EA580C; }
+      .card { fill: #FFFFFF; stroke: #18181B; stroke-width: 1.8; }
+      .card-focus { fill: #FFF3EB; stroke: #EA580C; stroke-width: 2.2; }
+      .card-dark { fill: #18181B; }</style><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B" /></marker></defs>
+  <rect class="bg" width="960" height="396" rx="14" />
+  <rect x="36" y="28" width="6" height="26" rx="2" class="accent" />
+  <text x="52" y="48" class="font ink" font-size="18" font-weight="800">一人公司運作系統：先實跑決定 AI 分工，再依精神狀態排程</text>
+  <text x="924" y="47" text-anchor="end" class="font muted" font-size="12" font-weight="600">雙區系統圖</text>
+
+  <!-- Left zone: AI Workflow 3 steps (x=36..470, w=434) -->
+  <text x="36" y="84" class="font ink" font-size="13" font-weight="800">一、AI 協作分工順序（不先急著建複雜系統）</text>
+
+  <rect x="36" y="96" width="434" height="62" rx="10" class="card" />
+  <rect x="52" y="109" width="54" height="22" rx="11" fill="#18181B" />
+  <text x="79" y="124" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">01 聊清</text>
+  <text x="118" y="124" class="font ink" font-size="14" font-weight="800">先跟 AI 討論想做什麼、服務誰與限制</text>
+  <text x="52" y="147" class="font muted" font-size="12">由 AI 協助訪談拆解，現實可行性仍靠自己判斷</text>
+
+  <line x1="253" y1="158" x2="253" y2="174" stroke="#18181B" stroke-width="1.8" marker-end="url(#arrow)" />
+
+  <rect x="36" y="180" width="434" height="62" rx="10" class="card-focus" />
+  <rect x="52" y="193" width="54" height="22" rx="11" class="accent" />
+  <text x="79" y="208" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">02 實跑</text>
+  <text x="118" y="208" class="font ink" font-size="14" font-weight="800">先讓 AI 跑一次，再決定留給自己或交給 AI</text>
+  <text x="52" y="231" class="font muted" font-size="12">自己做更快或需高度個人經驗的工作，保留自己主導</text>
+
+  <line x1="253" y1="242" x2="253" y2="258" stroke="#18181B" stroke-width="1.8" marker-end="url(#arrow)" />
+
+  <rect x="36" y="264" width="434" height="62" rx="10" class="card" />
+  <rect x="52" y="277" width="54" height="22" rx="11" fill="#18181B" />
+  <text x="79" y="292" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">03 固定</text>
+  <text x="118" y="292" class="font ink" font-size="14" font-weight="800">穩定的流程存成規範，不為自動化而自動化</text>
+  <text x="52" y="315" class="font muted" font-size="12">資料集中於習慣的雲端空間，產出不穩時再回頭優化</text>
+
+  <!-- Right zone: Energy Management + Delivery Guardrail (x=496..924, w=428) -->
+  <text x="496" y="84" class="font ink" font-size="13" font-weight="800">二、時間精力安排與交付責任</text>
+
+  <rect x="496" y="96" width="428" height="106" rx="10" class="card" />
+  <text x="514" y="122" class="font ink" font-size="14.5" font-weight="800">時間管理比 AI 工具管理更重要</text>
+  <text x="514" y="148" class="font accent" font-size="12.5" font-weight="700">• 精神好時（例：早上）</text>
+  <text x="660" y="148" class="font muted" font-size="12.5">思考方向、複雜決策、規劃專案</text>
+  <text x="514" y="172" class="font ink" font-size="12.5" font-weight="700">• 精神較弱（例：下午）</text>
+  <text x="660" y="172" class="font muted" font-size="12.5">整理資料、例行工作、回覆訊息</text>
+  <text x="514" y="193" class="font muted" font-size="11.5">（依個人作息彈性調整，不把最佳精力耗在零碎雜事）</text>
+
+  <rect x="496" y="216" width="428" height="124" rx="10" class="card-dark" />
+  <rect x="514" y="232" width="112" height="22" rx="11" fill="#FBBF24" />
+  <text x="570" y="247" text-anchor="middle" class="font ink" font-size="11.5" font-weight="800">對外交付底線</text>
+  <text x="514" y="278" class="font" fill="#FFFFFF" font-size="14.5" font-weight="800">AI 不能代替你承擔客戶責任</text>
+  <text x="514" y="303" class="font" fill="#D4D4D8" font-size="12.5">對外內容須逐字確認數字、價格、日期與承諾；</text>
+  <text x="514" y="324" class="font" fill="#FBBF24" font-size="12" font-weight="700">穩定後也可把 AI 當成長期討論方向的工作夥伴。</text>
+
+  <!-- Footer -->
+  <text x="480" y="374" text-anchor="middle" class="font muted" font-size="12" font-weight="600">核心心態：找到適合自己的工作方式，比一開始就複製別人的一人公司完整系統更重要。</text>
+</svg>

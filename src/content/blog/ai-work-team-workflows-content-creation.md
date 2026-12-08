@@ -87,6 +87,8 @@ crossPillars:
 - 待確認項目清單
 ```
 
+![AI 行銷內容產製六步驟與一魚多吃架構：先定規格、選角度、補來源與反例、分段寫初稿、品質檢查定稿，再拆解成社群三版本、電子報與視覺配圖](/images/blog/ai-work-team-workflows-content-creation-01-six-steps-repurpose.svg)
+
 ## 二、一魚多吃：文章大綱、社群與電子報精簡模板
 
 ### 1. AI 文章大綱模板（動筆前先鎖定結構）

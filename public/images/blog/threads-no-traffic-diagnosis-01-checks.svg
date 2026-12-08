@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="960" height="350" role="img" aria-labelledby="b5-t b5-d">
+  <title id="b5-t">Threads 流量低四步排查順序：從內容方向到互動對象與目標確認</title>
+  <desc id="b5-d">呈現 Threads 沒流量時的四個排查方向：先檢查平常都在寫什麼與主題是否有一致方向、再檢查平常跟誰討論、接著主動參與別人的討論建立互動，最後確認自己想要的是流量還是社交圈。</desc>
+  <defs><style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif; }
+      .bg { fill: #FFFBF5; }
+      .ink { fill: #18181B; }
+      .muted { fill: #52525B; }
+      .accent { fill: #EA580C; }
+      .card { fill: #FFFFFF; stroke: #18181B; stroke-width: 1.8; }
+      .card-focus { fill: #FFF3EB; stroke: #EA580C; stroke-width: 2.2; }
+      .card-dark { fill: #18181B; }</style><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B" /></marker></defs>
+  <rect class="bg" width="960" height="350" rx="14" />
+  <rect x="36" y="28" width="6" height="26" rx="2" class="accent" />
+  <text x="52" y="48" class="font ink" font-size="18" font-weight="800">Threads 沒流量先別懷疑被限流：照這四個方向逐項排查</text>
+  <text x="924" y="47" text-anchor="end" class="font muted" font-size="12" font-weight="600">診斷流程圖</text>
+
+  <rect x="36" y="84" width="198" height="176" rx="12" class="card-focus" />
+  <rect x="54" y="100" width="66" height="22" rx="11" class="accent" />
+  <text x="87" y="115" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">檢查 01</text>
+  <text x="54" y="150" class="font ink" font-size="15" font-weight="800">平常都在寫什麼</text>
+  <text x="54" y="178" class="font muted" font-size="12.5">區分純個人心得與</text>
+  <text x="54" y="200" class="font muted" font-size="12.5">讓人想追蹤的內容</text>
+  <text x="54" y="222" class="font accent" font-size="12.5" font-weight="700">主題有無一致方向</text>
+
+  <line x1="234" y1="172" x2="260" y2="172" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+
+  <rect x="266" y="84" width="198" height="176" rx="12" class="card" />
+  <rect x="284" y="100" width="66" height="22" rx="11" fill="#18181B" />
+  <text x="317" y="115" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">檢查 02</text>
+  <text x="284" y="150" class="font ink" font-size="15" font-weight="800">平常跟誰討論</text>
+  <text x="284" y="178" class="font muted" font-size="12.5">除了自己發文之外</text>
+  <text x="284" y="200" class="font muted" font-size="12.5">檢視互動對象是否</text>
+  <text x="284" y="222" class="font muted" font-size="12.5">與目標受眾重疊</text>
+
+  <line x1="464" y1="172" x2="490" y2="172" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+
+  <rect x="496" y="84" width="198" height="176" rx="12" class="card" />
+  <rect x="514" y="100" width="66" height="22" rx="11" fill="#18181B" />
+  <text x="547" y="115" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">行動 03</text>
+  <text x="514" y="150" class="font ink" font-size="15" font-weight="800">參與別人的討論</text>
+  <text x="514" y="178" class="font muted" font-size="12.5">主動在相關貼文下</text>
+  <text x="514" y="200" class="font muted" font-size="12.5">分享觀點與交流，</text>
+  <text x="514" y="222" class="font muted" font-size="12.5">不只被動等演算法</text>
+
+  <line x1="694" y1="172" x2="720" y2="172" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+
+  <rect x="726" y="84" width="198" height="176" rx="12" class="card-dark" />
+  <rect x="744" y="100" width="66" height="22" rx="11" fill="#FBBF24" />
+  <text x="777" y="115" text-anchor="middle" class="font ink" font-size="11.5" font-weight="800">定位 04</text>
+  <text x="744" y="150" class="font" fill="#FFFFFF" font-size="15" font-weight="800">確認經營目標</text>
+  <text x="744" y="178" class="font" fill="#D4D4D8" font-size="12.5">想清楚自己要的是</text>
+  <text x="744" y="200" class="font" fill="#FBBF24" font-size="12.5" font-weight="700">廣泛曝光的流量，</text>
+  <text x="744" y="222" class="font" fill="#D4D4D8" font-size="12.5">還是同頻的社交圈</text>
+
+  <rect x="36" y="280" width="888" height="44" rx="10" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1.4" />
+  <text x="480" y="307" text-anchor="middle" class="font muted" font-size="12.5" font-weight="600">判斷原則：確認帳號定位、受眾與互動習慣後，再從實際回應回頭檢視單篇內容是否需要調整。</text>
+</svg>

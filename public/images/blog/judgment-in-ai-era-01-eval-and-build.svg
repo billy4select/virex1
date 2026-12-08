@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 370" width="960" height="370" role="img" aria-labelledby="t-jia d-jia">
+  <title id="t-jia">AI 時代判斷力運作與培養架構：三種應對方式與四個累積方向</title>
+  <desc id="d-jia">左側呈現面對 AI 建議時的三種實務應對（不合理直接否定、沒做過找機會測試、不確定就追問查證；風險超認知就跳過）與反向檢視盲點；右側呈現透過多做、多看案例、錯因回溯與持續更新認知培養判斷力。</desc>
+  <defs>
+    <style>.f{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+  </defs>
+  <rect width="960" height="370" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="26" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="46" class="f" fill="#18181B" font-size="18" font-weight="800">AI 可以快速給答案，但判斷力仍靠「實務檢核 ＋ 多做多看」</text>
+  <text x="52" y="68" class="f" fill="#52525B" font-size="12.5">答案看起來完整不代表能落地，數據與研究也只能當背景參考，最後仍靠個人經驗把關</text>
+
+  <!-- Left panel: Evaluating AI suggestions -->
+  <rect x="36" y="90" width="430" height="254" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <rect x="54" y="106" width="136" height="22" rx="11" fill="#18181B"/>
+  <text x="122" y="121" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">面對 AI 建議怎麼做</text>
+
+  <rect x="54" y="140" width="394" height="44" rx="8" fill="#F4F4F5"/>
+  <text x="68" y="160" class="f" fill="#18181B" font-size="13" font-weight="800">1. 覺得不合理</text>
+  <text x="190" y="160" class="f" fill="#52525B" font-size="12">直接否定，不因寫得完整就接受</text>
+  <text x="68" y="176" class="f" fill="#52525B" font-size="11.5">風險超過認知與承受範圍時，選擇跳過</text>
+
+  <rect x="54" y="192" width="394" height="40" rx="8" fill="#F4F4F5"/>
+  <text x="68" y="216" class="f" fill="#18181B" font-size="13" font-weight="800">2. 有道理但沒做過</text>
+  <text x="196" y="216" class="f" fill="#52525B" font-size="12">找機會實際小規模測試</text>
+
+  <rect x="54" y="240" width="394" height="40" rx="8" fill="#F4F4F5"/>
+  <text x="68" y="264" class="f" fill="#18181B" font-size="13" font-weight="800">3. 不確定誰對</text>
+  <text x="190" y="264" class="f" fill="#52525B" font-size="12">繼續追問 AI 或查其他資料確認</text>
+
+  <rect x="54" y="290" width="394" height="40" rx="8" fill="#FFF3EB" stroke="#EA580C" stroke-width="1.5"/>
+  <text x="68" y="314" class="f" fill="#EA580C" font-size="12.5" font-weight="800">加分用法：請 AI 反向挑盲點、提反對理由與替代解釋</text>
+
+  <!-- Right panel: 4 ways to build judgment -->
+  <rect x="494" y="90" width="430" height="254" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2"/>
+  <rect x="512" y="106" width="146" height="22" rx="11" fill="#FBBF24"/>
+  <text x="585" y="121" text-anchor="middle" class="f" fill="#18181B" font-size="11.5" font-weight="800">判斷力四個累積方向</text>
+
+  <text x="512" y="154" class="f" fill="#FFFFFF" font-size="14" font-weight="800">01 多做事情，累積實際經驗</text>
+  <text x="512" y="174" class="f" fill="#D4D4D8" font-size="12">親自動手才會遇到理論沒寫的現場變數與難度</text>
+
+  <text x="512" y="204" class="f" fill="#FFFFFF" font-size="14" font-weight="800">02 多看案例，不只看成功故事</text>
+  <text x="512" y="224" class="f" fill="#D4D4D8" font-size="12">觀察不同做法在相同問題下的真實結果</text>
+
+  <text x="512" y="254" class="f" fill="#FFFFFF" font-size="14" font-weight="800">03 做錯時回溯環節找原因</text>
+  <text x="512" y="274" class="f" fill="#D4D4D8" font-size="12">不只說策略失敗，拆解流量、轉換或執行哪裡卡關</text>
+
+  <text x="512" y="304" class="f" fill="#FBBF24" font-size="14" font-weight="800">04 持續學習，更新原本認知</text>
+  <text x="512" y="324" class="f" fill="#D4D4D8" font-size="12">市場與技術會變，過去有效的方法不一定永遠適用</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="s3-t s3-d">
+  <title id="s3-t">長尾關鍵字三段公式與 4 個免費驗證工具</title>
+  <desc id="s3-d">呈現長尾關鍵字三段公式「主體 × 情境 × 限制」與兩個實戰組合示範，再接上 Google 自動完成、Google Trends、關鍵字規劃工具與 Search Console 四個免費工具驗證需求。</desc>
+  <defs><style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif; }
+      .bg { fill: #FFFBF5; }
+      .ink { fill: #18181B; }
+      .muted { fill: #52525B; }
+      .accent { fill: #EA580C; }
+      .card { fill: #FFFFFF; stroke: #18181B; stroke-width: 1.8; }
+      .card-focus { fill: #FFF3EB; stroke: #EA580C; stroke-width: 2.2; }
+      .card-dark { fill: #18181B; }</style><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B" /></marker></defs>
+  <rect class="bg" width="960" height="360" rx="14" />
+  <rect x="36" y="28" width="6" height="26" rx="2" class="accent" />
+  <text x="52" y="48" class="font ink" font-size="18" font-weight="800">長尾關鍵字三段公式：主體 × 情境 × 限制，再用免費工具驗證</text>
+  <text x="924" y="47" text-anchor="end" class="font muted" font-size="12" font-weight="600">公式拆解圖</text>
+
+  <!-- Top formula row (3 boxes + x signs) -->
+  <rect x="36" y="82" width="262" height="106" rx="10" class="card" />
+  <rect x="54" y="96" width="64" height="22" rx="11" fill="#18181B" />
+  <text x="86" y="111" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">主體</text>
+  <text x="128" y="112" class="font ink" font-size="14.5" font-weight="800">工具、產品或專業</text>
+  <text x="54" y="142" class="font muted" font-size="12.5">例：NotebookLM、Threads、</text>
+  <text x="54" y="164" class="font muted" font-size="12.5">Meta 廣告</text>
+
+  <text x="323" y="142" text-anchor="middle" class="font accent" font-size="24" font-weight="800">×</text>
+
+  <rect x="349" y="82" width="262" height="106" rx="10" class="card-focus" />
+  <rect x="367" y="96" width="64" height="22" rx="11" class="accent" />
+  <text x="399" y="111" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">情境</text>
+  <text x="441" y="112" class="font ink" font-size="14.5" font-weight="800">當下階段或任務</text>
+  <text x="367" y="142" class="font muted" font-size="12.5">例：剛開始、發三個月、</text>
+  <text x="367" y="164" class="font muted" font-size="12.5">預算有限、寫報告</text>
+
+  <text x="636" y="142" text-anchor="middle" class="font accent" font-size="24" font-weight="800">×</text>
+
+  <rect x="662" y="82" width="262" height="106" rx="10" class="card" />
+  <rect x="680" y="96" width="64" height="22" rx="11" fill="#18181B" />
+  <text x="712" y="111" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">限制</text>
+  <text x="754" y="112" class="font ink" font-size="14.5" font-weight="800">卡住的條件或障礙</text>
+  <text x="680" y="142" class="font muted" font-size="12.5">例：沒流量、PDF 讀不到、</text>
+  <text x="680" y="164" class="font muted" font-size="12.5">沒預算、不會寫程式</text>
+
+  <!-- Down arrow -->
+  <line x1="480" y1="188" x2="480" y2="216" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Bottom left: Example combos; Bottom right: 4 free tools -->
+  <rect x="36" y="224" width="428" height="110" rx="10" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1.4" />
+  <text x="54" y="250" class="font ink" font-size="13.5" font-weight="800">實戰組合示範（比搶大詞更精準）</text>
+  <text x="54" y="276" class="font muted" font-size="12.5">• Threads ＋ 剛開始 ＋ 不夠專業／沒流量</text>
+  <text x="54" y="298" class="font muted" font-size="12.5">• NotebookLM ＋ 上傳檔案 ＋ PDF 讀不到／亂碼</text>
+  <text x="54" y="320" class="font accent" font-size="12" font-weight="700">原則：一頁只扛一種主要搜尋意圖，避免站內互搶</text>
+
+  <rect x="492" y="224" width="432" height="110" rx="10" class="card-dark" />
+  <text x="510" y="250" class="font" fill="#FBBF24" font-size="13.5" font-weight="800">接著用 4 個免費工具驗證真實需求</text>
+  <text x="510" y="276" class="font" fill="#FFFFFF" font-size="12.5">1. Google 自動完成與相關搜尋（看真實提問句型）</text>
+  <text x="510" y="296" class="font" fill="#D4D4D8" font-size="12.5">2. Google Trends（看常青需求或短期熱度）</text>
+  <text x="510" y="316" class="font" fill="#D4D4D8" font-size="12.5">3. Google Ads 規劃工具 ／ 4. Search Console 實測曝光</text>
+</svg>

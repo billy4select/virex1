@@ -152,6 +152,8 @@ Substack 官方也說明，付費訂閱需要連接 Stripe；若所在地區不�
 
 ---
 
+![Substack 讀者累積架構與台灣創作者適用判斷：站內 Notes 與 Recommendations 結合外部自媒體引流，並對照不同創作目的與台灣 Stripe 金流限制](/images/blog/substack-taiwan-newsletter-guide-01-growth-and-fit.svg)
+
 ## 七、台灣創作者如何開始使用 Substack？
 
 如果你已經決定使用 Substack，可以先從以下六個步驟開始：

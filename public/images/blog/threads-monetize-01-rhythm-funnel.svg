@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="960" height="350" role="img" aria-labelledby="b4-t b4-d">
+  <title id="b4-t">Threads 從穩定更新到自然導流變現的四階段節奏</title>
+  <desc id="b4-d">以水平四階段路線呈現 Threads 經營與自然導流順序：先訂自己做得到的發文頻率、把留言區變成聊天室與選題庫、靠公開內容累積信任，最後依商業目的選擇合適的導流與不推銷銷售方式。</desc>
+  <defs><style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif; }
+      .bg { fill: #FFFBF5; }
+      .ink { fill: #18181B; }
+      .muted { fill: #52525B; }
+      .accent { fill: #EA580C; }
+      .card { fill: #FFFFFF; stroke: #18181B; stroke-width: 1.8; }
+      .card-focus { fill: #FFF3EB; stroke: #EA580C; stroke-width: 2.2; }
+      .card-dark { fill: #18181B; }</style><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B" /></marker></defs>
+  <rect class="bg" width="960" height="350" rx="14" />
+  <rect x="36" y="28" width="6" height="26" rx="2" class="accent" />
+  <text x="52" y="48" class="font ink" font-size="18" font-weight="800">Threads 自然導流與變現順序：別跳過信任直接推銷</text>
+  <text x="924" y="47" text-anchor="end" class="font muted" font-size="12" font-weight="600">四階段節奏圖</text>
+
+  <line x1="149" y1="94" x2="351" y2="94" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="379" y1="94" x2="581" y2="94" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="609" y1="94" x2="811" y2="94" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+
+  <circle cx="135" cy="94" r="14" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2" />
+  <text x="135" y="99" text-anchor="middle" class="font ink" font-size="12" font-weight="800">01</text>
+  <circle cx="365" cy="94" r="14" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2" />
+  <text x="365" y="99" text-anchor="middle" class="font ink" font-size="12" font-weight="800">02</text>
+  <circle cx="595" cy="94" r="14" fill="#EA580C" />
+  <text x="595" y="99" text-anchor="middle" class="font" fill="#FFFFFF" font-size="12" font-weight="800">03</text>
+  <circle cx="825" cy="94" r="14" fill="#18181B" />
+  <text x="825" y="99" text-anchor="middle" class="font" fill="#FBBF24" font-size="12" font-weight="800">04</text>
+
+  <rect x="36" y="122" width="207" height="148" rx="10" class="card" />
+  <text x="52" y="148" class="font ink" font-size="14.5" font-weight="800">訂做得到的頻率</text>
+  <text x="52" y="176" class="font muted" font-size="12.5">• 先求低標穩定出現</text>
+  <text x="52" y="198" class="font muted" font-size="12.5">• 不必強求每天高產</text>
+  <text x="52" y="220" class="font muted" font-size="12.5">• 讓更新節奏活下來</text>
+
+  <rect x="263" y="122" width="207" height="148" rx="10" class="card" />
+  <text x="279" y="148" class="font ink" font-size="14.5" font-weight="800">把留言區養熱</text>
+  <text x="279" y="176" class="font muted" font-size="12.5">• 接住對方說的某一句</text>
+  <text x="279" y="198" class="font muted" font-size="12.5">• 主動留有觀察的留言</text>
+  <text x="279" y="220" class="font muted" font-size="12.5">• 重複提問變下一選題</text>
+
+  <rect x="490" y="122" width="207" height="148" rx="10" class="card-focus" />
+  <text x="506" y="148" class="font ink" font-size="14.5" font-weight="800">公開內容建信任</text>
+  <text x="506" y="176" class="font muted" font-size="12.5">• 持續展現思考與解法</text>
+  <text x="506" y="198" class="font muted" font-size="12.5">• 讓讀者理解你能幫誰</text>
+  <text x="506" y="220" class="font accent" font-size="12.5" font-weight="700">• 信任到位再銜接導流</text>
+
+  <rect x="717" y="122" width="207" height="148" rx="10" class="card-dark" />
+  <text x="733" y="148" class="font" fill="#FFFFFF" font-size="14.5" font-weight="800">合適導流與銷售</text>
+  <text x="733" y="176" class="font" fill="#D4D4D8" font-size="12.5">• 選不惹人厭的 3 種導流</text>
+  <text x="733" y="198" class="font" fill="#D4D4D8" font-size="12.5">• 依目的導官網或電子報</text>
+  <text x="733" y="220" class="font" fill="#FBBF24" font-size="12.5" font-weight="700">• 不硬推也能自然成交</text>
+
+  <rect x="36" y="286" width="888" height="40" rx="8" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1.2" />
+  <text x="480" y="311" text-anchor="middle" class="font muted" font-size="12.5" font-weight="600">實務觀察：導流或變現卡關，很多時候不是產品不好，而是還沒建立足夠互動與信任就急著推銷。</text>
+</svg>

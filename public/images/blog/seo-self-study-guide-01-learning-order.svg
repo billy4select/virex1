@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 370" width="960" height="370" role="img" aria-labelledby="s2-t s2-d">
+  <title id="s2-t">SEO 自學順序與人機分工：先懂原理與搜尋意圖，再從自己網站實作</title>
+  <desc id="s2-d">以水平四階段路線呈現 SEO 自學順序：先理解爬取索引排序原理、再判讀搜尋意圖、回到自己網站挑關鍵字與競品觀察，最後在自己網站實作並用 Search Console 觀察成果；底部標示哪些事可交給 AI、哪些核心判斷須自己掌握。</desc>
+  <defs><style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif; }
+      .bg { fill: #FFFBF5; }
+      .ink { fill: #18181B; }
+      .muted { fill: #52525B; }
+      .accent { fill: #EA580C; }
+      .card { fill: #FFFFFF; stroke: #18181B; stroke-width: 1.8; }
+      .card-focus { fill: #FFF3EB; stroke: #EA580C; stroke-width: 2.2; }
+      .card-dark { fill: #18181B; }</style><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B" /></marker></defs>
+  <rect class="bg" width="960" height="370" rx="14" />
+  <rect x="36" y="28" width="6" height="26" rx="2" class="accent" />
+  <text x="52" y="48" class="font ink" font-size="18" font-weight="800">SEO 自學起步順序：先看懂原理與需求，再搭配 AI 實作</text>
+  <text x="924" y="47" text-anchor="end" class="font muted" font-size="12" font-weight="600">自學路線圖</text>
+
+  <!-- Timeline axis y=94 -->
+  <line x1="149" y1="94" x2="351" y2="94" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="379" y1="94" x2="581" y2="94" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="609" y1="94" x2="811" y2="94" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+
+  <circle cx="135" cy="94" r="14" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2" />
+  <text x="135" y="99" text-anchor="middle" class="font ink" font-size="12" font-weight="800">01</text>
+  <circle cx="365" cy="94" r="14" fill="#EA580C" />
+  <text x="365" y="99" text-anchor="middle" class="font" fill="#FFFFFF" font-size="12" font-weight="800">02</text>
+  <circle cx="595" cy="94" r="14" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2" />
+  <text x="595" y="99" text-anchor="middle" class="font ink" font-size="12" font-weight="800">03</text>
+  <circle cx="825" cy="94" r="14" fill="#18181B" />
+  <text x="825" y="99" text-anchor="middle" class="font" fill="#FBBF24" font-size="12" font-weight="800">04</text>
+
+  <!-- 4 cards w=207, gap=20 => 207*4 + 20*3 = 888 (x=36, 263, 490, 717) -->
+  <rect x="36" y="122" width="207" height="130" rx="10" class="card" />
+  <text x="52" y="148" class="font ink" font-size="14.5" font-weight="800">懂搜尋引擎原理</text>
+  <text x="52" y="174" class="font muted" font-size="12.5">• 認識爬取、索引與排序</text>
+  <text x="52" y="196" class="font muted" font-size="12.5">• 技術 SEO 不必一開始</text>
+  <text x="52" y="216" class="font muted" font-size="12.5">  全部學會，遇到再查</text>
+
+  <rect x="263" y="122" width="207" height="130" rx="10" class="card-focus" />
+  <text x="279" y="148" class="font ink" font-size="14.5" font-weight="800">看懂用戶搜尋意圖</text>
+  <text x="279" y="174" class="font muted" font-size="12.5">• 觀察搜尋結果出現形式</text>
+  <text x="279" y="196" class="font muted" font-size="12.5">• 看排名前面怎麼回答</text>
+  <text x="279" y="218" class="font accent" font-size="12.5" font-weight="700">• 判斷自己能否答得更適合</text>
+
+  <rect x="490" y="122" width="207" height="130" rx="10" class="card" />
+  <text x="506" y="148" class="font ink" font-size="14.5" font-weight="800">回到自己網站找詞</text>
+  <text x="506" y="174" class="font muted" font-size="12.5">• 看搜尋框自動完成建議</text>
+  <text x="506" y="196" class="font muted" font-size="12.5">• 查搜尋頁底相關搜尋</text>
+  <text x="506" y="218" class="font muted" font-size="12.5">• 實際搜尋觀察競爭狀況</text>
+
+  <rect x="717" y="122" width="207" height="130" rx="10" class="card" />
+  <text x="733" y="148" class="font ink" font-size="14.5" font-weight="800">實作並看 GSC 數據</text>
+  <text x="733" y="174" class="font muted" font-size="12.5">• 直接在自己網站做一次</text>
+  <text x="733" y="196" class="font muted" font-size="12.5">• 用 Search Console 追蹤</text>
+  <text x="733" y="218" class="font muted" font-size="12.5">• 依真實曝光與點擊調整</text>
+
+  <!-- Bottom dark bar: Human vs AI -->
+  <rect x="36" y="272" width="888" height="72" rx="10" class="card-dark" />
+  <text x="56" y="299" class="font" fill="#FBBF24" font-size="13" font-weight="800">現在自學 SEO，仍須由自己掌握的三件事：</text>
+  <text x="56" y="325" class="font" fill="#FFFFFF" font-size="12.5">1. 理解搜尋引擎基本運作原理   ｜   2. 知道用戶正在搜尋什麼需求   ｜   3. 判斷自己網站能否真正回答用戶問題</text>
+</svg>

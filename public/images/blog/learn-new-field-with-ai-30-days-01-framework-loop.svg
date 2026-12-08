@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="960" height="350" role="img" aria-labelledby="t-lnf d-lnf">
+  <title id="t-lnf">用 AI 學習陌生領域的四步驟：框架、任務切入、卡關追原理與實作檢核</title>
+  <desc id="d-lnf">呈現用 AI 學習新領域的四步實務做法：先請 AI 整理整體框架知道有哪些部分、再依眼前任務或好奇心挑重點學、照做卡關時再追問原理或開新視窗換問法，最後以能不能實際用出來判斷是否階段達標。</desc>
+  <defs>
+    <style>.f{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+    <marker id="arr-lnf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/>
+    </marker>
+  </defs>
+  <rect width="960" height="350" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="26" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="46" class="f" fill="#18181B" font-size="18" font-weight="800">用 AI 學陌生領域四步驟：先抓整體框架，再跟著問題深入</text>
+  <text x="52" y="68" class="f" fill="#52525B" font-size="12.5">不必硬排固定 30 天進度或一次啃完所有理論，避免花時間在目前用不到的知識上</text>
+
+  <!-- 4 cards -->
+  <rect x="36" y="92" width="204" height="178" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2"/>
+  <rect x="52" y="108" width="84" height="22" rx="11" fill="#EA580C"/>
+  <text x="94" y="123" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">01 抓框架</text>
+  <text x="52" y="152" class="f" fill="#18181B" font-size="15" font-weight="800">先看領域全貌</text>
+  <text x="52" y="178" class="f" fill="#52525B" font-size="12">• 請 AI 列出主要部分</text>
+  <text x="52" y="198" class="f" fill="#52525B" font-size="12">• 知道各區塊處理何事</text>
+  <text x="52" y="222" class="f" fill="#EA580C" font-size="12" font-weight="700">• 不求一次讀懂細節</text>
+  <line x1="240" y1="181" x2="260" y2="181" stroke="#18181B" stroke-width="2" marker-end="url(#arr-lnf)"/>
+
+  <rect x="264" y="92" width="204" height="178" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <rect x="280" y="108" width="84" height="22" rx="11" fill="#18181B"/>
+  <text x="322" y="123" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">02 挑重點</text>
+  <text x="280" y="152" class="f" fill="#18181B" font-size="15" font-weight="800">依任務或好奇學</text>
+  <text x="280" y="178" class="f" fill="#52525B" font-size="12">• 工作需求：從眼前問</text>
+  <text x="280" y="198" class="f" fill="#52525B" font-size="12">• 興趣探索：順好奇問</text>
+  <text x="280" y="222" class="f" fill="#18181B" font-size="12" font-weight="700">• 能解題的做法先用</text>
+  <line x1="468" y1="181" x2="488" y2="181" stroke="#18181B" stroke-width="2" marker-end="url(#arr-lnf)"/>
+
+  <rect x="492" y="92" width="204" height="178" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <rect x="508" y="108" width="84" height="22" rx="11" fill="#18181B"/>
+  <text x="550" y="123" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">03 追原理</text>
+  <text x="508" y="152" class="f" fill="#18181B" font-size="15" font-weight="800">卡關再往下挖</text>
+  <text x="508" y="178" class="f" fill="#52525B" font-size="12">• 照做解不了才查原理</text>
+  <text x="508" y="198" class="f" fill="#52525B" font-size="12">• 請 AI 換種方式解釋</text>
+  <text x="508" y="222" class="f" fill="#52525B" font-size="12">• 必要時開新視窗重問</text>
+  <line x1="696" y1="181" x2="716" y2="181" stroke="#18181B" stroke-width="2" marker-end="url(#arr-lnf)"/>
+
+  <rect x="720" y="92" width="204" height="178" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2"/>
+  <rect x="736" y="108" width="84" height="22" rx="11" fill="#FBBF24"/>
+  <text x="778" y="123" text-anchor="middle" class="f" fill="#18181B" font-size="11.5" font-weight="800">04 看應用</text>
+  <text x="736" y="152" class="f" fill="#FFFFFF" font-size="15" font-weight="800">能用出來就算會</text>
+  <text x="736" y="178" class="f" fill="#D4D4D8" font-size="12">• 能用在目前任務即達標</text>
+  <text x="736" y="198" class="f" fill="#D4D4D8" font-size="12">• 不必硬建龐大知識庫</text>
+  <text x="736" y="222" class="f" fill="#FBBF24" font-size="12" font-weight="700">• 遇新問題再回頭補學</text>
+
+  <!-- Footer -->
+  <rect x="36" y="290" width="888" height="40" rx="10" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1.5"/>
+  <text x="480" y="315" text-anchor="middle" class="f" fill="#18181B" font-size="12.5" font-weight="700">核心心法：學習深度跟著問題走，不用等成為專家才開始實際使用</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" role="img" aria-labelledby="s5-t s5-d">
+  <title id="s5-t">SEO 內部連結三層主題集群架構與連結方向</title>
+  <desc id="s5-d">呈現主題集群的三層頁面角色與連結方向：頂層主題總覽支柱頁往下連向核心支撐文，中層深入解說支撐文往上連回支柱頁並於必要時同層互連，底層實作排查比較頁往上連回支柱頁並與概念文雙向導引，右側標註 3 出 1 進整理順序與避免孤島頁原則。</desc>
+  <defs><style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif; }
+      .bg { fill: #FFFBF5; }
+      .ink { fill: #18181B; }
+      .muted { fill: #52525B; }
+      .accent { fill: #EA580C; }
+      .card { fill: #FFFFFF; stroke: #18181B; stroke-width: 1.8; }
+      .card-focus { fill: #FFF3EB; stroke: #EA580C; stroke-width: 2.2; }
+      .card-dark { fill: #18181B; }</style><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B" /></marker><marker id="arrow-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#EA580C" /></marker></defs>
+  <rect class="bg" width="960" height="380" rx="14" />
+  <rect x="36" y="28" width="6" height="26" rx="2" class="accent" />
+  <text x="52" y="48" class="font ink" font-size="18" font-weight="800">SEO 內部連結架構：用三層主題集群把文章串成主從網絡</text>
+  <text x="924" y="47" text-anchor="end" class="font muted" font-size="12" font-weight="600">階層架構圖</text>
+
+  <!-- Left 3-tier hierarchy (x=36..584, w=548) -->
+  <!-- Tier 1: Pillar -->
+  <rect x="148" y="80" width="324" height="64" rx="10" class="card-dark" />
+  <rect x="166" y="94" width="76" height="20" rx="10" fill="#FBBF24" />
+  <text x="204" y="108" text-anchor="middle" class="font ink" font-size="11.5" font-weight="800">1. 支柱頁</text>
+  <text x="252" y="109" class="font" fill="#FFFFFF" font-size="14" font-weight="800">主題總覽頁（如 /topics/...）</text>
+  <text x="166" y="132" class="font" fill="#D4D4D8" font-size="12">統整領域核心問題與閱讀順序，往下連向所有支撐文</text>
+
+  <!-- Bidirectional arrows Tier 1 <-> Tier 2 -->
+  <line x1="210" y1="144" x2="170" y2="178" stroke="#EA580C" stroke-width="2" marker-end="url(#arrow-o)" marker-start="url(#arrow-o)" />
+  <line x1="410" y1="144" x2="450" y2="178" stroke="#EA580C" stroke-width="2" marker-end="url(#arrow-o)" marker-start="url(#arrow-o)" />
+
+  <!-- Tier 2: Supporting articles (2 cards) -->
+  <rect x="36" y="186" width="256" height="66" rx="10" class="card-focus" />
+  <text x="54" y="210" class="font ink" font-size="13.5" font-weight="800">2. 深入解說頁（支撐文 A）</text>
+  <text x="54" y="232" class="font muted" font-size="12">解決單一子問題，往上連回支柱頁</text>
+
+  <line x1="292" y1="219" x2="320" y2="219" stroke="#52525B" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrow)" />
+
+  <rect x="328" y="186" width="256" height="66" rx="10" class="card-focus" />
+  <text x="346" y="210" class="font ink" font-size="13.5" font-weight="800">2. 深入解說頁（支撐文 B）</text>
+  <text x="346" y="232" class="font muted" font-size="12">同層有明確下一步時互連 1–2 條</text>
+
+  <!-- Arrows Tier 2 <-> Tier 3 -->
+  <line x1="164" y1="252" x2="230" y2="286" stroke="#18181B" stroke-width="1.8" marker-end="url(#arrow)" marker-start="url(#arrow)" />
+  <line x1="456" y1="252" x2="390" y2="286" stroke="#18181B" stroke-width="1.8" marker-end="url(#arrow)" marker-start="url(#arrow)" />
+
+  <!-- Tier 3: Tools / Triage -->
+  <rect x="118" y="294" width="384" height="62" rx="10" class="card" />
+  <text x="136" y="318" class="font ink" font-size="13.5" font-weight="800">3. 實作／排查／比較頁（如 GSC 排查、工具比較）</text>
+  <text x="136" y="340" class="font muted" font-size="12">往上連回支柱頁，並與相關概念文雙向導引</text>
+
+  <!-- Right sidebar: 3-out-1-in & Traps (x=612..924, w=312) -->
+  <rect x="612" y="80" width="312" height="162" rx="12" class="card" />
+  <rect x="630" y="96" width="112" height="22" rx="11" class="accent" />
+  <text x="686" y="111" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">實務整理順序</text>
+  <text x="630" y="144" class="font ink" font-size="14.5" font-weight="800">「3 出 1 進」防孤島做法</text>
+  <text x="630" y="170" class="font muted" font-size="12.5">• 新文主動安排 3–6 條高相關站內連結</text>
+  <text x="630" y="192" class="font muted" font-size="12.5">• 至少 1 條連回對應的 /topics/ 支柱頁</text>
+  <text x="630" y="214" class="font muted" font-size="12.5">• 發布當天從 2 篇相關舊文連回新文</text>
+
+  <rect x="612" y="256" width="312" height="100" rx="12" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1.4" />
+  <text x="630" y="282" class="font ink" font-size="13.5" font-weight="800">巡檢必避開的四個地雷</text>
+  <text x="630" y="305" class="font muted" font-size="12">1. 指向 404 舊網址　2. 多層轉址鏈</text>
+  <text x="630" y="325" class="font muted" font-size="12">3. 網址格式與 Canonical 不一致</text>
+  <text x="630" y="345" class="font muted" font-size="12">4. 本篇沒講完就丟「詳見另一篇」</text>
+</svg>
