@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-labelledby="tpl-title tpl-desc">
+  <title id="tpl-title">文章配圖基礎結構範本（流程與分流示意）</title>
+  <desc id="tpl-desc">示範標準 960px 畫布、品牌色票、字級層級、箭頭定義與安全留白的最小 SVG 結構，製作時請依文章內容自由調整版面類型。</desc>
+  <defs>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif; }
+      .bg { fill: #FFFBF5; }
+      .ink { fill: #18181B; }
+      .muted { fill: #52525B; }
+      .accent { fill: #EA580C; }
+      .card { fill: #FFFFFF; stroke: #18181B; stroke-width: 2; }
+      .card-focus { fill: #FFF3EB; stroke: #EA580C; stroke-width: 2.2; }
+      .card-dark { fill: #18181B; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B" />
+    </marker>
+  </defs>
+
+  <!-- 畫布底色（安全內容區：x = 36..924，寬 888px） -->
+  <rect class="bg" width="960" height="320" rx="14" />
+
+  <!-- 頂部標題列：左側橘色識別條 + 主標 + 右側可選副標 -->
+  <rect x="36" y="28" width="6" height="26" rx="2" class="accent" />
+  <text x="52" y="48" class="font ink" font-size="18" font-weight="800">圖表主標題：用一句話講清楚這張圖要幫讀者看懂什麼</text>
+  <text x="924" y="47" text-anchor="end" class="font muted" font-size="12" font-weight="600">類型標記（選填）</text>
+
+  <!-- 步驟 01（中性白底卡片） -->
+  <rect x="36" y="88" width="268" height="192" rx="12" class="card" />
+  <rect x="54" y="106" width="64" height="22" rx="11" fill="#18181B" />
+  <text x="86" y="121" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">步驟 01</text>
+  <text x="54" y="156" class="font ink" font-size="16" font-weight="800">起點條件或問題</text>
+  <text x="54" y="186" class="font muted" font-size="13">• 說明重點 1（每行建議 ≤ 16 字）</text>
+  <text x="54" y="210" class="font muted" font-size="13">• 說明重點 2，避免塞入長段落</text>
+  <text x="54" y="248" class="font accent" font-size="12.5" font-weight="700">→ 關鍵判斷點或輸出物</text>
+
+  <!-- 連接箭頭 01 -> 02 -->
+  <line x1="304" y1="184" x2="340" y2="184" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- 步驟 02（焦點橘底卡片：每張圖僅強調 1 處核心步驟） -->
+  <rect x="346" y="88" width="268" height="192" rx="12" class="card-focus" />
+  <rect x="364" y="106" width="64" height="22" rx="11" class="accent" />
+  <text x="396" y="121" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">步驟 02</text>
+  <text x="364" y="156" class="font ink" font-size="16" font-weight="800">核心動作或轉換</text>
+  <text x="364" y="186" class="font muted" font-size="13">• 聚焦此圖最關鍵的判斷邏輯</text>
+  <text x="364" y="210" class="font muted" font-size="13">• 數字與編號一律使用半形</text>
+  <text x="364" y="248" class="font accent" font-size="12.5" font-weight="700">→ 讀者最容易卡關或忽略處</text>
+
+  <!-- 連接箭頭 02 -> 03 -->
+  <line x1="614" y1="184" x2="650" y2="184" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- 步驟 03（深墨黑收尾卡片：呈現最終結果或原則） -->
+  <rect x="656" y="88" width="268" height="192" rx="12" class="card-dark" />
+  <rect x="674" y="106" width="64" height="22" rx="11" fill="#FBBF24" />
+  <text x="706" y="121" text-anchor="middle" class="font ink" font-size="11.5" font-weight="800">結果</text>
+  <text x="674" y="156" class="font" fill="#FFFFFF" font-size="16" font-weight="800">最終成果或原則</text>
+  <text x="674" y="186" class="font" fill="#D4D4D8" font-size="13">• 收斂為具體可執行的結果</text>
+  <text x="674" y="210" class="font" fill="#D4D4D8" font-size="13">• 內容須與文章正文完全一致</text>
+  <text x="674" y="248" class="font" fill="#FBBF24" font-size="12.5" font-weight="700">→ 一句帶走的行動結論</text>
+</svg>
