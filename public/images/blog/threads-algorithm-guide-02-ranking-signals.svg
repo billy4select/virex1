@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 410" width="960" height="410" role="img" aria-labelledby="tag2-title tag2-desc">
+  <title id="tag2-title">Threads 推薦訊號四大面向整理圖</title>
+  <desc id="tag2-desc">依 Meta 2026 年 12 月官方說明整理影響 Threads 推薦排序的四組主要訊號：使用者過往互動行為、與作者的互動頻率、貼文本身的資訊，以及跳過與隱藏等負面訊號與過濾設定。</desc>
+  <defs>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif; }
+      .bg { fill: #FFFBF5; }
+      .ink { fill: #18181B; }
+      .muted { fill: #52525B; }
+      .accent { fill: #EA580C; }
+      .card { fill: #FFFFFF; stroke: #18181B; stroke-width: 1.8; }
+      .card-focus { fill: #FFF3EB; stroke: #EA580C; stroke-width: 2.2; }
+      .card-warn { fill: #F4F4F5; stroke: #D4D4D8; stroke-width: 1.8; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="960" height="410" rx="14" />
+
+  <rect x="36" y="28" width="6" height="26" rx="2" class="accent" />
+  <text x="52" y="48" class="font ink" font-size="18" font-weight="800">Threads 推薦系統主要觀察哪些訊號？（四組核心來源）</text>
+  <text x="924" y="47" text-anchor="end" class="font muted" font-size="12" font-weight="600">訊號整理圖</text>
+
+  <!-- 左上：01 使用者行為 -->
+  <rect x="36" y="78" width="430" height="122" rx="12" class="card" />
+  <rect x="56" y="94" width="74" height="22" rx="11" fill="#18181B" />
+  <text x="93" y="109" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">訊號 01</text>
+  <text x="142" y="111" class="font ink" font-size="15.5" font-weight="800">使用者過往互動行為</text>
+  <line x1="56" y1="128" x2="446" y2="128" stroke="#E4E4E7" stroke-width="1.4" />
+  <text x="56" y="152" class="font muted" font-size="13">• 過去按讚、分享、回覆、收藏或其他互動過的貼文</text>
+  <text x="56" y="176" class="font muted" font-size="13">• 協助系統辨識該讀者近期感興趣的主題與類型</text>
+
+  <!-- 右上：02 作者關係 -->
+  <rect x="494" y="78" width="430" height="122" rx="12" class="card" />
+  <rect x="514" y="94" width="74" height="22" rx="11" fill="#18181B" />
+  <text x="551" y="109" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">訊號 02</text>
+  <text x="600" y="111" class="font ink" font-size="15.5" font-weight="800">與作者的過往互動頻率</text>
+  <line x1="514" y1="128" x2="904" y2="128" stroke="#E4E4E7" stroke-width="1.4" />
+  <text x="514" y="152" class="font muted" font-size="13">• 過去查看或互動同一位作者貼文的頻率</text>
+  <text x="514" y="176" class="font muted" font-size="13">• 反映讀者與特定創作者之間的連結緊密程度</text>
+
+  <!-- 左下：03 貼文資訊（焦點） -->
+  <rect x="36" y="216" width="430" height="122" rx="12" class="card-focus" />
+  <rect x="56" y="232" width="74" height="22" rx="11" class="accent" />
+  <text x="93" y="247" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">訊號 03</text>
+  <text x="142" y="249" class="font ink" font-size="15.5" font-weight="800">貼文本身的資訊與早期反應</text>
+  <line x1="56" y1="266" x2="446" y2="266" stroke="#FDBA74" stroke-width="1.4" />
+  <text x="56" y="290" class="font muted" font-size="13">• 發布者身分、貼文主題（Topic）、社群與內容格式</text>
+  <text x="56" y="314" class="font accent" font-size="13" font-weight="700">• 其他使用者目前的互動情況與早期表現</text>
+
+  <!-- 右下：04 負面反應與主動過濾 -->
+  <rect x="494" y="216" width="430" height="122" rx="12" class="card-warn" />
+  <rect x="514" y="232" width="84" height="22" rx="11" fill="#FEE2E2" />
+  <text x="556" y="247" text-anchor="middle" class="font" fill="#B91C1C" font-size="11.5" font-weight="800">負面／過濾</text>
+  <text x="610" y="249" class="font ink" font-size="15.5" font-weight="800">負面反應預測與個人過濾</text>
+  <line x1="514" y1="266" x2="904" y2="266" stroke="#D4D4D8" stroke-width="1.4" />
+  <text x="514" y="290" class="font muted" font-size="13">• 系統預測讀者可能滑過、跳過、隱藏貼文或靜音帳號</text>
+  <text x="514" y="314" class="font muted" font-size="13">• 讀者主動點「不感興趣」或設定「隱藏字詞」過濾</text>
+
+  <!-- 底部原則條 -->
+  <rect x="36" y="354" width="888" height="36" rx="10" fill="#18181B" />
+  <text x="480" y="377" text-anchor="middle" class="font" fill="#FBBF24" font-size="12.5" font-weight="700">官方原則：沒有單一訊號能決定貼文曝光；Meta 目前尚未公開各項訊號的權重比例或計分公式。</text>
+</svg>

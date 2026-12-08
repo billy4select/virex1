@@ -58,6 +58,7 @@ export const articleOutcomes: Record<string, string> = {
   'threads-what-to-post': '建立日常觀察、經驗拆解與提問互動的選題庫，不再每天對著空白框發呆。',
   'threads-no-traffic-diagnosis': '從分享主題方向、追蹤動機、日常互動對象與參與討論等面向逐項檢視，釐清自己要的是流量還是社交圈，找出沒流量的真正原因。',
   'threads-monetize': '在建立足夠信任與真實需求後，把內容互動順理成章接上電子報、諮詢或產品。',
+  'threads-algorithm-guide': '依據 Meta 官方公告整理 Threads 推薦流程、排序訊號、回覆推薦、主題標籤與 Communities，並區分 Dear Algo、Your Algo 與尚未公開的演算法邊界。',
 
   // === 5. 行銷策略、定位與廣告投放 ===
   'audience-is-not-a-label': '跳脫空泛的人口標籤，從既有客戶、購買行為，以及競品的價格、規格、通路、促銷與評價五個面向，找出真正會買單的目標客群。',
@@ -391,6 +392,7 @@ export const topics: Topic[] = [
       'threads-what-to-post',
       'threads-no-traffic-diagnosis',
       'threads-monetize',
+      'threads-algorithm-guide',
       'content-channel-trust-growth',
       'laws-of-communication-book-notes',
     ],

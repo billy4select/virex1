@@ -161,6 +161,7 @@ export const blogThemes: BlogTheme[] = [
           'threads-what-to-post',
           'threads-monetize',
           'threads-no-traffic-diagnosis',
+          'threads-algorithm-guide',
           'substack-taiwan-newsletter-guide',
           'writing-persuasion-logic',
         ],
