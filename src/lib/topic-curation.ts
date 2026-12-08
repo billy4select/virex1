@@ -25,7 +25,7 @@ export const articleOutcomes: Record<string, string> = {
   // === 1. 四大核心主題入門指南（4 篇） ===
   'ai-work-start-guide': '用「選任務、給背景、設分工、查產出」四步驟建立可重複使用的日常 AI 工作法。',
   'business-thinking-start-guide': '用四個核心問題看懂一門生意如何成立，也看懂怎麼替自己建立市場定位。',
-  'learning-thinking-start-guide': '用「輸入、整理、輸出、判斷」四步驟，把讀過的書與筆記轉化為帶得走的能力。',
+  'learning-thinking-start-guide': '用「輸入、整理、輸出、判斷」四步驟，把讀過的書與筆記轉化為工作與生活用得上的能力。',
 
   // === 2. 打造 AI 工作團隊與工作流（14 篇） ===
   'ai-work-team-lesson-02': '依任務需求與風險等級挑選免費 AI 工具，不盲目訂閱多套重疊方案。',
@@ -261,7 +261,7 @@ export const topics: Topic[] = [
       'gsc-crawled-not-indexed-fix',
       'website-speed-seo-checks',
     ],
-    series: { name: 'SEO 從零開始（完整 7 章教學）', href: '/topics/marketing-brand/' },
+    series: { name: 'SEO 從零開始', href: '/topics/marketing-brand/' },
   },
   {
     slug: 'seo-content-structure',
@@ -341,7 +341,7 @@ export const topics: Topic[] = [
     name: '自媒體與個人事業',
     category: '自媒體與個人事業',
     intro:
-      '不一定要辭職創業，也能在工作之餘把經驗慢慢寫出來、累積信任。這區整理自媒體起步、內容節奏、知識變現與一人工作系統，陪你走出可持續的第三條路。',
+      '不一定要辭職創業，也能在工作之餘把經驗慢慢寫出來、累積信任。這區整理自媒體起步、內容節奏、知識變現與一人工作系統，陪你建立可持續的個人內容與事業。',
     articleIds: [
       'personal-brand-trust-not-reach',
       'self-media-first-month-positioning-or-posting',

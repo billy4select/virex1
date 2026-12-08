@@ -131,7 +131,7 @@ const citations = sources.map((source) => source.url);
   <Breadcrumbs
     items={[
       { label: '首頁', href: '/' },
-      { label: '文章', href: '/blog/' },
+      { label: '全部文章', href: '/blog/' },
       ...(category ? [{ label: category.name, href: topicUrl(category.slug) }] : []),
       { label: displayTitle },
     ]}

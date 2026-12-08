@@ -86,7 +86,7 @@
         excerptLength: 40,
         resetStyles: false,
         translations: {
-          placeholder: mount.dataset.placeholder || '搜尋文章，例如：幻覺、提案、PDF',
+          placeholder: mount.dataset.placeholder || '搜尋文章，例如：AI、SEO、職涯、商業模式',
           clear_search: '清除',
           load_more: '載入更多結果',
           search_label: '搜尋文章',

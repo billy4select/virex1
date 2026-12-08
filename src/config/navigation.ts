@@ -65,7 +65,7 @@ export const navigation: Navigation = {
       { label: 'Threads', href: 'https://www.threads.net/@billy4select' },
       { label: 'Instagram', href: 'https://www.instagram.com/billy4select' },
       { label: 'YouTube', href: 'https://www.youtube.com/@billyselect4' },
-      { label: 'Portaly 作品頁', href: 'https://portaly.cc/billyselect4' },
+      { label: 'Portaly 作品與書單頁', href: 'https://portaly.cc/billyselect4' },
       { label: '全部官方平台', href: '/about/#platforms' },
     ],
     legal: [

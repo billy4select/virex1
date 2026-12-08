@@ -36,12 +36,12 @@ export const announcement: AnnouncementConfig = {
 export const content: ContentStrings = {
   /** 電子報訂閱區塊的文字 */
   newsletter: {
-    title: '路人觀點',
-    description: '把值得探索與思考的事情，定期分享給你。每週分享工具、知識、閱讀，以及對行銷、商業、AI、工作與個人成長的觀察。',
-    placeholder: '請輸入您的電子郵件',
-    buttonText: '立即訂閱',
-    successMessage: '感謝訂閱！請檢查您的信箱以確認訂閱。',
+    title: '比利陳 Substack 電子報',
+    description: '每週分享 AI 應用、內容經營、商業思考與職涯學習的實測與觀察。選題、觀點與最終定稿由我本人負責，整理與編輯過程會搭配 AI 協助。',
+    placeholder: '請輸入你的電子郵件',
+    buttonText: '訂閱電子報',
+    successMessage: '感謝訂閱！請檢查你的信箱以確認訂閱。',
     errorMessage: '發生了一些錯誤，請稍後再試。',
-    privacyNote: '我們尊重您的隱私，您可以隨時取消訂閱。',
+    privacyNote: '我尊重你的隱私，你可以隨時取消訂閱。',
   },
 };

@@ -6,13 +6,17 @@ import ThemePostRow from '@/components/blog/ThemePostRow.astro';
 import BlogSearch from '@/components/blog/BlogSearch.astro';
 import { POSTS_PER_PAGE, sortByDate, getPublishedPosts } from '@/lib/blog';
 import { getThemeCounts } from '@/lib/themes';
+import { siteConfig } from '@/config';
 
 const allPosts = await getPublishedPosts();
 const sortedPosts = sortByDate(allPosts);
 const filterItems = getThemeCounts(sortedPosts).map(({ theme, count }) => ({ theme, count }));
 ---
 
-<MarketingLayout title="全部文章" description="比利陳的全部文章。依四大知識主題篩選，或直接搜尋想了解的問題。">
+<MarketingLayout
+  title={`全部文章 - ${siteConfig.name}`}
+  description="收錄比利陳｜行銷裡的路人甲站上全部文章，涵蓋工作方法與 AI、個人品牌與內容經營、商業思考與自我經營，以及學習、職涯與個人成長，可依主題篩選或全文搜尋。"
+>
   <Breadcrumbs containerClass="max-w-4xl" items={[{ label: '首頁', href: '/' }, { label: '全部文章' }]} />
 
   <section class="page-band">
@@ -28,7 +32,7 @@ const filterItems = getThemeCounts(sortedPosts).map(({ theme, count }) => ({ the
         全部文章
       </h1>
       <p class="mt-5 max-w-[65ch] text-base leading-relaxed text-text-muted md:text-lg" data-blog-description>
-        完整收錄網站現有文章。可依四大分類篩選，或直接用關鍵字搜尋想了解的問題；若想照主題結構閱讀，可前往
+        完整收錄網站現有文章。可依四大主題篩選，或直接用關鍵字搜尋想了解的問題；若想照主題結構閱讀，可前往
         <a href="/topics/" class="font-semibold text-primary hover:underline">知識地圖</a>。
       </p>
       <BlogSearch
@@ -48,7 +52,7 @@ const filterItems = getThemeCounts(sortedPosts).map(({ theme, count }) => ({ the
         class="mt-8 border-t border-border"
         data-blog-list
         data-page-size={POSTS_PER_PAGE}
-        aria-label="所有文章"
+        aria-label="全部文章"
       >
         {sortedPosts.map((post) => <ThemePostRow post={post} />)}
       </section>

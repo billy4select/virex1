@@ -56,9 +56,9 @@ export const blogThemes: BlogTheme[] = [
     featuredSlugs: ['ai-output-quality-check', 'ai-work-team-lesson-06'],
     readerQuestion: '如何用工具與方法改善工作，讓自己有更多時間與能力？',
     description:
-      '從 AI 工具實測、工作流程分工、提示詞模板到個人知識管理，探索如何用工具與方法改善日常工作，讓自己有更多時間與餘裕。',
+      '探索如何用 AI 與工作方法改善日常流程，讓自己騰出更多時間思考並專注在真正重要的事。',
     articleScope:
-      '包含 AI 工具比較與實測、AI 工作團隊與品質把關流程、可直接複製的提示詞與工作模板，以及 NotebookLM 與個人知識管理。',
+      '收錄 AI 工具比較與實測、AI 工作團隊與品質把關流程、可直接複製的提示詞與工作模板，以及 NotebookLM 與個人知識管理。',
     focusAreas: ['AI 工具應用', 'AI 工作流程', '提示詞與模板', 'AI 學習與知識管理'],
     subtopics: [
       {
@@ -130,9 +130,9 @@ export const blogThemes: BlogTheme[] = [
     featuredSlugs: ['seo-self-study-guide', 'threads-not-pro'],
     readerQuestion: '如何讓別人理解自己的價值，累積可持續的內容資產？',
     description:
-      '從 SEO 與自有網站、Threads 與電子報經營、個人品牌定位到行銷數據分析，理解如何把輸出累積成可持續的內容資產。',
+      '理解如何透過定位、穩定內容輸出與數據判讀，讓別人看懂你的專業價值並累積長期信任。',
     articleScope:
-      '包含 SEO 與網站經營、Threads 與 Substack 社群寫作、個人品牌與內容定位，以及受眾分析、GA4 與行銷成效診斷。',
+      '收錄 SEO 與自有網站經營、Threads 與 Substack 內容寫作、個人品牌與受眾定位，以及 GA4 與行銷成效診斷。',
     focusAreas: ['SEO 與網站經營', '社群與內容經營', '個人品牌與定位', '行銷與成效分析'],
     subtopics: [
       {
@@ -207,9 +207,9 @@ export const blogThemes: BlogTheme[] = [
     featuredSlugs: ['mvp-validation-and-break-even-guide', 'content-to-product-knowledge-business'],
     readerQuestion: '如何看懂一門生意，並把能力轉成服務、產品或收入？',
     description:
-      '從商業模式、產品定價、一人事業到營收與企業分析，理解一門生意如何成立，並把專業能力轉化成可持續的價值。',
+      '拆解一門生意如何理解需求、創造價值與成立營收，並把商業思維轉化成經營個人專業的底層能力。',
     articleScope:
-      '包含商業模式拆解、MVP 驗證與價值定價、一人公司與知識變現，以及營收預估、企業公開資訊分析與商業策略書評。',
+      '收錄商業模式拆解、MVP 驗證與價值定價、一人公司與知識變現，以及營收預估、企業公開資訊分析與商業策略書評。',
     focusAreas: ['商業模式', '產品與定價', '創業與個人事業', '營收與經營分析'],
     subtopics: [
       {
@@ -265,9 +265,9 @@ export const blogThemes: BlogTheme[] = [
     featuredSlugs: ['judgment-in-ai-era', 'career-opportunity-cost-decision'],
     readerQuestion: '如何持續學習、累積判斷力，並評估下一步？',
     description:
-      '從閱讀方法、自學與判斷力、職涯選擇評估到經典書籍導讀，在現有工作之外持續累積可攜帶能力，穩健評估下一步。',
+      '建立有效學習、獨立判斷與職涯取捨的方法，在變動的工作環境裡持續累積實力、穩健評估下一步。',
     articleScope:
-      '包含閱讀與自學方法、工作能力精進與 AI 時代判斷力、轉職機會成本與 35 歲職涯規劃，以及多本精選書籍導讀。',
+      '收錄閱讀與自學方法、工作能力精進與 AI 時代判斷力、轉職機會成本與 35 歲職涯規劃，以及多本精選書籍導讀。',
     focusAreas: ['學習方法與思考', '工作能力與職涯', '書籍導讀與個人成長'],
     subtopics: [
       {
@@ -368,8 +368,8 @@ export const themeLearningPaths: Record<string, ThemeLearningPath[]> = {
         {
           slug: 'claude-vs-chatgpt-proposal',
           stage: '寫作與演練',
-          title: 'Claude vs ChatGPT 怎麼選（2027）？寫提案與長文實測比較',
-          outcome: '把研究素材帶進適合的 AI 工具寫出初稿，並用反對意見模擬壓力測試。',
+          title: 'Claude vs ChatGPT 怎麼選（2027）？文案、長文與工作情境比較',
+          outcome: '依文案、長文梳理與提案草擬等不同工作情境，挑出合適的 AI 工具整理架構與初稿。',
         },
         {
           slug: 'personal-knowledge-system-minimal',
@@ -457,7 +457,7 @@ export const themeLearningPaths: Record<string, ThemeLearningPath[]> = {
         {
           slug: 'digital-marketing-basics',
           stage: '理解決策',
-          title: '數位行銷是什麼？入門認識消費者、通路與行銷方式',
+          title: '數位行銷是什麼？常見方式、工作內容與入門觀念',
           outcome: '建立消費者從產生需求到下單的完整決策地圖。',
         },
         {
@@ -498,7 +498,7 @@ export const themeLearningPaths: Record<string, ThemeLearningPath[]> = {
         {
           slug: 'mvp-validation-and-break-even-guide',
           stage: '驗證需求',
-          title: 'MVP 怎麼驗證？產品需求、付費意願與損益兩平計算',
+          title: '點子值不值得投入？用 MVP 驗證產品需求、付費意願與損益兩平',
           outcome: '用低成本訊號測出真實付費意願，並算出打平門檻。',
         },
         {
