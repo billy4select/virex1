@@ -11,7 +11,7 @@
 >    - 只有當修改影響以下事項時，才需要同步更新 `AI_CONTEXT.md`：網站定位與作者角色、網站架構與主要入口、文章數量／分類及內容現況、技術架構與開發規則、待辦事項及決策狀態、重要專案里程碑。
 >    - 一般文章內容、圖片、文案、連結或局部修正，不需要因此更新 `AI_CONTEXT.md`。
 
-- **最後更新**：2026-12-08（PR #97–#106 已合併至 `main`；並完成邊界文章 `pillar`／`crossPillars` 校正、`AI_CONTEXT.md` 統計同步、文件標示更新與第一批 8 張文章 SVG 配圖新增）
+- **最後更新**：2026-12-08（PR #113 已恢復較寬首頁定位；並完成全站文案第二輪適配校正、預設 OG 圖更新與 76 篇文章統計同步）
 - **專案倉庫**：`billy4select/virex1`
 - **正式網站**：`https://www.billy4select.com`
 - **品牌與主要作者**：比利陳｜行銷裡的路人甲（定義於 `src/config/site.ts`、`src/config/entity.ts`）
@@ -41,7 +41,7 @@
 ### 定位演進與舊口號處理
 
 - **「第三種選擇」**：可保留為網站理念的歷史表述，但**不再當成首頁或每篇文章都必須使用的固定口號**。
-- **已停用口號**：第一階段已將「累積帶得走的能力」「閱讀整理、個人輸出與 AI 協作」等舊版全站統一口號自首頁、關於我、FAQ、知識地圖、這裡開始、Footer、`site.ts`、`entity.ts` 與 `llms.txt` 移除；未來撰文與改版請勿再將上述舊口號寫成全站定位。
+- **已停用口號**：已將「累積帶得走的能力」「閱讀整理、個人輸出與 AI 協作」與曾短暫採用的「用 AI 整理思緒、用定位放大價值，讓你的專業被更多人看見」自全站主要入口、FAQ、Footer、`site.ts`、`llms.txt` 與預設 OG 圖移除；未來撰文與改版請勿再將上述狹窄口號寫成全站定位。
 
 ---
 
@@ -92,10 +92,10 @@ SEO 仍然是重要的流量入口。每個主題都需要清楚的搜尋意圖�
 
 ### 內容現況快照
 
-- **文章總數**：**75 篇**（`src/content/blog/*.md`，全數 `draft: false`）。
-- **文章矩陣與索引**：`75/75` 篇具備 `pillar` 與 `matrixRole`；`src/lib/topic-curation.ts` 涵蓋 `75/75` 篇 `articleOutcomes`；`src/lib/content-matrix.ts` 提供五大內容群中繼資料（`MATRIX_PILLARS`）；全站零入站孤島歸零。
-- **視覺與 OG 圖**：`public/og/` 涵蓋 `75/75` 篇文章（100%）。
-- **實測證據欄位**：`20/75` 篇具備 `testedAt`（其餘 55 篇為書籍導讀、觀念型、AI 工作團隊系列或已移除未核實日期之文章，無需為補齊欄位而虛構測試日期）。
+- **文章總數**：**76 篇**（`src/content/blog/*.md`，全數 `draft: false`）。
+- **文章矩陣與索引**：`76/76` 篇具備 `pillar` 與 `matrixRole`；`src/lib/topic-curation.ts` 涵蓋 `76/76` 篇 `articleOutcomes`；`src/lib/content-matrix.ts` 提供五大內容群中繼資料（`MATRIX_PILLARS`）；全站零入站孤島歸零。
+- **視覺與 OG 圖**：現行 76 篇文章中，已有 **75 篇**具備文章專屬 OG 圖（`threads-algorithm-guide` 尚未生成專屬 OG 圖，文章數與專屬 OG 圖數不強制一致）；`public/og/` 目錄實際共有 **97 張** PNG（含 22 張先前下架／整併文章遺留圖檔）；非文章頁共用 `public/og-default.png`（1200×630，對齊現行品牌與定位）。
+- **實測證據欄位**：`20/76` 篇具備 `testedAt`（其餘 56 篇為書籍導讀、觀念型、AI 工作團隊系列或已移除未核實日期之文章，無需為補齊欄位而虛構測試日期）。
 
 ### 四大公開分類與五大內部內容群（分類權威）
 
@@ -107,27 +107,27 @@ SEO 仍然是重要的流量入口。每個主題都需要清楚的搜尋意圖�
 
 ### 六大主要入口與功能定位
 
-依第二階段上線後的正式程式碼與 `src/config/navigation.ts`：
+依現行正式程式碼與 `src/config/navigation.ts`：
 
-1. **首頁（`/`，`src/pages/index.astro`）**：主視覺眉標為「10 年行銷人的經驗與思考」、主標為「用 AI 整理思緒、用定位放大價值，讓你的專業被更多人看見。」、副標為「分享 AI 應用、內容經營、商業思考與職涯學習，整理能直接派上用場的做法與觀察。」；下方依序呈現四大知識主題卡片、長期精選文章 3 篇（「精選文章／值得花時間讀的幾篇文章」）、最新文章 6 篇（自動排除精選 3 篇）、讀者回饋無縫輪播，以及對齊四大主題定位的「關於比利陳」與統一 AI 協作說明的 Substack 電子報入口。
+1. **首頁（`/`，`src/pages/index.astro`）**：主視覺眉標為「一個十年行銷人的經驗與分享」、主標為「讓工作與生活，多一些值得探索的可能。」、副標為「從 AI 應用、內容經營、商業思考到職涯與持續學習，分享工作中的實際經驗、觀察與方法，探索工作與生活的更多可能。」（PR #113 恢復較寬定位）；下方依序呈現四大知識主題卡片、長期精選文章 3 篇（「精選文章／值得花時間讀的幾篇文章」）、最新文章 6 篇（自動排除精選 3 篇）、讀者回饋無縫輪播，以及「關於比利陳」與 Substack 電子報入口。
 2. **這裡開始（`/start-here/`，`src/pages/start-here.astro`）**：保留「探索更多可能」概念，將站上 **19 篇主要文章整理成六個閱讀階段**，協助第一次進站的讀者依目前狀態找到閱讀起點，並說明與知識地圖的分工。
-3. **知識地圖（`/topics/`，`src/pages/topics/index.astro`）**：呈現全站 4 大領域、15 組子主題（含各組篇數與直連連結）、代表文章（`startGuide` + `featuredSlugs`），以及具備完整連貫內容的教學／系列專題入口（`打造 AI 工作團隊`、`SEO 從零開始`）。
+3. **知識地圖（`/topics/`，`src/pages/topics/index.astro`）**：呈現全站 4 大領域、15 組子主題（含各組篇數與直連連結）、代表文章（`startGuide` + `featuredSlugs`），以及閱讀路線／系列專題入口（`工作方法與 AI` 導向 `/topics/work-ai/` 四步閱讀路線、`SEO 從零開始` 4 篇連貫教學）。
 4. **全部文章（`/blog/`，`src/pages/blog/index.astro`）**：瀏覽與全文搜尋完整 76 篇文章，支援 Pagefind 檢索、四大分類篩選與分頁。
 5. **免費資源（`/resources/`，`src/pages/resources.astro`）**：提供可直接使用的工具、模板與輔助資源，分為四大區塊：`01 AI 提示詞與指令`、`02 AI 工作流程與模板`、`03 行銷與 SEO 工具`、`04 學習與工作輔助資源`（各區塊附對應主題教學連結；頁面載入 Google AdSense，並已於 `/privacy/` 如實揭露）。
-6. **關於我（`/about/`，`src/pages/about.astro`）**：介紹作者背景、十多年跨產業實戰經驗（`#experience`）、保留增加工作與生活選擇權之個人動機、內容來源、五本獨立出版電子書著作（`#books`）與全部官方平台（`#platforms`）。全站已確認目前不提供企業內訓、企業顧問與個人品牌諮詢，LINE 社群保留原入口但不特別推廣，文章與 Substack 電子報統一標示為「本人負責選題、觀點與最終定稿，AI 協助整理與編輯」。
+6. **關於我（`/about/`，`src/pages/about.astro`）**：介紹作者背景、十多年跨產業實戰經驗（`#experience`）、保留增加工作與生活選擇權之個人動機、內容來源、五本獨立出版電子書著作（`#books`）與全部官方平台（`#platforms`）。全站已確認目前不提供企業內訓、企業顧問與個人品牌諮詢，LINE 社群保留原入口但不特別推廣；完整 AI 協作分工原則集中說明於 `/disclaimer/#editorial-policy`、`/faq/` 與 `/llms.txt`，其餘電子報入口採自然精簡標示。
 
 ### 四大分類與 15 組不重疊子主題
 
-保留目前四大分類（不新增、不刪除、不更名），既有 `/topics/<slug>/` 網址維持不變；四大分類頁（`src/pages/topics/[topic].astro`）依 `src/lib/themes.ts` 完成 **15 組不重疊子主題分組**（75/75 篇完整歸類、相容舊 `?sub=<slug>` 參數），並於各分類頁頂部提供有序學習路線（`themeLearningPaths`）：
+保留目前四大分類（不新增、不刪除、不更名），既有 `/topics/<slug>/` 網址維持不變；四大分類頁（`src/pages/topics/[topic].astro`）依 `src/lib/themes.ts` 完成 **15 組不重疊子主題分組**（76/76 篇完整歸類、相容舊 `?sub=<slug>` 參數），並於各分類頁頂部提供有序學習路線（`themeLearningPaths`）：
 
 1. **工作方法與 AI**（`work-ai`，`/topics/work-ai/`）— **22 篇**（4 組子主題）
    - `AI 工具應用`（`ai-tools`）：6 篇
    - `AI 工作流程`（`ai-workflows`）：6 篇
    - `提示詞與模板`（`ai-templates`）：6 篇
    - `AI 學習與知識管理`（`pkm`）：4 篇
-2. **個人品牌與內容經營**（`marketing-brand`，`/topics/marketing-brand/`）— **24 篇**（4 組子主題）
+2. **個人品牌與內容經營**（`marketing-brand`，`/topics/marketing-brand/`）— **25 篇**（4 組子主題）
    - `SEO 與網站經營`（`content-seo`）：9 篇
-   - `社群與內容經營`（`threads`）：6 篇
+   - `社群與內容經營`（`threads`）：7 篇
    - `個人品牌與定位`（`personal-brand`）：4 篇
    - `行銷與成效分析`（`marketing-diagnosis`）：5 篇
 3. **商業思考與自我經營**（`business-thinking`，`/topics/business-thinking/`）— **12 篇**（4 組子主題）
@@ -158,7 +158,7 @@ SEO 仍然是重要的流量入口。每個主題都需要清楚的搜尋意圖�
 - **框架與部署**：Astro 5 + Tailwind CSS v4 + Cloudflare Pages（正式建置與部署由 Cloudflare Pages 負責）。
 - **內容與架構設定**：
   - `src/lib/themes.ts`：四大分類、15 組子主題（`postIds`）與各主題有序學習路線。
-  - `src/lib/topic-curation.ts`：75 篇文章摘要（`articleOutcomes`）與主題叢集對應。
+  - `src/lib/topic-curation.ts`：76 篇文章摘要（`articleOutcomes`）與主題叢集對應。
   - `src/lib/content-matrix.ts`：五大內部內容群中繼資料（`MATRIX_PILLARS`，供 `/positioning-guide/` 的 `PillarMatrixSection` 使用）。
   - `src/config/navigation.ts`：導覽列與 Footer 結構。
   - `src/config/site.ts`、`src/config/entity.ts`：網站基本資訊、作者身分、著作與 JSON-LD 實體定義。
@@ -203,7 +203,7 @@ SEO 仍然是重要的流量入口。每個主題都需要清楚的搜尋意圖�
 - [ ] **P3-6 ③（14 篇時效文章季度覆核）**：按季確認工具、平台與 SEO 規則相關的時效文章資訊是否仍有效；僅於確實有親自實測或可核實紀錄時更新或補填 `testedAt`，絕不為補齊欄位而虛構日期。
   - *判斷原因*：工具與平台資訊過期會直接傷害搜尋信任度與文章實用性，屬於維護核心內容品質的必要工作。
   - *原始 14 篇清單（依據 `reports/articles-audit.md` 第 2 節盤點表與第 3.2 節「時效敏感／定期覆核」標記）*：
-    - **目前仍存在於正式網站 75 篇中（8 篇，實際覆核對象）**：
+    - **目前仍存在於正式網站 76 篇中（8 篇，實際覆核對象）**：
       1. `claude-vs-chatgpt-proposal` — Claude vs ChatGPT 怎麼選（2027）？寫提案與長文實測比較
       2. `google-ai-pro-vs-free-limits-family-sharing` — Google AI Pro（Gemini）值得買嗎（2027）？費用與額度實測
       3. `notebooklm-complete-guide-2026` — NotebookLM 教學（2027）：功能實測、提問指令與知識庫
@@ -225,7 +225,7 @@ SEO 仍然是重要的流量入口。每個主題都需要清楚的搜尋意圖�
 - [ ] **P3-6 ①（`ai-batch-review-analysis` 後續內容優化；原 8 篇短篇清單已完成覆核）**：原清單 8 篇中，5 篇已於 PR #80 整併（301）或下架（404），2 篇（`learn-new-field-with-ai-30-days`、`deliberate-practice-knowledge-work`）已擴充至約 2,000 字且現況無明顯薄內容問題；僅將 `ai-batch-review-analysis` 保留為後續內容優化項目，待有空檔時補上「可直接複製的評論分類 Prompt 範例」與「大量評論抽查步驟（防止 AI 統計次數失真）」。
   - *判斷原因*：`ai-batch-review-analysis` 現況（約 1,295 字）已有完整三步驟流程、圖表與 FAQ，並非尚未解決的薄內容問題；屬於可提升實作落地度的選配優化，不急於排程。
 - [ ] **P3-6 ④（`topic-curation.ts`／`themes.ts` 短摘要檢查）**：確認其餘短摘要是否已足以說明文章內容與讀者收穫，日後更新文章時再順手微調，不以湊滿 35–55 字為目的。
-  - *判斷原因*：目前 75/75 篇皆已有摘要，非當下必要工程。
+  - *判斷原因*：目前 76/76 篇皆已有摘要，非當下必要工程。
 
 ### 已經沒有必要
 
@@ -256,6 +256,7 @@ SEO 仍然是重要的流量入口。每個主題都需要清楚的搜尋意圖�
 
 | 日期 | 任務摘要 | 改動檔案 | 狀態 |
 | --- | --- | --- | --- |
+| 2026-12-08 | 全站文案第二輪校正與首頁 Hero 兩行響應式排版（配合 PR #113 恢復較寬首頁定位）：清理 `site.ts`、`llms.txt`、`faq.astro`、`Footer.astro` 等舊窄定位殘留，重製 `public/og-default.png` 並於 `tools/og-image.mjs` 補上 `--default` 流程，重整 `/positioning-guide/` 摘要／FAQ 對齊實際 16 篇文章，修正 `themes.ts` 兩分類說明與 `/topics/` AI 路線入口，精簡各處電子報重複 AI 聲明、移除首頁電子報未驗證「每週」承諾，調整首頁 Hero 主標電腦／手機穩定兩行斷行並同步 `AI_CONTEXT.md` 76 篇與 `public/og/` 實際統計 | `src/config/site.ts`, `public/og-default.png`, `tools/og-image.mjs`, `public/llms.txt`, `src/pages/faq.astro`, `src/pages/positioning-guide.astro`, `src/components/layout/Footer.astro`, `src/lib/themes.ts`, `src/pages/topics/index.astro`, `src/pages/start-here.astro`, `src/pages/about.astro`, `src/pages/resources.astro`, `src/pages/testimonials.astro`, `src/components/home/AboutSection.astro`, `src/components/home/ReaderFeedback.astro`, `src/pages/index.astro`, `src/components/sections/marketing/Hero.astro`, `src/config/entity.ts`, `src/config/content.ts`, `src/components/sections/marketing/Newsletter.astro`, `AI_CONTEXT.md` | 已建立 PR 待合併 |
 | 2026-12-08 | 建立全站共用文章 SVG 配圖規範（PR #106）：盤點現有 166 張 SVG 畫布／色票／字級與常見溢位問題，新增 `docs/image-generation-guide.md` 與最小起手範本 `docs/templates/article-svg-template.svg`，並於 `AGENTS.md` 與 `AI_CONTEXT.md` 建立規範入口 | `docs/image-generation-guide.md`, `docs/templates/article-svg-template.svg`, `AGENTS.md`, `AI_CONTEXT.md` | 已合併上線 (PR #106) |
 | 2026-12-08 | 內容審計與作者訪談修訂（PR #103–#105）：套用 Phase 1／Phase 2 內容審計修正並移除未核實 `testedAt`（實測欄位口徑更新為 `20/75`）；依作者確認經驗對齊多篇 `testNotes`、官方規格與 8 張 SVG 圖表 | `src/content/blog/*.md`, `public/images/blog/*.svg`, `src/components/blog/ArticleEvidence.astro` | 已合併上線 (PR #103–#105) |
 | 2026-12-07–08 | 全站內部連結、重複連結與過期錨文字三批次清理（PR #100–#102）：依序修正 Batch 1–3 站內過期／錯配錨文字與重複段落 | `src/content/blog/*.md` (21 篇) | 已合併上線 (PR #100–#102) |
@@ -265,4 +266,3 @@ SEO 仍然是重要的流量入口。每個主題都需要清楚的搜尋意圖�
 | 2026-12-06 | GSC「遭到『noindex』標記排除」（346 筆）清理：移除舊 `/topics/` 單層與兩層靜態 `Astro.redirect` 殼頁（解決 HTTP 200 + `noindex` HTML 與 sitemap 汙染），於 `public/_redirects` 補齊 63 組（126 條）真正 HTTP 301（含縮減後 NotebookLM 導向 `/blog/notebooklm-complete-guide-2026/`）；精簡 `/blog/tag/*` 導覽列為 >= 2 篇常用標籤並於 `BlogLayout` 補空標籤防呆；統一 `/blog/page/*` `noindex, follow` 與 canonical | `src/pages/topics/[topic].astro`, `src/pages/topics/[topic]/[slug].astro` (刪除), `public/_redirects`, `src/pages/blog/tag/[tag].astro`, `src/layouts/BlogLayout.astro`, `src/pages/blog/page/[page].astro`, `AI_CONTEXT.md` | 已上線 (PR #97) |
 | 2026-12-06 | GSC 路由與 301 轉址清理：補上 5 組（10 條）`/blog/src/content/blog/` 歷史錯誤路徑 301 轉址、將 `/2025/06/Threads-algorithm.html` 改導向 `/blog/threads-no-traffic-diagnosis/` 並移除 `@pending-confirm`；2 條 2023 生活雜記舊網址（`/2023/07/ATM.html`、`/2023/07/pay-except-convenience-store.html`）依 SEO 建議暫維持 404 待確認 | `public/_redirects`, `AI_CONTEXT.md` | 已上線 |
 | 2026-12-04 | 新增 5 篇核心文章收尾（PR #90）：補齊 5 篇 frontmatter（`author`、`pillar`、`matrixRole`、單行 `description`）與 `/topics/` 主題頁內鏈，登記進 `topic-curation.ts` 與 `themes.ts`，補齊 5 張 `public/og/*.png` 與 `tools/og-manifest.json`（全站 70 → 75 篇） | `src/content/blog/*.md` (5 篇), `src/lib/topic-curation.ts`, `src/lib/themes.ts`, `public/og/*.png` (5 張), `tools/og-manifest.json`, `AI_CONTEXT.md` | 已合併上線 (PR #90) |
-| 2026-12-03 | 知識地圖優化：調整頁首眉標（「探索本站內容」）、副標與動態統計資訊；重新評估並替換「工作方法與 AI」（改為 `ai-work-team-lesson-06`）與「學習、職涯與個人成長」（改為 `judgment-in-ai-era`）代表文章；新增「打造 AI 工作團隊」完整教學與「SEO 從零開始」系列專題入口 | `src/pages/topics/index.astro`, `src/lib/themes.ts`, `AI_CONTEXT.md` | 已合併上線 (PR #88) |

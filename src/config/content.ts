@@ -37,7 +37,7 @@ export const content: ContentStrings = {
   /** 電子報訂閱區塊的文字 */
   newsletter: {
     title: '比利陳 Substack 電子報',
-    description: '每週分享 AI 應用、內容經營、商業思考與職涯學習的實測與觀察。選題、觀點與最終定稿由我本人負責，整理與編輯過程會搭配 AI 協助。',
+    description: '每週分享工作觀察、閱讀筆記、商業思考與工具實測（由我親自選題與定調，整理過程搭配 AI 協助）。',
     placeholder: '請輸入你的電子郵件',
     buttonText: '訂閱電子報',
     successMessage: '感謝訂閱！請檢查你的信箱以確認訂閱。',
