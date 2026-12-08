@@ -12,8 +12,6 @@ series: "打造 AI 工作團隊"
 seriesOrder: 11
 pillar: ai-workflow
 matrixRole: tool
-crossPillars:
-  - threads
 testNotes: "依日常工作使用 AI 指令、先由 AI 生成再依實際結果微調的經驗，整理出供讀者直接複製與依需求調整的公版 Prompt 範本。"
 sources:
   - label: "Anthropic 官方文件：Prompt Engineering 最佳實務"

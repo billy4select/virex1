@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="pb01-title pb01-desc">
+  <title id="pb01-title">個人品牌受眾延伸示意圖：守住核心受眾，再向外找外圍切角</title>
+  <desc id="pb01-desc">以同心圓示意個人品牌如何從自己願意長期分享的主題與核心受眾出發，往外延伸到工作效率、時間管理、職場溝通等更多人有感的情境切角，並強調擴大觸及不是放棄原本主題。</desc>
+  <defs>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif; }
+      .bg { fill: #FFFBF5; }
+      .ink { fill: #18181B; }
+      .muted { fill: #52525B; }
+      .accent { fill: #EA580C; }
+      .card { fill: #FFFFFF; stroke: #18181B; stroke-width: 1.8; }
+      .card-focus { fill: #FFF3EB; stroke: #EA580C; stroke-width: 2.2; }
+      .card-dark { fill: #18181B; }
+    </style>
+  </defs>
+
+  <!-- 畫布底色 -->
+  <rect class="bg" width="960" height="360" rx="14" />
+
+  <!-- 頂部標題列 -->
+  <rect x="36" y="28" width="6" height="26" rx="2" class="accent" />
+  <text x="52" y="48" class="font ink" font-size="18" font-weight="800">小眾主題怎麼擴大觸及？守住核心受眾，再向外延伸切角</text>
+  <text x="924" y="47" text-anchor="end" class="font muted" font-size="12" font-weight="600">概念示意圖</text>
+
+  <!-- 左側同心圓區域 (圓心 cx=220, cy=210) -->
+  <!-- 外圈：延伸情境與更廣受眾 -->
+  <circle cx="220" cy="210" r="126" fill="#FFFFFF" stroke="#18181B" stroke-width="2" stroke-dasharray="5 4" />
+  <text x="220" y="114" text-anchor="middle" class="font muted" font-size="12.5" font-weight="700">外圍延伸受眾</text>
+  <text x="220" y="132" text-anchor="middle" class="font muted" font-size="11.5">效率／時間管理／職場溝通</text>
+
+  <!-- 內圈：核心主題與核心受眾 -->
+  <circle cx="220" cy="222" r="74" fill="#FFF3EB" stroke="#EA580C" stroke-width="2.4" />
+  <rect x="176" y="190" width="88" height="22" rx="11" class="accent" />
+  <text x="220" y="205" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">核心受眾</text>
+  <text x="220" y="232" text-anchor="middle" class="font ink" font-size="13.5" font-weight="800">願意長期分享</text>
+  <text x="220" y="252" text-anchor="middle" class="font ink" font-size="13.5" font-weight="800">的專業或主題</text>
+
+  <!-- 連接線從內外圈指向右側說明卡 -->
+  <line x1="294" y1="222" x2="394" y2="146" stroke="#EA580C" stroke-width="2" />
+  <line x1="346" y1="210" x2="394" y2="232" stroke="#18181B" stroke-width="1.8" stroke-dasharray="4 3" />
+
+  <!-- 右側三層說明區 (x=402..924, w=522) -->
+  <!-- 卡片 1：守住核心 -->
+  <rect x="402" y="84" width="522" height="92" rx="12" class="card-focus" />
+  <rect x="420" y="99" width="76" height="22" rx="11" class="accent" />
+  <text x="458" y="114" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">01 起點</text>
+  <text x="508" y="115" class="font ink" font-size="15" font-weight="800">從自己願意長期分享的主題開始</text>
+  <text x="420" y="142" class="font muted" font-size="13">• 可能是工作專業、某項工作工具，或長期研究的興趣主題</text>
+  <text x="420" y="163" class="font muted" font-size="13">• 真正關心這件事的人是核心受眾，不用急著放棄原本主題</text>
+
+  <!-- 卡片 2：向外延伸切角 -->
+  <rect x="402" y="186" width="522" height="90" rx="12" class="card" />
+  <rect x="420" y="200" width="76" height="22" rx="11" fill="#18181B" />
+  <text x="458" y="215" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">02 延伸</text>
+  <text x="508" y="216" class="font ink" font-size="15" font-weight="800">連結到更多人有感的工作與生活情境</text>
+  <text x="420" y="242" class="font muted" font-size="13">• 例：談單一工作工具時，延伸談工作效率、時間管理或職場溝通</text>
+  <text x="420" y="263" class="font muted" font-size="12.5">• 幫外圍讀者理解關聯，讓更多人有機會先認識你</text>
+
+  <!-- 底部原則條（深色） -->
+  <rect x="402" y="288" width="522" height="52" rx="10" class="card-dark" />
+  <text x="420" y="311" class="font" fill="#FBBF24" font-size="12.5" font-weight="800">關鍵提醒：</text>
+  <text x="488" y="311" class="font" fill="#FFFFFF" font-size="12.5" font-weight="700">擴大受眾不等於什麼都發，仍須確認內容與主軸相關</text>
+  <text x="420" y="330" class="font" fill="#D4D4D8" font-size="12">同時回頭確認目標（工作機會、接案、商品或同頻讀者），再調整內容切角。</text>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" role="img" aria-labelledby="pb02-title pb02-desc">
+  <title id="pb02-title">個人品牌平台選擇與 AI 一份素材多用架構</title>
+  <desc id="pb02-desc">呈現先依個人產出能力挑選容易持續的起步平台（擅長寫字選 Threads、電子報或部落格；擅長拍影片選 YouTube 或 Instagram），待穩定產出後再透過 AI 協助將一份素材依不同平台情境轉換成文章、貼文或電子報。</desc>
+  <defs>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif; }
+      .bg { fill: #FFFBF5; }
+      .ink { fill: #18181B; }
+      .muted { fill: #52525B; }
+      .accent { fill: #EA580C; }
+      .card { fill: #FFFFFF; stroke: #18181B; stroke-width: 1.8; }
+      .card-focus { fill: #FFF3EB; stroke: #EA580C; stroke-width: 2.2; }
+      .card-dark { fill: #18181B; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B" />
+    </marker>
+  </defs>
+
+  <!-- 畫布底色 -->
+  <rect class="bg" width="960" height="380" rx="14" />
+
+  <!-- 頂部標題列 -->
+  <rect x="36" y="28" width="6" height="26" rx="2" class="accent" />
+  <text x="52" y="48" class="font ink" font-size="18" font-weight="800">平台怎麼選才不會斷更？先挑順手載體，穩定後再一魚多吃</text>
+  <text x="924" y="47" text-anchor="end" class="font muted" font-size="12" font-weight="600">架構分流圖</text>
+
+  <!-- 左欄：依產出能力挑起步平台 (x=36..312, w=276) -->
+  <text x="36" y="86" class="font muted" font-size="12" font-weight="700">階段 01｜先選一個能穩定產出的平台</text>
+
+  <rect x="36" y="98" width="276" height="86" rx="10" class="card" />
+  <rect x="52" y="112" width="76" height="22" rx="11" fill="#18181B" />
+  <text x="90" y="127" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">擅長寫字</text>
+  <text x="138" y="128" class="font ink" font-size="14.5" font-weight="800">文字型起步</text>
+  <text x="52" y="156" class="font muted" font-size="12.5">可先從 Threads、電子報或部落格</text>
+  <text x="52" y="174" class="font muted" font-size="12.5">開始，把想法穩定累積成文字</text>
+
+  <rect x="36" y="198" width="276" height="86" rx="10" class="card" />
+  <rect x="52" y="212" width="84" height="22" rx="11" fill="#18181B" />
+  <text x="94" y="227" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">擅長拍影片</text>
+  <text x="146" y="228" class="font ink" font-size="14.5" font-weight="800">影音型起步</text>
+  <text x="52" y="256" class="font muted" font-size="12.5">可優先考慮 YouTube 或 Instagram</text>
+  <text x="52" y="274" class="font muted" font-size="12.5">先跑順產製節奏，不必一開始全開</text>
+
+  <!-- 匯流箭頭：左欄兩張 -> 中欄 AI 轉換 -->
+  <path d="M 312 141 L 344 141 L 344 191 L 368 191" fill="none" stroke="#18181B" stroke-width="1.8" marker-end="url(#arrow)" />
+  <path d="M 312 241 L 344 241 L 344 191" fill="none" stroke="#18181B" stroke-width="1.8" />
+
+  <!-- 中欄：穩定後用 AI 協助轉換 (x=376..556, w=180) 焦點橘 -->
+  <text x="376" y="86" class="font accent" font-size="12" font-weight="700">階段 02｜穩定產出後</text>
+  <rect x="376" y="98" width="180" height="186" rx="12" class="card-focus" />
+  <rect x="394" y="114" width="96" height="22" rx="11" class="accent" />
+  <text x="442" y="129" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">AI 協助轉換</text>
+  <text x="394" y="164" class="font ink" font-size="15.5" font-weight="800">一份素材多用</text>
+  <text x="394" y="192" class="font muted" font-size="12.5">不用每個平台都</text>
+  <text x="394" y="212" class="font muted" font-size="12.5">從零重新製作，</text>
+  <text x="394" y="232" class="font muted" font-size="12.5">先讓 AI 協助整</text>
+  <text x="394" y="252" class="font muted" font-size="12.5">理與改寫格式</text>
+
+  <!-- 連接箭頭：中欄 -> 右欄三種轉換 -->
+  <line x1="556" y1="191" x2="602" y2="191" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- 右欄：三種實際延伸方向 (x=610..924, w=314) -->
+  <text x="610" y="86" class="font muted" font-size="12" font-weight="700">階段 03｜依各平台使用情境調整</text>
+
+  <rect x="610" y="98" width="314" height="54" rx="10" class="card" />
+  <text x="628" y="121" class="font ink" font-size="13.5" font-weight="800">一篇長文章  →  幾則 Threads 貼文</text>
+  <text x="628" y="141" class="font muted" font-size="12">拆成適合社群對話與閱讀的短篇切角</text>
+
+  <rect x="610" y="164" width="314" height="54" rx="10" class="card" />
+  <text x="628" y="187" class="font ink" font-size="13.5" font-weight="800">一支 YouTube 影片  →  電子報或文章</text>
+  <text x="628" y="207" class="font muted" font-size="12">把口語拆解整理成方便長期留存的文字</text>
+
+  <rect x="610" y="230" width="314" height="54" rx="10" class="card" />
+  <text x="628" y="253" class="font ink" font-size="13.5" font-weight="800">一份訪談紀錄  →  不同主題內容</text>
+  <text x="628" y="273" class="font muted" font-size="12">從同一次深入交流延伸多個切入觀點</text>
+
+  <!-- 底部深色原則條 -->
+  <rect x="36" y="304" width="888" height="50" rx="10" class="card-dark" />
+  <text x="56" y="334" class="font" fill="#FBBF24" font-size="13" font-weight="800">人工把關原則：</text>
+  <text x="156" y="334" class="font" fill="#FFFFFF" font-size="13" font-weight="600">不同平台形式與情境不同，不可把同一份內容原封不動全貼，發布前仍須人工確認是否合適。</text>
+</svg>

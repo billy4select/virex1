@@ -16,6 +16,8 @@ draft: false
 schemaType: Article
 pillar: positioning
 matrixRole: diagnosis
+crossPillars:
+  - monetization
 ---
 
 很多人開始經營副業或個人計畫，可能都是希望增加收入，讓自己的生活多一些選擇。

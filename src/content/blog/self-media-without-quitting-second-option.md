@@ -16,6 +16,9 @@ draft: false
 schemaType: Article
 pillar: positioning
 matrixRole: diagnosis
+crossPillars:
+  - threads
+  - monetization
 ---
 
 很多人開始思考副業，可能是因為想增加收入，或是不希望自己未來只有一份工作可以依靠。

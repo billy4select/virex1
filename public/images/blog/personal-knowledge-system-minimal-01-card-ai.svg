@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-labelledby="pkm01-title pkm01-desc">
+  <title id="pkm01-title">4 欄可複用知識卡結構與搭配 AI 放大的三種用法</title>
+  <desc id="pkm01-desc">左側拆解 4 欄可複用知識卡的標準欄位與文章中的廣告頻次範例（一句核心觀點、來源與情境、白話轉譯、下次用在哪裡）；右側說明累積 5 到 10 張自己消化過的卡片後，交給 AI 協助整理大綱、找矛盾缺漏與改寫成不同平台初稿。</desc>
+  <defs>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif; }
+      .bg { fill: #FFFBF5; }
+      .ink { fill: #18181B; }
+      .muted { fill: #52525B; }
+      .accent { fill: #EA580C; }
+      .card { fill: #FFFFFF; stroke: #18181B; stroke-width: 2; }
+      .card-focus { fill: #FFF3EB; stroke: #EA580C; stroke-width: 2.2; }
+      .card-dark { fill: #18181B; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B" />
+    </marker>
+  </defs>
+
+  <!-- 畫布底色 -->
+  <rect class="bg" width="960" height="400" rx="14" />
+
+  <!-- 頂部標題列 -->
+  <rect x="36" y="28" width="6" height="26" rx="2" class="accent" />
+  <text x="52" y="48" class="font ink" font-size="18" font-weight="800">4 欄可複用知識卡解剖：從自己消化到搭配 AI 放大輸出</text>
+  <text x="924" y="47" text-anchor="end" class="font muted" font-size="12" font-weight="600">結構與流向圖</text>
+
+  <!-- 左側：實體知識卡解剖 (x=36..516, w=480, y=80..366) -->
+  <rect x="36" y="80" width="480" height="286" rx="12" class="card" />
+  <rect x="56" y="96" width="136" height="22" rx="11" fill="#18181B" />
+  <text x="124" y="111" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">單張 4 欄知識卡範例</text>
+  <text x="496" y="111" text-anchor="end" class="font muted" font-size="11.5" font-weight="600">控制在 3 分鐘內寫完</text>
+
+  <!-- 欄 1 -->
+  <rect x="56" y="130" width="440" height="46" rx="8" fill="#FFF3EB" stroke="#EA580C" stroke-width="1.5" />
+  <text x="70" y="149" class="font accent" font-size="12" font-weight="800">1. 一句核心觀點（25 字以內）</text>
+  <text x="70" y="168" class="font ink" font-size="13" font-weight="700">廣告頻次高，不代表一定要立刻關閉素材。</text>
+
+  <!-- 欄 2 -->
+  <rect x="56" y="184" width="440" height="44" rx="8" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1.2" />
+  <text x="70" y="202" class="font ink" font-size="12" font-weight="800">2. 來源與情境（1 行附出處）</text>
+  <text x="70" y="220" class="font muted" font-size="12.5">Meta 廣告投放資料、官方頻次說明與實際帳戶觀察。</text>
+
+  <!-- 欄 3 -->
+  <rect x="56" y="236" width="440" height="64" rx="8" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1.2" />
+  <text x="70" y="254" class="font ink" font-size="12" font-weight="800">3. 我的白話轉譯（最多 3 句，不直接複製原文）</text>
+  <text x="70" y="273" class="font muted" font-size="12.5">頻次只是訊號之一，須合看點擊率、轉換成本與獲利；</text>
+  <text x="70" y="292" class="font muted" font-size="12.5">成效仍達標就不必急著關，但可開始準備新切角。</text>
+
+  <!-- 欄 4 -->
+  <rect x="56" y="308" width="440" height="44" rx="8" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1.2" />
+  <text x="70" y="326" class="font ink" font-size="12" font-weight="800">4. 下次用在哪裡（1–2 個輸出場景）</text>
+  <text x="70" y="344" class="font muted" font-size="12.5">檢查廣告成效、討論素材輪替策略。</text>
+
+  <!-- 連接箭頭：左卡 -> 右側 AI 放大區 -->
+  <line x1="516" y1="223" x2="574" y2="223" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="546" y="204" text-anchor="middle" class="font ink" font-size="11.5" font-weight="700">同主題</text>
+  <text x="546" y="246" text-anchor="middle" class="font accent" font-size="11.5" font-weight="800">5–10 張</text>
+
+  <!-- 右側：加上 AI 之後的三種用法 (x=582..924, w=342, y=80..366) -->
+  <rect x="582" y="80" width="342" height="286" rx="12" class="card-dark" />
+  <rect x="602" y="96" width="124" height="22" rx="11" fill="#FBBF24" />
+  <text x="664" y="111" text-anchor="middle" class="font ink" font-size="11.5" font-weight="800">匯入 AI 放大複利</text>
+  <text x="602" y="144" class="font" fill="#FFFFFF" font-size="15.5" font-weight="800">交給 NotebookLM 或語言模型</text>
+
+  <!-- 用法 1 -->
+  <rect x="602" y="160" width="302" height="46" rx="8" fill="#27272A" stroke="#3F3F46" stroke-width="1" />
+  <text x="616" y="179" class="font" fill="#FBBF24" font-size="12.5" font-weight="700">01 串聯長文或簡報大綱</text>
+  <text x="616" y="198" class="font" fill="#D4D4D8" font-size="12">找出過去反覆提到的核心觀點並歸納架構</text>
+
+  <!-- 用法 2 -->
+  <rect x="602" y="214" width="302" height="46" rx="8" fill="#27272A" stroke="#3F3F46" stroke-width="1" />
+  <text x="616" y="233" class="font" fill="#FBBF24" font-size="12.5" font-weight="700">02 檢查矛盾與實戰缺漏</text>
+  <text x="616" y="252" class="font" fill="#D4D4D8" font-size="12">比對卡片間有無自相矛盾或漏掉的案例</text>
+
+  <!-- 用法 3 -->
+  <rect x="602" y="268" width="302" height="46" rx="8" fill="#27272A" stroke="#3F3F46" stroke-width="1" />
+  <text x="616" y="287" class="font" fill="#FBBF24" font-size="12.5" font-weight="700">03 改寫成不同平台初稿</text>
+  <text x="616" y="306" class="font" fill="#D4D4D8" font-size="12">依需求轉成文章、短貼文或口語簡報稿</text>
+
+  <!-- 底部前提 -->
+  <text x="602" y="340" class="font" fill="#D4D4D8" font-size="12">前提：卡片必須寫自己消化過的白話與經驗，</text>
+  <text x="602" y="357" class="font" fill="#FBBF24" font-size="12" font-weight="700">丟網路剪藏只會產出千篇一律的公版內容。</text>
+</svg>

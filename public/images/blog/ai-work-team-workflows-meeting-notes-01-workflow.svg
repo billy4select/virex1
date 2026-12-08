@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" width="960" height="390" role="img" aria-labelledby="mn01-title mn01-desc">
+  <title id="mn01-title">AI 會議紀錄 5 步驟工作流與人機分工</title>
+  <desc id="mn01-desc">呈現從會議錄音或素材整理、補三行背景並去敏感對話、AI 提煉決策與任務表、當天人工核對負責人與期限，到放雲端與通知與會者的五步流程，並標示人機角色分工與不適合用 AI 的機密會議邊界。</desc>
+  <defs>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif; }
+      .bg { fill: #FFFBF5; }
+      .ink { fill: #18181B; }
+      .muted { fill: #52525B; }
+      .accent { fill: #EA580C; }
+      .card { fill: #FFFFFF; stroke: #18181B; stroke-width: 1.8; }
+      .card-focus { fill: #FFF3EB; stroke: #EA580C; stroke-width: 2.2; }
+      .card-dark { fill: #18181B; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B" />
+    </marker>
+  </defs>
+
+  <!-- 畫布底色 -->
+  <rect class="bg" width="960" height="390" rx="14" />
+
+  <!-- 頂部標題列 -->
+  <rect x="36" y="28" width="6" height="26" rx="2" class="accent" />
+  <text x="52" y="48" class="font ink" font-size="18" font-weight="800">AI 會議紀錄 5 步驟工作流：把討論變成可追蹤的行動</text>
+  <text x="924" y="47" text-anchor="end" class="font muted" font-size="12" font-weight="600">工作流程圖</text>
+
+  <!-- 5 步驟橫向管線：卡片寬 152，間距 32，總寬 152*5 + 32*4 = 888 (x=36..924) -->
+  <!-- 步驟 01 (x=36..188) -->
+  <rect x="36" y="84" width="152" height="176" rx="10" class="card" />
+  <rect x="52" y="100" width="54" height="22" rx="11" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1" />
+  <text x="79" y="115" text-anchor="middle" class="font ink" font-size="11.5" font-weight="700">01 人類</text>
+  <text x="52" y="148" class="font ink" font-size="14.5" font-weight="800">收齊會議素材</text>
+  <text x="52" y="176" class="font muted" font-size="12.5">錄下會議語音</text>
+  <text x="52" y="198" class="font muted" font-size="12.5">或整理會議筆記</text>
+  <text x="52" y="220" class="font muted" font-size="12.5">與逐字稿片段</text>
+
+  <line x1="188" y1="172" x2="214" y2="172" stroke="#18181B" stroke-width="1.8" marker-end="url(#arrow)" />
+
+  <!-- 步驟 02 (x=220..372) -->
+  <rect x="220" y="84" width="152" height="176" rx="10" class="card" />
+  <rect x="236" y="100" width="54" height="22" rx="11" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1" />
+  <text x="263" y="115" text-anchor="middle" class="font ink" font-size="11.5" font-weight="700">02 人類</text>
+  <text x="236" y="148" class="font ink" font-size="14.5" font-weight="800">補背景去敏感</text>
+  <text x="236" y="176" class="font muted" font-size="12.5">交代會議目的、</text>
+  <text x="236" y="198" class="font muted" font-size="12.5">參與者與不處理</text>
+  <text x="236" y="220" class="font muted" font-size="12.5">範圍並刪敏感詞</text>
+
+  <line x1="372" y1="172" x2="398" y2="172" stroke="#18181B" stroke-width="1.8" marker-end="url(#arrow)" />
+
+  <!-- 步驟 03 (x=404..556) 焦點橘 -->
+  <rect x="404" y="84" width="152" height="176" rx="10" class="card-focus" />
+  <rect x="420" y="100" width="54" height="22" rx="11" class="accent" />
+  <text x="447" y="115" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">03 AI</text>
+  <text x="420" y="148" class="font ink" font-size="14.5" font-weight="800">提煉決策任務</text>
+  <text x="420" y="176" class="font muted" font-size="12.5">嚴格分出已決定</text>
+  <text x="420" y="198" class="font muted" font-size="12.5">／討論中／想法</text>
+  <text x="420" y="220" class="font accent" font-size="12.5" font-weight="700">缺欄標「待指定」</text>
+
+  <line x1="556" y1="172" x2="582" y2="172" stroke="#18181B" stroke-width="1.8" marker-end="url(#arrow)" />
+
+  <!-- 步驟 04 (x=588..740) -->
+  <rect x="588" y="84" width="152" height="176" rx="10" class="card" />
+  <rect x="604" y="100" width="54" height="22" rx="11" fill="#18181B" />
+  <text x="631" y="115" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">04 人類</text>
+  <text x="604" y="148" class="font ink" font-size="14.5" font-weight="800">當天人工核對</text>
+  <text x="604" y="176" class="font muted" font-size="12.5">確認人名專有名詞</text>
+  <text x="604" y="198" class="font muted" font-size="12.5">核對負責人與期限</text>
+  <text x="604" y="220" class="font muted" font-size="12.5">再檢查權限邊界</text>
+
+  <line x1="740" y1="172" x2="766" y2="172" stroke="#18181B" stroke-width="1.8" marker-end="url(#arrow)" />
+
+  <!-- 步驟 05 (x=772..924) 深色收尾 -->
+  <rect x="772" y="84" width="152" height="176" rx="10" class="card-dark" />
+  <rect x="788" y="100" width="66" height="22" rx="11" fill="#FBBF24" />
+  <text x="821" y="115" text-anchor="middle" class="font ink" font-size="11.5" font-weight="800">05 同步</text>
+  <text x="788" y="148" class="font" fill="#FFFFFF" font-size="14.5" font-weight="800">留存並發通知</text>
+  <text x="788" y="176" class="font" fill="#D4D4D8" font-size="12.5">存入共用雲端夾</text>
+  <text x="788" y="198" class="font" fill="#D4D4D8" font-size="12.5">AI 編輯短訊通知</text>
+  <text x="788" y="220" class="font" fill="#FBBF24" font-size="12.5" font-weight="700">寄給全體與會者</text>
+
+  <!-- 底部雙條資訊：知識沉澱取捨 + 不適用 AI 邊界 -->
+  <rect x="36" y="284" width="432" height="76" rx="10" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1.5" />
+  <text x="54" y="310" class="font ink" font-size="13" font-weight="800">是否需要寫成 SOP 或收進知識庫？</text>
+  <text x="54" y="333" class="font muted" font-size="12.5">一般會議不必逐場歸檔；不同專案反覆出現相同問題、</text>
+  <text x="54" y="351" class="font muted" font-size="12.5">或同一流程重複超過 3 次時，再整理成 SOP 或 FAQ。</text>
+
+  <rect x="492" y="284" width="432" height="76" rx="10" fill="#FEE2E2" stroke="#FCA5A5" stroke-width="1.5" />
+  <text x="510" y="310" class="font" fill="#B91C1C" font-size="13" font-weight="800">不適合交給外部 AI 的會議（改由人工整理）</text>
+  <text x="510" y="333" class="font" fill="#7F1D1D" font-size="12.5">涉及績效考核、人事異動、薪資談判、團隊衝突調解</text>
+  <text x="510" y="351" class="font" fill="#7F1D1D" font-size="12.5">或高度機密策略會議，不要上傳錄音或逐字稿。</text>
+</svg>
