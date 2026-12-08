@@ -21,8 +21,7 @@ faq:
     a: 不需要，甚至要避免刻意重複。主標題前 30 字元放進核心關鍵字與具體承諾即可，H2 應該誠實描述該段落回答的問題，抽出來讀起來像清楚的目錄。
   - q: On-Page 檢查完發布文章後，多久該回頭看成效？
     a: 發布當天先確認網址可正常開啟、手機版好讀，接著給 Google Search Console 2 到 4 週累積曝光與查詢數據，再依實際點擊率與排名決定要改標題還是補段落。
-testedAt: 2026 年以自營網站（www.billy4select.com）長文改版與 GSC 點擊率實測整理
-testNotes: 對照 Google Search Central 官方實用內容與標題連結規範，整理發布前 10 分鐘可完成的 On-Page 檢查流程。
+testNotes: "依持續修改自營網站文章與進行網站 SEO 優化的實務過程，對照 Google Search Central 官方實用內容與標題連結規範，整理發布前可執行的 On-Page 檢查流程。"
 sources:
   - label: Google Search Central：在 Google 搜尋結果中影響標題連結的做法
     url: https://developers.google.com/search/docs/appearance/title-link?hl=zh-tw

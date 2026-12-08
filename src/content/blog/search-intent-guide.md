@@ -24,8 +24,7 @@ faq:
   - q: 同一個關鍵字可以寫多篇文章嗎？
     a: >-
       如果不同文章服務的是不同任務，而且內容有清楚區隔，可以分開；若只是換標題回答同一個問題，通常應整併，避免頁面互相競爭。
-testedAt: 2026 年以自營網站（www.billy4select.com）SERP 版型與 GSC 查詢詞實測整理
-testNotes: 透過實際比對搜尋結果頁型與點擊表現，歸納資訊、商業調查、交易與導覽四種意圖判斷步驟。
+testNotes: "依搜尋意圖相關理論與常見搜尋結果頁型判斷方法整理，說明資訊、商業調查、交易與導覽四種意圖類型與寫作前檢查步驟。"
 sources:
   - label: Google Search Central：SEO 入門指南
     url: https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=zh-tw

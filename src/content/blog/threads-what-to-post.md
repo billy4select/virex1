@@ -24,8 +24,7 @@ faq:
     a: 可以且建議從模仿開始，但守住界線：「模仿架構與節奏，不模仿句子與立場」。用對方的開頭與轉折骨架，填入只有你經歷過的具體事件與真實語氣。
 pillar: threads
 matrixRole: howto
-testedAt: "2026 年依個人 Threads 帳號破百篇貼文互動率、留言數與轉發表現實測整理"
-testNotes: "對照乾貨教學型與對話切入型貼文的留言深度，歸納 10 個可重複使用的選題入口與三步互動骨架。"
+testNotes: "依個人 Threads 帳號實際發文與觀察貼文互動表現的經驗整理，歸納 10 個可重複使用的選題入口與三步互動骨架。"
 sources:
   - label: "Meta Threads 說明中心：發文與建立對話指南"
     url: "https://help.instagram.com/788669719351544"
