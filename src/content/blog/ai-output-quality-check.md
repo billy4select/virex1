@@ -22,8 +22,6 @@ faq:
 testedAt: "2026 年 12 月，結合 AI 產出檢核、跨模型比對與交付把關實務整理"
 testNotes: "從資料安全與目標達成出發，涵蓋結果檢核、換視窗重問、跨 AI 比對、查原理與人工最終確認。"
 sources:
-  - label: "Google Web Search：SEO Starter Guide"
-    url: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
   - label: "Anthropic：Prompt Engineering Overview"
     url: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
 pillar: ai-workflow
@@ -84,22 +82,6 @@ AI 可以幫忙寫報告、整理資料、製作圖文，也能協助分析問�
 使用 AI 的過程中，我還是會回到最初的目標，檢查最後的產出能不能解決問題：如果不符合就換方法重新提問，如果有錯誤就自己修改，如果遇到不熟悉的領域就問其他 AI，必要時回頭研究原理。
 
 AI 可以協助完成工作，但最後交出去的東西，還是要由自己確認——尤其當自己連問題的原理都不理解時，就算 AI 給出一份看起來很完整的答案，也不代表自己真的知道它對不對。
-
----
-
-## 六、常見問題 FAQ
-
-### Q1：哪些資料不能貼給 AI？
-
-公司機密與客戶資料全部不能貼給 AI，不需要自行區分敏感程度或依賴單一工具的安全感；公開資料或自己整理且不含機密的素材才可交由 AI 處理，且由使用者自行負責把關。
-
-### Q2：AI 產出不符合需求時，為什麼建議開新對話重新提問？
-
-結果不符預期可能是原本的提問方式或解題方法需要調整，在同一個對話中反覆微調未必有效；換方法並開新視窗重問，往往比只在原答案上修修補補更清楚。
-
-### Q3：不確定 AI 答案對不對時，怎麼做比較穩妥？
-
-若遇到不熟悉領域，可拿同一問題問其他 AI 交叉比對；若答案分歧或自己缺乏判斷基礎，就要回頭查基本原理與邏輯，不能只靠看起來完整的輸出做決定。
 
 ---
 

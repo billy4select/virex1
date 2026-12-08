@@ -40,7 +40,7 @@ sources:
 
 ## 公開資訊 4 大線索速查表（3 秒對照）
 
-![用公開資訊拆解一家公司商業策略的五個線索圖](/images/blog/company-strategy-5-clues.svg)
+![用公開資訊拆解一家公司商業策略的四個線索圖](/images/blog/company-strategy-5-clues.svg)
 
 別一上來就埋頭啃兩百頁年報，先用這四條一般人五分鐘就能查到的公開線索，拼出公司的真實輪廓：
 
