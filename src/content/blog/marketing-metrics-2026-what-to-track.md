@@ -25,8 +25,6 @@ faq:
       需要，但可以簡化。生意層看每月貢獻毛利與現金流，通路層只留一個主要通路的 CAC，素材層每週看一次 CTR 與頻次。三層各一個數字，比十個數字更適合小團隊。
 pillar: monetization
 matrixRole: diagnosis
-crossPillars:
-  - seo
 series: "行銷從診斷開始"
 seriesOrder: 7
 testedAt: "2026 年依 GA4、Meta Ads 與 Google Ads 跨平台週報與商業儀表板實務整理"

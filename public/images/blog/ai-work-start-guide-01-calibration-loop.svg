@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 410" width="960" height="410" role="img" aria-labelledby="aiw01-title aiw01-desc">
+  <title id="aiw01-title">上班族日常 AI 工作法：從一件工作開始到校準、驗證與沉澱</title>
+  <desc id="aiw01-desc">呈現上班族開始使用 AI 的實戰迴路：從一件想完成的工作出發直接描述需求，結果不理想時從背景、目標或原本方法三類原因反問校準，產出回到實際工作驗證；驗證後若仍不如原做法則改回原方法，若穩定且會重複出現才留成對話、Prompt 或 Skill。</desc>
+  <defs>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif; }
+      .bg { fill: #FFFBF5; }
+      .ink { fill: #18181B; }
+      .muted { fill: #52525B; }
+      .accent { fill: #EA580C; }
+      .card { fill: #FFFFFF; stroke: #18181B; stroke-width: 2; }
+      .card-focus { fill: #FFF3EB; stroke: #EA580C; stroke-width: 2.2; }
+      .card-dark { fill: #18181B; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B" />
+    </marker>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EA580C" />
+    </marker>
+  </defs>
+
+  <!-- 畫布底色 -->
+  <rect class="bg" width="960" height="410" rx="14" />
+
+  <!-- 頂部標題列 -->
+  <rect x="36" y="28" width="6" height="26" rx="2" class="accent" />
+  <text x="52" y="48" class="font ink" font-size="18" font-weight="800">日常工作導入 AI 的實戰迴路：先試做、再校準，穩定才沉澱</text>
+  <text x="924" y="47" text-anchor="end" class="font muted" font-size="12" font-weight="600">循環與分流圖</text>
+
+  <!-- 主線 3 步驟 (y=86..244) -->
+  <!-- 階段 1: x=36..246 (w=210) -->
+  <rect x="36" y="86" width="210" height="160" rx="12" class="card" />
+  <rect x="54" y="102" width="64" height="22" rx="11" fill="#18181B" />
+  <text x="86" y="117" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">起點 01</text>
+  <text x="54" y="149" class="font ink" font-size="15.5" font-weight="800">挑一件麻煩事直接問</text>
+  <text x="54" y="176" class="font muted" font-size="12.5">• 用平常說話方式描述</text>
+  <text x="54" y="198" class="font muted" font-size="12.5">• 先用手邊通用型 AI</text>
+  <text x="54" y="220" class="font muted" font-size="12.5">• 可附原本的範例流程</text>
+
+  <line x1="246" y1="166" x2="286" y2="166" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- 階段 2: x=292..540 (w=248) 焦點橘 -->
+  <rect x="292" y="86" width="248" height="160" rx="12" class="card-focus" />
+  <rect x="310" y="102" width="76" height="22" rx="11" class="accent" />
+  <text x="348" y="117" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">多輪校準</text>
+  <text x="310" y="149" class="font ink" font-size="15.5" font-weight="800">不理想就先查三類缺口</text>
+  <text x="310" y="176" class="font muted" font-size="12.5">1. 背景不足（對象／情境）</text>
+  <text x="310" y="198" class="font muted" font-size="12.5">2. 目標不清（要比較或找問題）</text>
+  <text x="310" y="220" class="font accent" font-size="12.5" font-weight="700">3. 未交代原本有效的工作方法</text>
+
+  <line x1="540" y1="166" x2="580" y2="166" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- 階段 3: x=586..924 (w=338) -->
+  <rect x="586" y="86" width="338" height="160" rx="12" class="card" />
+  <rect x="604" y="102" width="76" height="22" rx="11" fill="#18181B" />
+  <text x="642" y="117" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">實戰驗證</text>
+  <text x="604" y="149" class="font ink" font-size="15.5" font-weight="800">拿產出回到實際工作檢查</text>
+  <text x="604" y="176" class="font muted" font-size="12.5">• 文章／報告：核對事實、數字與來源</text>
+  <text x="604" y="198" class="font muted" font-size="12.5">• 圖片／程式：實際執行與檢查細節</text>
+  <text x="604" y="220" class="font muted" font-size="12.5">• 涉及機密、個資或對外承諾須守規範</text>
+
+  <!-- 回流虛線箭頭：驗證發現問題 -> 帶回多輪校準 -->
+  <path d="M 700 246 L 700 272 L 416 272 L 416 254" fill="none" stroke="#EA580C" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrow-orange)" />
+  <rect x="498" y="261" width="124" height="22" rx="11" fill="#FFF3EB" stroke="#EA580C" stroke-width="1.2" />
+  <text x="560" y="276" text-anchor="middle" class="font accent" font-size="11.5" font-weight="700">有問題就帶回調整</text>
+
+  <!-- 驗證後往下分流：左（做不好不用勉強）vs 右（穩定重複才沉澱） -->
+  <path d="M 416 272 L 260 272 L 260 296" fill="none" stroke="#52525B" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrow)" />
+  <line x1="780" y1="246" x2="780" y2="296" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- 左下：不勉強停損區 (x=36..464, y=304..382) -->
+  <rect x="36" y="304" width="428" height="78" rx="10" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1.5" />
+  <text x="54" y="330" class="font ink" font-size="13.5" font-weight="800">試過調整仍不如原做法 → 繼續用原本方法</text>
+  <text x="54" y="352" class="font muted" font-size="12.5">若自己做只需幾分鐘，或高度依賴現場觀察與人際互動，</text>
+  <text x="54" y="370" class="font muted" font-size="12.5">不必硬把每件事都塞進 AI 流程。</text>
+
+  <!-- 右下：穩定重複才沉澱 (x=492..924, y=304..382) 深色收尾 -->
+  <rect x="492" y="304" width="432" height="78" rx="10" class="card-dark" />
+  <text x="510" y="330" class="font" fill="#FBBF24" font-size="13.5" font-weight="800">確認有效且會重複執行 → 逐步沉澱方法</text>
+  <text x="510" y="352" class="font" fill="#FFFFFF" font-size="12.5" font-weight="700">保留原對話  →  整理成常用 Prompt  →  視需要做成 Skill</text>
+  <text x="510" y="370" class="font" fill="#D4D4D8" font-size="12">偶爾才做一次的事，不必一開始就做成完整系統。</text>
+</svg>

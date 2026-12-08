@@ -1,3 +1,5 @@
+> **⚠️ 本文件已過期，僅供歷史參考**：本檔記錄的是早期 74 篇時期的 5×4 內容矩陣與舊路由規劃草案，其中的支柱名稱、文章數與網址設計均已調整。現行有效規範請改閱根目錄 [`CONTENT_TAXONOMY.md`](../CONTENT_TAXONOMY.md)（四大公開分類、五大內部內容群與 `pillar`／`matrixRole`／`crossPillars` 唯一權威定義）、[`AI_CONTEXT.md`](../AI_CONTEXT.md)（全站現況與正式架構）與 [`src/lib/content-matrix.ts`](../src/lib/content-matrix.ts)／[`src/lib/themes.ts`](../src/lib/themes.ts)。
+
 # `billy4select.com` 全站 5×4 內容矩陣與 GEO/SEO 升級規格書（專案對齊版）
 
 > **專案背景**：本文件為 `billy4select.com`（比利陳｜行銷裡的路人甲）的全站內容架構與工程升級藍圖，已依據實際 Astro 5 程式碼與正式網址路由校準。

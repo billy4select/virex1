@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="960" height="350" role="img" aria-labelledby="lt02-title lt02-desc">
+  <title id="lt02-title">AI 輔助閱讀三階段時間軸：閱讀前、閱讀中、閱讀後</title>
+  <desc id="lt02-desc">以水平時間軸呈現如何用 AI 輔助閱讀的三個階段：閱讀前先了解全書主題與主要概念以判斷是否深入讀；閱讀中針對不理解段落請 AI 換方式解釋與比較說法；閱讀後把自己的理解拿去與 AI 討論檢查盲點，並提醒保留原文與自己判斷。</desc>
+  <defs>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif; }
+      .bg { fill: #FFFBF5; }
+      .ink { fill: #18181B; }
+      .muted { fill: #52525B; }
+      .accent { fill: #EA580C; }
+      .card { fill: #FFFFFF; stroke: #18181B; stroke-width: 1.8; }
+      .card-focus { fill: #FFF3EB; stroke: #EA580C; stroke-width: 2.2; }
+      .card-dark { fill: #18181B; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B" />
+    </marker>
+  </defs>
+
+  <!-- 畫布底色 -->
+  <rect class="bg" width="960" height="350" rx="14" />
+
+  <!-- 頂部標題列 -->
+  <rect x="36" y="28" width="6" height="26" rx="2" class="accent" />
+  <text x="52" y="48" class="font ink" font-size="18" font-weight="800">如何用 AI 輔助閱讀？把 AI 放在閱讀前、中、後三個節點</text>
+  <text x="924" y="47" text-anchor="end" class="font muted" font-size="12" font-weight="600">三階段時間軸</text>
+
+  <!-- 水平時間主軸線與三個節點圓點 (y=94) -->
+  <line x1="184" y1="94" x2="462" y2="94" stroke="#18181B" stroke-width="2.2" marker-end="url(#arrow)" />
+  <line x1="494" y1="94" x2="772" y2="94" stroke="#18181B" stroke-width="2.2" marker-end="url(#arrow)" />
+
+  <!-- 節點 1 (x=170) -->
+  <circle cx="170" cy="94" r="14" fill="#FFFFFF" stroke="#18181B" stroke-width="2.5" />
+  <text x="170" y="99" text-anchor="middle" class="font ink" font-size="12" font-weight="800">01</text>
+
+  <!-- 節點 2 (x=480) -->
+  <circle cx="480" cy="94" r="14" fill="#EA580C" />
+  <text x="480" y="99" text-anchor="middle" class="font" fill="#FFFFFF" font-size="12" font-weight="800">02</text>
+
+  <!-- 節點 3 (x=790) -->
+  <circle cx="790" cy="94" r="14" fill="#18181B" />
+  <text x="790" y="99" text-anchor="middle" class="font" fill="#FBBF24" font-size="12" font-weight="800">03</text>
+
+  <!-- 垂直引導線 -->
+  <line x1="170" y1="108" x2="170" y2="124" stroke="#18181B" stroke-width="1.5" stroke-dasharray="3 3" />
+  <line x1="480" y1="108" x2="480" y2="124" stroke="#EA580C" stroke-width="1.5" stroke-dasharray="3 3" />
+  <line x1="790" y1="108" x2="790" y2="124" stroke="#18181B" stroke-width="1.5" stroke-dasharray="3 3" />
+
+  <!-- 三階段卡片 (寬 276，間距 30，x = 36 / 342 / 648，總寬 888) -->
+  <!-- 階段 1：閱讀前 -->
+  <rect x="36" y="124" width="276" height="148" rx="12" class="card" />
+  <text x="54" y="152" class="font ink" font-size="15.5" font-weight="800">閱讀前：先看全書在談什麼</text>
+  <text x="54" y="179" class="font muted" font-size="12.5">• 請 AI 整理書籍介紹與作者背景</text>
+  <text x="54" y="201" class="font muted" font-size="12.5">• 確認主要議題與重要概念</text>
+  <text x="54" y="223" class="font muted" font-size="12.5">• 判斷這本書適不適合自己</text>
+  <text x="54" y="254" class="font accent" font-size="12.5" font-weight="700">→ 決定值不值得花時間深入讀</text>
+
+  <!-- 階段 2：閱讀中（焦點橘） -->
+  <rect x="342" y="124" width="276" height="148" rx="12" class="card-focus" />
+  <text x="360" y="152" class="font ink" font-size="15.5" font-weight="800">閱讀中：針對卡關段落追問</text>
+  <text x="360" y="179" class="font muted" font-size="12.5">• 貼上不熟悉段落請 AI 換法解釋</text>
+  <text x="360" y="201" class="font muted" font-size="12.5">• 請 AI 舉不同案例幫助理解</text>
+  <text x="360" y="223" class="font muted" font-size="12.5">• 比較作者觀點與其他常見說法</text>
+  <text x="360" y="254" class="font accent" font-size="12.5" font-weight="700">→ 從不同角度搞懂背後的理由</text>
+
+  <!-- 階段 3：閱讀後 -->
+  <rect x="648" y="124" width="276" height="148" rx="12" class="card" />
+  <text x="666" y="152" class="font ink" font-size="15.5" font-weight="800">閱讀後：把想法拿來討論</text>
+  <text x="666" y="179" class="font muted" font-size="12.5">• 先用自己的話說出對觀點的理解</text>
+  <text x="666" y="201" class="font muted" font-size="12.5">• 請 AI 協助檢查推論有沒有盲點</text>
+  <text x="666" y="223" class="font muted" font-size="12.5">• 把 AI 當作討論對象反覆對照</text>
+  <text x="666" y="254" class="font accent" font-size="12.5" font-weight="700">→ 延伸並驗證自己的觀點</text>
+
+  <!-- 底部深色原則條 -->
+  <rect x="36" y="286" width="888" height="44" rx="10" class="card-dark" />
+  <text x="56" y="313" class="font" fill="#FBBF24" font-size="12.5" font-weight="800">使用底線：</text>
+  <text x="128" y="313" class="font" fill="#FFFFFF" font-size="12.5" font-weight="600">AI 摘要不能取代閱讀原書；AI 可能誤解原文或混雜觀點，仍須保留原文與自己的判斷。</text>
+</svg>

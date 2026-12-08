@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="lt01-title lt01-desc">
+  <title id="lt01-title">依閱讀目的選擇讀書方法的條件分流決策樹</title>
+  <desc id="lt01-desc">呈現打開一本書前先釐清閱讀目的的三條分流路徑：為了解決問題而讀時看目錄挑相關章節並盡快實務套用；為了學習新知識而讀時先挑入門書建立整體概念；單純因為興趣而讀時輕鬆閱讀留下有感覺的片段，不必硬逼每本書都做完整筆記。</desc>
+  <defs>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif; }
+      .bg { fill: #FFFBF5; }
+      .ink { fill: #18181B; }
+      .muted { fill: #52525B; }
+      .accent { fill: #EA580C; }
+      .card { fill: #FFFFFF; stroke: #18181B; stroke-width: 1.8; }
+      .card-focus { fill: #FFF3EB; stroke: #EA580C; stroke-width: 2.2; }
+      .card-dark { fill: #18181B; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B" />
+    </marker>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EA580C" />
+    </marker>
+  </defs>
+
+  <!-- 畫布底色 -->
+  <rect class="bg" width="960" height="360" rx="14" />
+
+  <!-- 頂部標題列 -->
+  <rect x="36" y="28" width="6" height="26" rx="2" class="accent" />
+  <text x="52" y="48" class="font ink" font-size="18" font-weight="800">讀書總是記不住？先看閱讀目的，再決定怎麼讀與留多少</text>
+  <text x="924" y="47" text-anchor="end" class="font muted" font-size="12" font-weight="600">決策分流圖</text>
+
+  <!-- 左側起點深色節點 (x=36..244, y=126..278) -->
+  <rect x="36" y="126" width="208" height="152" rx="12" class="card-dark" />
+  <rect x="54" y="144" width="76" height="22" rx="11" fill="#FBBF24" />
+  <text x="92" y="159" text-anchor="middle" class="font ink" font-size="11.5" font-weight="800">閱讀起點</text>
+  <text x="54" y="194" class="font" fill="#FFFFFF" font-size="16" font-weight="800">翻開書之前</text>
+  <text x="54" y="218" class="font" fill="#FFFFFF" font-size="16" font-weight="800">先問這一次目的</text>
+  <text x="54" y="248" class="font" fill="#D4D4D8" font-size="12">不需要把所有書都</text>
+  <text x="54" y="266" class="font" fill="#D4D4D8" font-size="12">塞進同一套筆記流程</text>
+
+  <!-- 分流三條連線 -->
+  <path d="M 244 178 L 288 178 L 288 118 L 332 118" fill="none" stroke="#EA580C" stroke-width="2.2" marker-end="url(#arrow-orange)" />
+  <line x1="244" y1="202" x2="332" y2="202" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 244 226 L 288 226 L 288 288 L 332 288" fill="none" stroke="#52525B" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrow)" />
+
+  <!-- 右側三條路徑卡片 (x=340..924, w=584) -->
+  <!-- 路徑 1：解決問題（焦點橘） -->
+  <rect x="340" y="80" width="584" height="74" rx="10" class="card-focus" />
+  <rect x="358" y="95" width="84" height="22" rx="11" class="accent" />
+  <text x="400" y="110" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">01 解決問題</text>
+  <text x="454" y="111" class="font ink" font-size="14.5" font-weight="800">先看目錄挑相關章節，帶著問題讀</text>
+  <text x="358" y="138" class="font muted" font-size="12.5">不一定要從頭讀到尾；對應當下工作或生活卡關，讀完盡快找機會實際套用。</text>
+
+  <!-- 路徑 2：學習新知識 -->
+  <rect x="340" y="166" width="584" height="74" rx="10" class="card" />
+  <rect x="358" y="181" width="96" height="22" rx="11" fill="#18181B" />
+  <text x="406" y="196" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">02 學習新知識</text>
+  <text x="466" y="197" class="font ink" font-size="14.5" font-weight="800">挑入門書建立整體概念與重要議題</text>
+  <text x="358" y="224" class="font muted" font-size="12.5">先知道這個領域有哪些部分、不求一次記住細節；等遇到具體問題再深入補讀。</text>
+
+  <!-- 路徑 3：因為興趣 -->
+  <rect x="340" y="252" width="584" height="74" rx="10" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1.5" />
+  <rect x="358" y="267" width="84" height="22" rx="11" fill="#52525B" />
+  <text x="400" y="282" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">03 因為興趣</text>
+  <text x="454" y="283" class="font ink" font-size="14.5" font-weight="800">輕鬆閱讀，只留有感覺的片段或想法</text>
+  <text x="358" y="310" class="font muted" font-size="12.5">接觸不同觀點、了解大家關心的事即可，不必硬逼自己每本書都整理完整筆記。</text>
+</svg>

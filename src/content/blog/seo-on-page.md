@@ -29,8 +29,6 @@ sources:
     url: https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=zh-tw
 pillar: seo
 matrixRole: howto
-crossPillars:
-  - threads
 ---
 
 **先說結論**：內容深度決定文章的排名天花板，**On-Page 文章結構決定 Google 和讀者願不願意給你機會**。不需要背幾十條玄學規則，每篇文章發布前花 **10 分鐘跑完下面六項檢查**，就能消除九成拖累排名的結構硬傷。

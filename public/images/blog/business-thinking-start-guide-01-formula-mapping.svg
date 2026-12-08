@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 410" width="960" height="410" role="img" aria-labelledby="bt01-title bt01-desc">
+  <title id="bt01-title">業績公式雙欄映射：從觀察品牌賣東西，轉回自己的職涯與個人品牌</title>
+  <desc id="bt01-desc">以雙欄對照呈現「業績＝流量 × 轉換 × 客單」如何從觀察日常品牌如何獲客、建立購買信任與設計客單回購，映射回個人職涯的被看見管道、累積作品與判斷信任，以及薪資、報價與長期合作結構。</desc>
+  <defs>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif; }
+      .bg { fill: #FFFBF5; }
+      .ink { fill: #18181B; }
+      .muted { fill: #52525B; }
+      .accent { fill: #EA580C; }
+      .card { fill: #FFFFFF; stroke: #18181B; stroke-width: 1.8; }
+      .card-focus { fill: #FFF3EB; stroke: #EA580C; stroke-width: 2; }
+      .card-dark { fill: #18181B; }
+    </style>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EA580C" />
+    </marker>
+  </defs>
+
+  <!-- 畫布底色 -->
+  <rect class="bg" width="960" height="410" rx="14" />
+
+  <!-- 頂部標題列 -->
+  <rect x="36" y="28" width="6" height="26" rx="2" class="accent" />
+  <text x="52" y="48" class="font ink" font-size="18" font-weight="800">業績 ＝ 流量 × 轉換 × 客單：從觀察生活品牌，轉回個人職涯</text>
+  <text x="924" y="47" text-anchor="end" class="font muted" font-size="12" font-weight="600">雙欄映射圖</text>
+
+  <!-- 欄標題 -->
+  <rect x="36" y="74" width="388" height="32" rx="8" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1.2" />
+  <text x="230" y="95" text-anchor="middle" class="font ink" font-size="13.5" font-weight="800">觀察熟悉的生活品牌（外部案例）</text>
+
+  <rect x="536" y="74" width="388" height="32" rx="8" class="card-dark" />
+  <text x="730" y="95" text-anchor="middle" class="font" fill="#FBBF24" font-size="13.5" font-weight="800">轉回自己的職涯與個人品牌（自我檢視）</text>
+
+  <!-- 第 1 列：流量 (y=118..184) -->
+  <rect x="36" y="118" width="388" height="66" rx="10" class="card" />
+  <text x="54" y="142" class="font ink" font-size="14" font-weight="800">消費者從哪裡認識這個品牌？</text>
+  <text x="54" y="164" class="font muted" font-size="12.5">廣告、朋友推薦、主動搜尋、社群內容或實體店面</text>
+
+  <rect x="444" y="137" width="72" height="26" rx="13" class="accent" />
+  <text x="480" y="155" text-anchor="middle" class="font" fill="#FFFFFF" font-size="12.5" font-weight="800">流量</text>
+  <line x1="424" y1="150" x2="442" y2="150" stroke="#EA580C" stroke-width="2" />
+  <line x1="516" y1="150" x2="530" y2="150" stroke="#EA580C" stroke-width="2" marker-end="url(#arrow-orange)" />
+
+  <rect x="536" y="118" width="388" height="66" rx="10" class="card-focus" />
+  <text x="554" y="142" class="font ink" font-size="14" font-weight="800">誰認識你？別人怎麼知道你的專長？</text>
+  <text x="554" y="164" class="font muted" font-size="12.5">公司內部同事主管、外部產業人士，或文章與社群內容</text>
+
+  <!-- 第 2 列：轉換 (y=196..262) -->
+  <rect x="36" y="196" width="388" height="66" rx="10" class="card" />
+  <text x="54" y="220" class="font ink" font-size="14" font-weight="800">為什麼最後願意下單購買？</text>
+  <text x="54" y="242" class="font muted" font-size="12.5">解決什麼問題？靠賣點、價格、評價與流程建立信任</text>
+
+  <rect x="444" y="215" width="72" height="26" rx="13" class="accent" />
+  <text x="480" y="233" text-anchor="middle" class="font" fill="#FFFFFF" font-size="12.5" font-weight="800">轉換</text>
+  <line x1="424" y1="228" x2="442" y2="228" stroke="#EA580C" stroke-width="2" />
+  <line x1="516" y1="228" x2="530" y2="228" stroke="#EA580C" stroke-width="2" marker-end="url(#arrow-orange)" />
+
+  <rect x="536" y="196" width="388" height="66" rx="10" class="card-focus" />
+  <text x="554" y="220" class="font ink" font-size="14" font-weight="800">遇到機會時，別人為什麼信任並選你？</text>
+  <text x="554" y="242" class="font muted" font-size="12.5">核心是信任：能力、參與過的專案作品與判斷觀點</text>
+
+  <!-- 第 3 列：客單 (y=274..340) -->
+  <rect x="36" y="274" width="388" height="66" rx="10" class="card" />
+  <text x="54" y="298" class="font ink" font-size="14" font-weight="800">一次買多少？之後會不會再買？</text>
+  <text x="54" y="320" class="font muted" font-size="12.5">商品單價、組合、一次性或持續回購與延伸服務</text>
+
+  <rect x="444" y="293" width="72" height="26" rx="13" class="accent" />
+  <text x="480" y="311" text-anchor="middle" class="font" fill="#FFFFFF" font-size="12.5" font-weight="800">客單</text>
+  <line x1="424" y1="306" x2="442" y2="306" stroke="#EA580C" stroke-width="2" />
+  <line x1="516" y1="306" x2="530" y2="306" stroke="#EA580C" stroke-width="2" marker-end="url(#arrow-orange)" />
+
+  <rect x="536" y="274" width="388" height="66" rx="10" class="card-focus" />
+  <text x="554" y="298" class="font ink" font-size="14" font-weight="800">自己的價值如何反映在收入結構上？</text>
+  <text x="554" y="320" class="font muted" font-size="12.5">薪資、服務報價、商品收入，以及長期合作或延伸機會</text>
+
+  <!-- 底部提醒條 -->
+  <rect x="36" y="354" width="888" height="36" rx="8" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1.2" />
+  <text x="480" y="377" text-anchor="middle" class="font muted" font-size="12.5" font-weight="600">提醒：企業案例只是參考，公司與個人條件不同，公式是用來整理思考方向，不必照搬企業做法。</text>
+</svg>

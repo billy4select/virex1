@@ -17,7 +17,7 @@
 ## 導覽、免費資源與付費工具
 - [這裡開始](https://www.billy4select.com/start-here/): 第一次進站指南，依 4 條情境閱讀路徑整理 15 個精選起步長文。
 - [知識地圖](https://www.billy4select.com/topics/): 整合四大核心主題、15 組子主題與學習路線的全站知識地圖。
-- [全部文章](https://www.billy4select.com/blog/): 依四大核心主題篩選與 Pagefind 全文檢索站上全部 70 篇文章。
+- [全部文章](https://www.billy4select.com/blog/): 依四大核心主題篩選與 Pagefind 全文檢索站上全部 75 篇文章。
 - [免費資源](https://www.billy4select.com/resources/): 可直接使用的 AI 提示詞與指令、AI 工作流程與模板、行銷與 SEO 工具、學習與工作輔助資源（免留 email 直接使用）。
 - [讀者回饋](https://www.billy4select.com/testimonials/): 電子書讀者與社群夥伴的真實實作回饋。
 - [NARRATIVE ENGINE（付費工具）](https://www.billy4select.com/narrative-engine/): 付費社群視覺與敘事腳本工具。
