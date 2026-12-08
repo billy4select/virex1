@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="t-l05 d-l05">
+  <title id="t-l05">多個 AI 工具跨工具交接與方案分歧處理流程</title>
+  <desc id="d-l05">呈現跨 AI 接力協作四步驟：遇到額度不足或能力卡關時再換手、請原 AI 依任務自行整理進度摘要、人工僅在明顯錯誤時介入、新 AI 接手缺資訊時主動提問；若兩個 AI 解法不同則先人工判斷或實際跑出結果比較。</desc>
+  <defs>
+    <style>.f{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+    <marker id="arr-l05" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/>
+    </marker>
+  </defs>
+  <rect width="960" height="360" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="26" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="46" class="f" fill="#18181B" font-size="18" font-weight="800">跨 AI 工具接力協作：不必預先設計複雜團隊，卡關再交接</text>
+  <text x="52" y="68" class="f" fill="#52525B" font-size="12.5">讓原 AI 整理進度、新 AI 主動補問，使用者不必當兩個 AI 之間的資訊搬運工</text>
+
+  <!-- 4 cards across 888px: 4*204 + 3*24 = 888 -->
+  <rect x="36" y="90" width="204" height="186" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <rect x="52" y="106" width="84" height="22" rx="11" fill="#18181B"/>
+  <text x="94" y="121" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">01 何時換手</text>
+  <text x="52" y="152" class="f" fill="#18181B" font-size="15" font-weight="800">兩種情況再換</text>
+  <text x="52" y="178" class="f" fill="#52525B" font-size="12">• 免費版使用額度用完</text>
+  <text x="52" y="198" class="f" fill="#52525B" font-size="12">• 原 AI 能力不符需求</text>
+  <text x="52" y="224" class="f" fill="#EA580C" font-size="12" font-weight="700">不為了多工具刻意拆流程</text>
+  <text x="52" y="244" class="f" fill="#52525B" font-size="11.5">單純額度滿不用砍掉重練</text>
+  <line x1="240" y1="183" x2="260" y2="183" stroke="#18181B" stroke-width="2" marker-end="url(#arr-l05)"/>
+
+  <rect x="264" y="90" width="204" height="186" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2"/>
+  <rect x="280" y="106" width="84" height="22" rx="11" fill="#EA580C"/>
+  <text x="322" y="121" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">02 原 AI 整理</text>
+  <text x="280" y="152" class="f" fill="#18181B" font-size="15" font-weight="800">依任務挑重點</text>
+  <text x="280" y="178" class="f" fill="#52525B" font-size="12">• 目標、已完成、決策</text>
+  <text x="280" y="198" class="f" fill="#52525B" font-size="12">• 未解決問題與下一步</text>
+  <text x="280" y="224" class="f" fill="#EA580C" font-size="12" font-weight="700">不硬套固定欄位格式</text>
+  <text x="280" y="244" class="f" fill="#52525B" font-size="11.5">未確認事項須明確標示</text>
+  <line x1="468" y1="183" x2="488" y2="183" stroke="#18181B" stroke-width="2" marker-end="url(#arr-l05)"/>
+
+  <rect x="492" y="90" width="204" height="186" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <rect x="508" y="106" width="84" height="22" rx="11" fill="#18181B"/>
+  <text x="550" y="121" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">03 新 AI 接手</text>
+  <text x="508" y="152" class="f" fill="#18181B" font-size="15" font-weight="800">缺資訊主動問</text>
+  <text x="508" y="178" class="f" fill="#52525B" font-size="12">• 人工僅在明顯錯誤介入</text>
+  <text x="508" y="198" class="f" fill="#52525B" font-size="12">  (決策寫反／漏關鍵條件)</text>
+  <text x="508" y="224" class="f" fill="#18181B" font-size="12" font-weight="700">• 要求新 AI 不要腦補</text>
+  <text x="508" y="244" class="f" fill="#52525B" font-size="11.5">資訊夠就直接接續執行</text>
+  <line x1="696" y1="183" x2="716" y2="183" stroke="#18181B" stroke-width="2" marker-end="url(#arr-l05)"/>
+
+  <rect x="720" y="90" width="204" height="186" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2"/>
+  <rect x="736" y="106" width="84" height="22" rx="11" fill="#FBBF24"/>
+  <text x="778" y="121" text-anchor="middle" class="f" fill="#18181B" font-size="11.5" font-weight="800">04 方案分歧</text>
+  <text x="736" y="152" class="f" fill="#FFFFFF" font-size="15" font-weight="800">讓成果來比較</text>
+  <text x="736" y="178" class="f" fill="#D4D4D8" font-size="12">• 自己能判斷就先選</text>
+  <text x="736" y="198" class="f" fill="#D4D4D8" font-size="12">• 無法判斷就讓兩個 AI</text>
+  <text x="736" y="216" class="f" fill="#D4D4D8" font-size="12">  都實際執行看結果</text>
+  <text x="736" y="244" class="f" fill="#FBBF24" font-size="12" font-weight="700">成果比口頭說服更可靠</text>
+
+  <!-- Footer -->
+  <rect x="36" y="294" width="888" height="44" rx="10" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1.5"/>
+  <text x="480" y="321" text-anchor="middle" class="f" fill="#18181B" font-size="12.5" font-weight="700">區分問題來源：新 AI 第一次產出不滿意先讓它修正；確認是能力限制或額度用完，再換下一個 AI</text>
+</svg>

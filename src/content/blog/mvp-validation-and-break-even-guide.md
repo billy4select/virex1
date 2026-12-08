@@ -121,6 +121,8 @@ MVP 的全名是 Minimum Viable Product（最小可行產品），意思是在�
 
 如果你想進一步思考商品價格怎麼訂，可以參考 [產品定價策略怎麼訂？成本、競爭與價值定價比較與實戰建議](/blog/pricing-strategy-value-based-guide/)；若想了解如何把內容做成知識產品，也可看 [把內容變成知識產品：從免費分享到付費交付的轉換路線](/blog/content-to-product-knowledge-business/)。
 
+![MVP 產品需求驗證與損益兩平評估五關卡：確認自身興趣能力、他人需求與付費意願，再用 MVP 低成本測試並以損益兩平決定投入上限](/images/blog/mvp-validation-and-break-even-guide-01-validation-flow.svg)
+
 ## 七、正式投入之前，再想想這三件事
 
 在正式製作產品或投入更多資源前，建議先問自己三個問題：

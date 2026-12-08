@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" width="960" height="340" role="img" aria-labelledby="s10-t s10-d">
+  <title id="s10-t">企業品牌定位與個人品牌定位差異對照</title>
+  <desc id="s10-d">雙欄對照企業品牌與個人品牌的定位方式：企業品牌圍繞產品、服務與市場方向，透過實際使用體驗累積品質與信任；個人品牌透過長期分享的主題、觀點與表達方式自然形成辨識度，不必刻意扮演固定人設；底部提醒兩者共同目的都是減少用戶的決策成本。</desc>
+  <defs><style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif; }
+      .bg { fill: #FFFBF5; }
+      .ink { fill: #18181B; }
+      .muted { fill: #52525B; }
+      .accent { fill: #EA580C; }
+      .card { fill: #FFFFFF; stroke: #18181B; stroke-width: 1.8; }
+      .card-focus { fill: #FFF3EB; stroke: #EA580C; stroke-width: 2.2; }
+      .card-dark { fill: #18181B; }</style></defs>
+  <rect class="bg" width="960" height="340" rx="14" />
+  <rect x="36" y="28" width="6" height="26" rx="2" class="accent" />
+  <text x="52" y="48" class="font ink" font-size="18" font-weight="800">品牌定位不能照抄同一套：企業品牌 vs. 個人品牌對照</text>
+  <text x="924" y="47" text-anchor="end" class="font muted" font-size="12" font-weight="600">雙欄比較圖</text>
+
+  <!-- Left: Enterprise Brand -->
+  <rect x="36" y="82" width="430" height="176" rx="12" class="card" />
+  <rect x="56" y="98" width="84" height="22" rx="11" fill="#18181B" />
+  <text x="98" y="113" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">企業品牌</text>
+  <text x="56" y="148" class="font ink" font-size="15.5" font-weight="800">圍繞產品與服務，累積品質與信任</text>
+  <text x="56" y="176" class="font muted" font-size="13">• 規劃進入的市場、產品方向與想傳達的形象</text>
+  <text x="56" y="200" class="font muted" font-size="13">• 出現認知落差時，可先對照客戶購買理由調整溝通</text>
+  <text x="56" y="224" class="font muted" font-size="13">• 長期須靠實際使用體驗建立信任、降低重複廣告成本</text>
+
+  <!-- Right: Personal Brand -->
+  <rect x="494" y="82" width="430" height="176" rx="12" class="card-focus" />
+  <rect x="514" y="98" width="84" height="22" rx="11" class="accent" />
+  <text x="556" y="113" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">個人品牌</text>
+  <text x="514" y="148" class="font ink" font-size="15.5" font-weight="800">靠長期分享形成辨識度，不必硬演人設</text>
+  <text x="514" y="176" class="font muted" font-size="13">• 讓別人一眼知道你主要分享什麼主題與觀點</text>
+  <text x="514" y="200" class="font muted" font-size="13">• 不需要刻意扮演固定角色或強迫每次語氣完全一樣</text>
+  <text x="514" y="224" class="font accent" font-size="13" font-weight="700">• 透過長期一致的主題與表達，讓對方遇問題時想到你</text>
+
+  <!-- Bottom shared principle -->
+  <rect x="36" y="274" width="888" height="44" rx="10" class="card-dark" />
+  <text x="56" y="301" class="font" fill="#FBBF24" font-size="13" font-weight="800">共同核心：</text>
+  <text x="128" y="301" class="font" fill="#FFFFFF" font-size="13" font-weight="600">定位最後都是由「用戶的認知」決定，長期經營品牌的最大價值在於減少用戶選擇時的決策成本。</text>
+</svg>

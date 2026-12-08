@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="t-sen d-sen">
+  <title id="t-sen">資深員工在 AI 時代的價值升級三階段與跨公司可攜帶能力</title>
+  <desc id="d-sen">呈現資深工作者與中階主管面對 AI 接手重複任務時的三個價值升級階段：第一階段個人省時、第二階段建立審查標準與範本、第三階段資訊策展與判斷；並強調公司買的是能跨公司解決問題的能力而非單一工具操作。</desc>
+  <defs>
+    <style>.f{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+    <marker id="arr-sen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/>
+    </marker>
+  </defs>
+  <rect width="960" height="360" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="26" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="46" class="f" fill="#18181B" font-size="18" font-weight="800">AI 時代不被取代的三階段升級：從個人省時走向定標準與判斷</text>
+  <text x="52" y="68" class="f" fill="#52525B" font-size="12.5">AI 產出不等於任務完成；年資本身不是保證，真正值錢的是看過現場後的判斷與解題力</text>
+
+  <!-- 3 stages across 888px: 3*278 + 2*27 = 888 -->
+  <rect x="36" y="92" width="278" height="184" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <rect x="52" y="108" width="94" height="22" rx="11" fill="#18181B"/>
+  <text x="99" y="123" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">第一階段</text>
+  <text x="52" y="154" class="f" fill="#18181B" font-size="16" font-weight="800">個人省時</text>
+  <text x="52" y="180" class="f" fill="#52525B" font-size="12.5">• 拆開每週重複、低決策任務</text>
+  <text x="52" y="202" class="f" fill="#52525B" font-size="12.5">  交給 AI 簡化整理與起草</text>
+  <text x="52" y="226" class="f" fill="#52525B" font-size="12.5">• 整理順手指令先服務自己</text>
+  <text x="52" y="252" class="f" fill="#EA580C" font-size="12.5" font-weight="700">成果：騰出時間觀察與練外部案例</text>
+  <line x1="314" y1="184" x2="337" y2="184" stroke="#18181B" stroke-width="2" marker-end="url(#arr-sen)"/>
+
+  <rect x="341" y="92" width="278" height="184" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2"/>
+  <rect x="357" y="108" width="94" height="22" rx="11" fill="#EA580C"/>
+  <text x="404" y="123" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">第二階段</text>
+  <text x="357" y="154" class="f" fill="#18181B" font-size="16" font-weight="800">建立標準</text>
+  <text x="357" y="180" class="f" fill="#52525B" font-size="12.5">• 把實戰經驗寫成審查清單、</text>
+  <text x="357" y="202" class="f" fill="#52525B" font-size="12.5">  交付範本與明確退件底線</text>
+  <text x="357" y="226" class="f" fill="#52525B" font-size="12.5">• 結合公司商品、預算與通路檢核</text>
+  <text x="357" y="252" class="f" fill="#EA580C" font-size="12.5" font-weight="700">成果：讓品質可複製、減少返工</text>
+  <line x1="619" y1="184" x2="642" y2="184" stroke="#18181B" stroke-width="2" marker-end="url(#arr-sen)"/>
+
+  <rect x="646" y="92" width="278" height="184" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2"/>
+  <rect x="662" y="108" width="94" height="22" rx="11" fill="#FBBF24"/>
+  <text x="709" y="123" text-anchor="middle" class="f" fill="#18181B" font-size="11.5" font-weight="800">第三階段</text>
+  <text x="662" y="154" class="f" fill="#FFFFFF" font-size="16" font-weight="800">資訊策展與判斷</text>
+  <text x="662" y="180" class="f" fill="#D4D4D8" font-size="12.5">• 在大量生成內容中篩選訊號</text>
+  <text x="662" y="202" class="f" fill="#D4D4D8" font-size="12.5">• 辨識哪裡有水分並排優先序</text>
+  <text x="662" y="226" class="f" fill="#D4D4D8" font-size="12.5">• 決定什麼值得做並承擔後果</text>
+  <text x="662" y="252" class="f" fill="#FBBF24" font-size="12.5" font-weight="700">成果：累積跨公司可攜帶解題力</text>
+
+  <!-- Footer -->
+  <rect x="36" y="294" width="888" height="44" rx="10" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1.5"/>
+  <text x="480" y="321" text-anchor="middle" class="f" fill="#18181B" font-size="12.5" font-weight="700">抗風險檢驗：不要只看目前職位，要問「如果離開這家公司，其他公司還需要我解決什麼問題？」</text>
+</svg>

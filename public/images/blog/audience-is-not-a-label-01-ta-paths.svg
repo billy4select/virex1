@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="s8-t s8-d">
+  <title id="s8-t">三種情境找目標客群 TA 的實務路徑</title>
+  <desc id="s8-d">呈現三種不同起步階段尋找目標客群的路徑：已有客戶時先從現有客戶找線索、還沒有客戶時研究競品實際使用者、新產品沒有競品時從當初開發原因找受眾，最後全部匯流到「以實際下單付錢的人與市場反應驗證調整」。</desc>
+  <defs><style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif; }
+      .bg { fill: #FFFBF5; }
+      .ink { fill: #18181B; }
+      .muted { fill: #52525B; }
+      .accent { fill: #EA580C; }
+      .card { fill: #FFFFFF; stroke: #18181B; stroke-width: 1.8; }
+      .card-focus { fill: #FFF3EB; stroke: #EA580C; stroke-width: 2.2; }
+      .card-dark { fill: #18181B; }</style><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B" /></marker></defs>
+  <rect class="bg" width="960" height="360" rx="14" />
+  <rect x="36" y="28" width="6" height="26" rx="2" class="accent" />
+  <text x="52" y="48" class="font ink" font-size="18" font-weight="800">目標客群 TA 怎麼找？依目前階段選起點，最後看誰真的下單</text>
+  <text x="924" y="47" text-anchor="end" class="font muted" font-size="12" font-weight="600">情境匯流圖</text>
+
+  <!-- Left 3 starting paths (x=36..580, w=544) -->
+  <rect x="36" y="80" width="544" height="74" rx="10" class="card-focus" />
+  <rect x="54" y="94" width="88" height="22" rx="11" class="accent" />
+  <text x="98" y="109" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">已有客戶</text>
+  <text x="154" y="110" class="font ink" font-size="14.5" font-weight="800">先從現有客戶開始找 TA</text>
+  <text x="54" y="137" class="font muted" font-size="12.5">觀察實際買過的人是誰、購買理由是什麼，比憑空想像受眾輪廓更準確。</text>
+
+  <rect x="36" y="166" width="544" height="74" rx="10" class="card" />
+  <rect x="54" y="180" width="88" height="22" rx="11" fill="#18181B" />
+  <text x="98" y="195" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">還沒客戶</text>
+  <text x="154" y="196" class="font ink" font-size="14.5" font-weight="800">研究競品的實際使用者（不只看產品功能）</text>
+  <text x="54" y="223" class="font muted" font-size="12.5">拆解對方為什麼選競品（價格／規格／外觀／品牌）、哪裡不滿意、還有何需求。</text>
+
+  <rect x="36" y="252" width="544" height="74" rx="10" class="card" />
+  <rect x="54" y="266" width="88" height="22" rx="11" fill="#52525B" />
+  <text x="98" y="281" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">無明顯競品</text>
+  <text x="154" y="282" class="font ink" font-size="14.5" font-weight="800">從當初開發這個產品的原因找受眾</text>
+  <text x="54" y="309" class="font muted" font-size="12.5">回推這項商品原本想解決什麼狀況或滿足誰的偏好，先找第一批測試對象。</text>
+
+  <!-- Convergence lines -->
+  <path d="M 580 117 L 614 117 L 614 203 L 644 203" fill="none" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="580" y1="203" x2="644" y2="203" stroke="#18181B" stroke-width="2" />
+  <path d="M 580 289 L 614 289 L 614 203" fill="none" stroke="#18181B" stroke-width="2" />
+
+  <!-- Right convergence dark card (x=652..924, w=272) -->
+  <rect x="652" y="80" width="272" height="246" rx="12" class="card-dark" />
+  <rect x="670" y="98" width="96" height="22" rx="11" fill="#FBBF24" />
+  <text x="718" y="113" text-anchor="middle" class="font ink" font-size="11.5" font-weight="800">最終驗證基準</text>
+  <text x="670" y="150" class="font" fill="#FFFFFF" font-size="16" font-weight="800">看誰真的下單付錢</text>
+  <text x="670" y="180" class="font" fill="#D4D4D8" font-size="12.5">• 不要假設每位客群都在</text>
+  <text x="670" y="200" class="font" fill="#D4D4D8" font-size="12.5">  找「問題解決方案」</text>
+  <text x="670" y="226" class="font" fill="#D4D4D8" font-size="12.5">• 廣或窄須依市場需求、</text>
+  <text x="670" y="246" class="font" fill="#D4D4D8" font-size="12.5">  差異化與自身資源判斷</text>
+  <text x="670" y="280" class="font" fill="#FBBF24" font-size="12.5" font-weight="700">→ 依真實成交動態修正</text>
+  <text x="670" y="302" class="font" fill="#D4D4D8" font-size="12">穩定認同後再延伸相鄰需求</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="960" height="350" role="img" aria-labelledby="t-wps d-wps">
+  <title id="t-wps">上班族自學四步實作循環：從解決問題出發到零碎時間輸出</title>
+  <desc id="d-wps">呈現上班族務實自學的四步做法：先挑一件想解決的問題或想完成的事、不等學完全部就邊做邊查、透過反覆嘗試熟能生巧，以及善用通勤與零碎時間用語音記錄想法並透過 AI 整理輸出。</desc>
+  <defs>
+    <style>.f{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+    <marker id="arr-wps" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/>
+    </marker>
+  </defs>
+  <rect width="960" height="350" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="26" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="46" class="f" fill="#18181B" font-size="18" font-weight="800">上班族自學怎麼安排？先找一件想完成的事，再邊做邊學</text>
+  <text x="52" y="68" class="f" fill="#52525B" font-size="12.5">與其先排滿每日學習時數或囤積課程，不如帶著真實任務找方法，才真的用得上</text>
+
+  <!-- 4 cards -->
+  <rect x="36" y="92" width="204" height="178" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2"/>
+  <rect x="52" y="108" width="90" height="22" rx="11" fill="#EA580C"/>
+  <text x="97" y="123" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">01 問題出發</text>
+  <text x="52" y="152" class="f" fill="#18181B" font-size="15" font-weight="800">挑一件眼前任務</text>
+  <text x="52" y="178" class="f" fill="#52525B" font-size="12">• 先決定要完成什麼事</text>
+  <text x="52" y="198" class="f" fill="#52525B" font-size="12">  (寫一篇文/架站/整理表)</text>
+  <text x="52" y="222" class="f" fill="#EA580C" font-size="12" font-weight="700">• 沒方向可從興趣或賺錢</text>
+  <line x1="240" y1="181" x2="260" y2="181" stroke="#18181B" stroke-width="2" marker-end="url(#arr-wps)"/>
+
+  <rect x="264" y="92" width="204" height="178" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <rect x="280" y="108" width="90" height="22" rx="11" fill="#18181B"/>
+  <text x="325" y="123" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">02 邊做邊學</text>
+  <text x="280" y="152" class="f" fill="#18181B" font-size="15" font-weight="800">不等學完就動手</text>
+  <text x="280" y="178" class="f" fill="#52525B" font-size="12">• 遇問題再查教學與工具</text>
+  <text x="280" y="198" class="f" fill="#52525B" font-size="12">• 實作才會遇到真細節</text>
+  <text x="280" y="222" class="f" fill="#52525B" font-size="12">• 不必每次先買整套課</text>
+  <line x1="468" y1="181" x2="488" y2="181" stroke="#18181B" stroke-width="2" marker-end="url(#arr-wps)"/>
+
+  <rect x="492" y="92" width="204" height="178" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <rect x="508" y="108" width="90" height="22" rx="11" fill="#18181B"/>
+  <text x="553" y="123" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">03 反覆嘗試</text>
+  <text x="508" y="152" class="f" fill="#18181B" font-size="15" font-weight="800">熟能生巧累經驗</text>
+  <text x="508" y="178" class="f" fill="#52525B" font-size="12">• 不期待第一次就掌握</text>
+  <text x="508" y="198" class="f" fill="#52525B" font-size="12">• 效果不好就換做法再測</text>
+  <text x="508" y="222" class="f" fill="#18181B" font-size="12" font-weight="700">• 用「完成什麼」看進步</text>
+  <line x1="696" y1="181" x2="716" y2="181" stroke="#18181B" stroke-width="2" marker-end="url(#arr-wps)"/>
+
+  <rect x="720" y="92" width="204" height="178" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2"/>
+  <rect x="736" y="108" width="90" height="22" rx="11" fill="#FBBF24"/>
+  <text x="781" y="123" text-anchor="middle" class="f" fill="#18181B" font-size="11.5" font-weight="800">04 零碎輸出</text>
+  <text x="736" y="152" class="f" fill="#FFFFFF" font-size="15" font-weight="800">通勤也能整理想法</text>
+  <text x="736" y="178" class="f" fill="#D4D4D8" font-size="12">• 不只聽課看書做輸入</text>
+  <text x="736" y="198" class="f" fill="#D4D4D8" font-size="12">• 語音說出觀察交 AI 整理</text>
+  <text x="736" y="222" class="f" fill="#FBBF24" font-size="12" font-weight="700">• 很累就休息，不強迫硬排</text>
+
+  <!-- Footer -->
+  <rect x="36" y="290" width="888" height="40" rx="10" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1.5"/>
+  <text x="480" y="315" text-anchor="middle" class="f" fill="#18181B" font-size="12.5" font-weight="700">檢核標準：不需要每天硬撐 30 分鐘，回頭看自己「最近能處理的事情變多了」就是真正的累積</text>
+</svg>

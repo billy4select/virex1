@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="t-l06 d-l06">
+  <title id="t-l06">AI 工作流程錯誤診斷與寫回規範的四階段閉環</title>
+  <desc id="d-l06">呈現 AI 工作流程遇錯優化的四步閉環：初次驗收達標即固定使用、不穩定時先追問為何沒做好找出根因、請 AI 提出修正並用實際任務驗證，確認有效後再更新回原本的 Prompt 或工作規範。</desc>
+  <defs>
+    <style>.f{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+    <marker id="arr-l06" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/>
+    </marker>
+    <marker id="arr-l06-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EA580C"/>
+    </marker>
+  </defs>
+  <rect width="960" height="360" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="26" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="46" class="f" fill="#18181B" font-size="18" font-weight="800">AI 工作流程優化閉環：從錯誤案例修正回原本的工作規範</text>
+  <text x="52" y="68" class="f" fill="#52525B" font-size="12.5">穩定運作時不必刻意定期巡檢，出錯時讓單次踩坑變成可複用的規範資產</text>
+
+  <!-- 4 cards -->
+  <rect x="36" y="90" width="204" height="172" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <rect x="52" y="106" width="84" height="22" rx="11" fill="#18181B"/>
+  <text x="94" y="121" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">01 初次固定</text>
+  <text x="52" y="150" class="f" fill="#18181B" font-size="15" font-weight="800">依任務驗收品質</text>
+  <text x="52" y="176" class="f" fill="#52525B" font-size="12">• 確認各關鍵面向達標</text>
+  <text x="52" y="196" class="f" fill="#52525B" font-size="12">• 達標就先固定下來用</text>
+  <text x="52" y="220" class="f" fill="#52525B" font-size="12">• 不追求一開始就完美</text>
+  <line x1="240" y1="176" x2="260" y2="176" stroke="#18181B" stroke-width="2" marker-end="url(#arr-l06)"/>
+
+  <rect x="264" y="90" width="204" height="172" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2"/>
+  <rect x="280" y="106" width="84" height="22" rx="11" fill="#EA580C"/>
+  <text x="322" y="121" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">02 先問原因</text>
+  <text x="280" y="150" class="f" fill="#18181B" font-size="15" font-weight="800">出錯先診斷根因</text>
+  <text x="280" y="176" class="f" fill="#52525B" font-size="12">• 先問「為何這次沒做好」</text>
+  <text x="280" y="196" class="f" fill="#52525B" font-size="12">• 找出哪個環節或規範缺漏</text>
+  <text x="280" y="220" class="f" fill="#EA580C" font-size="12" font-weight="700">• 不只針對表面補一條規則</text>
+  <line x1="468" y1="176" x2="488" y2="176" stroke="#18181B" stroke-width="2" marker-end="url(#arr-l06)"/>
+
+  <rect x="492" y="90" width="204" height="172" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <rect x="508" y="106" width="84" height="22" rx="11" fill="#18181B"/>
+  <text x="550" y="121" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">03 實測驗證</text>
+  <text x="508" y="150" class="f" fill="#18181B" font-size="15" font-weight="800">提出方案再實跑</text>
+  <text x="508" y="176" class="f" fill="#52525B" font-size="12">• 調整 Prompt、規範或流程</text>
+  <text x="508" y="196" class="f" fill="#52525B" font-size="12">• 拿實際任務再跑一次驗證</text>
+  <text x="508" y="220" class="f" fill="#18181B" font-size="12" font-weight="700">• 不光聽 AI 說修好就結案</text>
+  <line x1="696" y1="176" x2="716" y2="176" stroke="#18181B" stroke-width="2" marker-end="url(#arr-l06)"/>
+
+  <rect x="720" y="90" width="204" height="172" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2"/>
+  <rect x="736" y="106" width="84" height="22" rx="11" fill="#FBBF24"/>
+  <text x="778" y="121" text-anchor="middle" class="f" fill="#18181B" font-size="11.5" font-weight="800">04 寫回規範</text>
+  <text x="736" y="150" class="f" fill="#FFFFFF" font-size="15" font-weight="800">更新原版防再犯</text>
+  <text x="736" y="176" class="f" fill="#D4D4D8" font-size="12">• 整合回原 Prompt 或規範</text>
+  <text x="736" y="196" class="f" fill="#D4D4D8" font-size="12">• 保留有效規則只改必要處</text>
+  <text x="736" y="220" class="f" fill="#FBBF24" font-size="12" font-weight="700">• 下次開新對話直接生效</text>
+
+  <!-- Loop arrow from Step 4 back to Step 1 -->
+  <path d="M 822 262 L 822 288 L 138 288 L 138 266" fill="none" stroke="#EA580C" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arr-l06-o)"/>
+  <text x="480" y="304" text-anchor="middle" class="f" fill="#EA580C" font-size="12" font-weight="700">確認有效後回寫成新基準，繼續投入日常任務；遇到新錯誤再啟動下一輪診斷</text>
+
+  <!-- Footer -->
+  <rect x="36" y="316" width="888" height="30" rx="8" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1.2"/>
+  <text x="480" y="336" text-anchor="middle" class="f" fill="#52525B" font-size="12">維護原則：流程跑得順就不必為維護而改，只在出錯、需求變動或工具失效時調整</text>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" width="960" height="390" role="img" aria-labelledby="t-wcc d-wcc">
+  <title id="t-wcc">AI 行銷內容產製六步驟與長文一魚多吃拆解架構</title>
+  <desc id="d-wcc">上半部呈現從零到可發布長文的六步驟順序：人類寫規格、企劃提三角度、研究員補來源與反例、編輯建大綱並分段寫初稿、事實與去 AI 味檢查、人類定稿；下半部呈現長文完成後拆解為社群三版本、電子報與視覺配圖的一魚多吃延伸。</desc>
+  <defs>
+    <style>.f{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+    <marker id="arr-wcc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/>
+    </marker>
+    <marker id="arr-wcc-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EA580C"/>
+    </marker>
+  </defs>
+  <rect width="960" height="390" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="26" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="46" class="f" fill="#18181B" font-size="18" font-weight="800">AI 內容產製工作流：先定規格分段寫長文，再一魚多吃拆解</text>
+  <text x="52" y="68" class="f" fill="#52525B" font-size="12.5">不要一開始叫 AI 一次生完 1,500 字全文，先鎖定讀者、立場與禁用詞</text>
+
+  <!-- Top row: 6 steps across 888px: 6*134 + 5*16.8 -> use 6*134=804, gaps 5*16.8=84 -> x: 36, 187, 338, 489, 640, 791 (width 133, gap 18 -> 6*133+5*18=798+90=888!) -->
+  <rect x="36" y="90" width="133" height="122" rx="10" fill="#FFF3EB" stroke="#EA580C" stroke-width="2"/>
+  <text x="48" y="112" class="f" fill="#EA580C" font-size="11.5" font-weight="800">01 人類負責人</text>
+  <text x="48" y="136" class="f" fill="#18181B" font-size="14" font-weight="800">定內容規格</text>
+  <text x="48" y="158" class="f" fill="#52525B" font-size="11.5">讀者、目的、立場</text>
+  <text x="48" y="176" class="f" fill="#52525B" font-size="11.5">與禁用詞清單</text>
+  <line x1="169" y1="151" x2="183" y2="151" stroke="#18181B" stroke-width="1.8" marker-end="url(#arr-wcc)"/>
+
+  <rect x="187" y="90" width="133" height="122" rx="10" fill="#FFFFFF" stroke="#18181B" stroke-width="1.8"/>
+  <text x="199" y="112" class="f" fill="#52525B" font-size="11.5" font-weight="800">02 選題企劃</text>
+  <text x="199" y="136" class="f" fill="#18181B" font-size="14" font-weight="800">提 3 個角度</text>
+  <text x="199" y="158" class="f" fill="#52525B" font-size="11.5">教學／觀點／案例</text>
+  <text x="199" y="176" class="f" fill="#52525B" font-size="11.5">說明取捨再選定</text>
+  <line x1="320" y1="151" x2="334" y2="151" stroke="#18181B" stroke-width="1.8" marker-end="url(#arr-wcc)"/>
+
+  <rect x="338" y="90" width="133" height="122" rx="10" fill="#FFFFFF" stroke="#18181B" stroke-width="1.8"/>
+  <text x="350" y="112" class="f" fill="#52525B" font-size="11.5" font-weight="800">03 AI 研究員</text>
+  <text x="350" y="136" class="f" fill="#18181B" font-size="14" font-weight="800">補來源與反例</text>
+  <text x="350" y="158" class="f" fill="#52525B" font-size="11.5">可查證來源、案例</text>
+  <text x="350" y="176" class="f" fill="#52525B" font-size="11.5">與 1 個反例平衡</text>
+  <line x1="471" y1="151" x2="485" y2="151" stroke="#18181B" stroke-width="1.8" marker-end="url(#arr-wcc)"/>
+
+  <rect x="489" y="90" width="133" height="122" rx="10" fill="#FFFFFF" stroke="#18181B" stroke-width="1.8"/>
+  <text x="501" y="112" class="f" fill="#52525B" font-size="11.5" font-weight="800">04 AI 編輯</text>
+  <text x="501" y="136" class="f" fill="#18181B" font-size="14" font-weight="800">大綱分段寫</text>
+  <text x="501" y="158" class="f" fill="#52525B" font-size="11.5">每段只答一題</text>
+  <text x="501" y="176" class="f" fill="#52525B" font-size="11.5">產出初稿與 3 標題</text>
+  <line x1="622" y1="151" x2="636" y2="151" stroke="#18181B" stroke-width="1.8" marker-end="url(#arr-wcc)"/>
+
+  <rect x="640" y="90" width="133" height="122" rx="10" fill="#FFFFFF" stroke="#18181B" stroke-width="1.8"/>
+  <text x="652" y="112" class="f" fill="#52525B" font-size="11.5" font-weight="800">05 品質檢查</text>
+  <text x="652" y="136" class="f" fill="#18181B" font-size="14" font-weight="800">核對去 AI 味</text>
+  <text x="652" y="158" class="f" fill="#52525B" font-size="11.5">查來源與開頭承諾</text>
+  <text x="652" y="176" class="f" fill="#52525B" font-size="11.5">刪掉空泛報告腔</text>
+  <line x1="773" y1="151" x2="787" y2="151" stroke="#18181B" stroke-width="1.8" marker-end="url(#arr-wcc)"/>
+
+  <rect x="791" y="90" width="133" height="122" rx="10" fill="#18181B" stroke="#18181B" stroke-width="2"/>
+  <text x="803" y="112" class="f" fill="#FBBF24" font-size="11.5" font-weight="800">06 人類定稿</text>
+  <text x="803" y="136" class="f" fill="#FFFFFF" font-size="14" font-weight="800">可發布長文</text>
+  <text x="803" y="158" class="f" fill="#D4D4D8" font-size="11.5">確認立場與限制</text>
+  <text x="803" y="176" class="f" fill="#FBBF24" font-size="11.5" font-weight="700">成為母體內容</text>
+
+  <!-- Downward connector -->
+  <line x1="857" y1="212" x2="857" y2="236" stroke="#EA580C" stroke-width="2"/>
+  <line x1="184" y1="236" x2="857" y2="236" stroke="#EA580C" stroke-width="2"/>
+  <line x1="184" y1="236" x2="184" y2="254" stroke="#EA580C" stroke-width="2" marker-end="url(#arr-wcc-o)"/>
+  <line x1="480" y1="236" x2="480" y2="254" stroke="#EA580C" stroke-width="2" marker-end="url(#arr-wcc-o)"/>
+  <line x1="776" y1="236" x2="776" y2="254" stroke="#EA580C" stroke-width="2" marker-end="url(#arr-wcc-o)"/>
+
+  <!-- Bottom row: 3 repurpose channels across 888px: 3*280 + 2*24 = 888 -->
+  <rect x="36" y="258" width="280" height="108" rx="10" fill="#FFFFFF" stroke="#EA580C" stroke-width="1.8"/>
+  <text x="52" y="282" class="f" fill="#EA580C" font-size="12" font-weight="800">一魚多吃 A｜社群貼文</text>
+  <text x="52" y="304" class="f" fill="#18181B" font-size="13.5" font-weight="800">單一觀點產出三種切角</text>
+  <text x="52" y="326" class="f" fill="#52525B" font-size="12">• 故事版 ／ 清單版 ／ 反直覺版</text>
+  <text x="52" y="346" class="f" fill="#52525B" font-size="12">• 去掉報告腔，直接切讀者痛點</text>
+
+  <rect x="340" y="258" width="280" height="108" rx="10" fill="#FFFFFF" stroke="#EA580C" stroke-width="1.8"/>
+  <text x="356" y="282" class="f" fill="#EA580C" font-size="12" font-weight="800">一魚多吃 B｜電子報</text>
+  <text x="356" y="304" class="f" fill="#18181B" font-size="13.5" font-weight="800">維持真人寫信感與單一主軸</text>
+  <text x="356" y="326" class="f" fill="#52525B" font-size="12">• 3 主旨 → 真人開場 → 正文</text>
+  <text x="356" y="346" class="f" fill="#52525B" font-size="12">• 結尾只留 1 個清楚 CTA</text>
+
+  <rect x="644" y="258" width="280" height="108" rx="10" fill="#FFFFFF" stroke="#EA580C" stroke-width="1.8"/>
+  <text x="660" y="282" class="f" fill="#EA580C" font-size="12" font-weight="800">一魚多吃 C｜視覺配圖三模板</text>
+  <text x="660" y="304" class="f" fill="#18181B" font-size="13.5" font-weight="800">先定文字規格再生圖或畫圖</text>
+  <text x="660" y="326" class="f" fill="#52525B" font-size="12">• 封面企劃 3 概念 ＋ 五欄需求單</text>
+  <text x="660" y="346" class="f" fill="#52525B" font-size="12">• 資訊圖表先寫 1 句結論與分鏡</text>
+</svg>

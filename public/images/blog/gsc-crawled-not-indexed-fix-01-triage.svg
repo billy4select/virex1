@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="s6-t s6-d">
+  <title id="s6-t">GSC 索引與排名診斷分流圖：先分清未收錄還是有收錄無流量</title>
+  <desc id="s6-d">以決策分流呈現文章搜不到或沒流量時的排查順序：先用 GSC 網址審查確認索引狀態；若尚未收錄，依序檢查阻擋設定、Canonical、Sitemap、內部連結與獨立價值；若已收錄但無流量，則看 GSC 曝光與查詢字詞、對照前三名內容與檢查整站主題架構。</desc>
+  <defs><style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif; }
+      .bg { fill: #FFFBF5; }
+      .ink { fill: #18181B; }
+      .muted { fill: #52525B; }
+      .accent { fill: #EA580C; }
+      .card { fill: #FFFFFF; stroke: #18181B; stroke-width: 1.8; }
+      .card-focus { fill: #FFF3EB; stroke: #EA580C; stroke-width: 2.2; }
+      .card-dark { fill: #18181B; }</style><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B" /></marker><marker id="arrow-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#EA580C" /></marker></defs>
+  <rect class="bg" width="960" height="360" rx="14" />
+  <rect x="36" y="28" width="6" height="26" rx="2" class="accent" />
+  <text x="52" y="48" class="font ink" font-size="18" font-weight="800">文章搜不到或沒流量？先用 GSC 分流「未收錄」與「無排名」</text>
+  <text x="924" y="47" text-anchor="end" class="font muted" font-size="12" font-weight="600">診斷分流圖</text>
+
+  <!-- Start node -->
+  <rect x="36" y="114" width="212" height="148" rx="12" class="card-dark" />
+  <rect x="54" y="132" width="84" height="22" rx="11" fill="#FBBF24" />
+  <text x="96" y="147" text-anchor="middle" class="font ink" font-size="11.5" font-weight="800">第一步診斷</text>
+  <text x="54" y="182" class="font" fill="#FFFFFF" font-size="15.5" font-weight="800">打開 GSC 網址審查</text>
+  <text x="54" y="208" class="font" fill="#D4D4D8" font-size="12.5">確認網頁目前是否已</text>
+  <text x="54" y="228" class="font" fill="#D4D4D8" font-size="12.5">被抓取並建立索引，</text>
+  <text x="54" y="248" class="font" fill="#FBBF24" font-size="12" font-weight="700">先別急著整篇重寫</text>
+
+  <!-- Branches -->
+  <path d="M 248 164 L 292 164 L 292 132 L 336 132" fill="none" stroke="#EA580C" stroke-width="2.2" marker-end="url(#arrow-o)" />
+  <path d="M 248 212 L 292 212 L 292 252 L 336 252" fill="none" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Branch A: Not indexed -->
+  <rect x="344" y="80" width="580" height="106" rx="12" class="card-focus" />
+  <rect x="362" y="96" width="88" height="22" rx="11" class="accent" />
+  <text x="406" y="111" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">情況 A 未收錄</text>
+  <text x="462" y="112" class="font ink" font-size="14.5" font-weight="800">先排除技術阻擋與重複，再補內鏈與獨立價值</text>
+  <text x="362" y="140" class="font muted" font-size="12.5">• 確認是否被 noindex／robots.txt 擋住、Canonical 是否指向主要網址</text>
+  <text x="362" y="162" class="font muted" font-size="12.5">• 確認有列入 Sitemap、站內有其他文章連向它，排除低價值或高度重複內容</text>
+
+  <!-- Branch B: Indexed but no traffic -->
+  <rect x="344" y="200" width="580" height="106" rx="12" class="card" />
+  <rect x="362" y="216" width="112" height="22" rx="11" fill="#18181B" />
+  <text x="418" y="231" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">情況 B 已收錄無流量</text>
+  <text x="486" y="232" class="font ink" font-size="14.5" font-weight="800">看成效報表查詢字詞、前三名切角與整站架構</text>
+  <text x="362" y="260" class="font muted" font-size="12.5">• 看 GSC 曝光、點擊與實際查詢字詞，核對搜尋意圖與目前前三名都在寫什麼</text>
+  <text x="362" y="282" class="font muted" font-size="12.5">• 同步檢視整站主題是否形成知識集群（可用 AI 輔助盤點，再以 GSC 數據驗證）</text>
+
+  <!-- Bottom note -->
+  <text x="480" y="338" text-anchor="middle" class="font muted" font-size="12" font-weight="600">提醒：抓取（Crawling）不等於索引（Indexing），已被收錄也不代表一定會出現在所有相關搜尋結果中。</text>
+</svg>

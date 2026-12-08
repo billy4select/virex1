@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" width="960" height="390" role="img" aria-labelledby="t-awe d-awe">
+  <title id="t-awe">AI 工作效率的真實成本：四項隱性時間與 0 到 1、1 到 100 任務差異</title>
+  <desc id="d-awe">上半部拆解使用 AI 完成一項工作的實際時間成本，除了生成速度還包含準備、溝通、檢查與修改四項隱性時間；下半部對照從 0 到 1 與從 1 到 100 的任務差異，提醒以完整交付成本判斷是否真的提升效率。</desc>
+  <defs>
+    <style>.f{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+    <marker id="arr-awe" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EA580C"/>
+    </marker>
+  </defs>
+  <rect width="960" height="390" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="26" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="46" class="f" fill="#18181B" font-size="18" font-weight="800">判斷 AI 有沒有提速：不能只看生成幾分鐘，要算完整交付成本</text>
+  <text x="52" y="68" class="f" fill="#52525B" font-size="12.5">產出和完成是兩回事，省下的時間常在前後溝通與修改被吃掉</text>
+
+  <!-- Top row: 4 hidden costs -->
+  <rect x="36" y="88" width="206" height="106" rx="10" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <text x="52" y="114" class="f" fill="#EA580C" font-size="12" font-weight="800">成本 01</text>
+  <text x="52" y="138" class="f" fill="#18181B" font-size="15.5" font-weight="800">準備時間</text>
+  <text x="52" y="160" class="f" fill="#52525B" font-size="12">整理需求與背景資料</text>
+  <text x="52" y="178" class="f" fill="#52525B" font-size="12">讓 AI 知道要處理什麼</text>
+  <line x1="242" y1="141" x2="262" y2="141" stroke="#EA580C" stroke-width="2" marker-end="url(#arr-awe)"/>
+
+  <rect x="266" y="88" width="206" height="106" rx="10" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <text x="282" y="114" class="f" fill="#EA580C" font-size="12" font-weight="800">成本 02</text>
+  <text x="282" y="138" class="f" fill="#18181B" font-size="15.5" font-weight="800">溝通時間</text>
+  <text x="282" y="160" class="f" fill="#52525B" font-size="12">透過多次來回對話</text>
+  <text x="282" y="178" class="f" fill="#52525B" font-size="12">確認方向與產出方式</text>
+  <line x1="472" y1="141" x2="492" y2="141" stroke="#EA580C" stroke-width="2" marker-end="url(#arr-awe)"/>
+
+  <rect x="496" y="88" width="206" height="106" rx="10" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <text x="512" y="114" class="f" fill="#EA580C" font-size="12" font-weight="800">成本 03</text>
+  <text x="512" y="138" class="f" fill="#18181B" font-size="15.5" font-weight="800">檢查時間</text>
+  <text x="512" y="160" class="f" fill="#52525B" font-size="12">確認內容是否正確</text>
+  <text x="512" y="178" class="f" fill="#52525B" font-size="12">檢查有無遺漏或偏題</text>
+  <line x1="702" y1="141" x2="722" y2="141" stroke="#EA580C" stroke-width="2" marker-end="url(#arr-awe)"/>
+
+  <rect x="726" y="88" width="198" height="106" rx="10" fill="#FFF3EB" stroke="#EA580C" stroke-width="2"/>
+  <text x="742" y="114" class="f" fill="#EA580C" font-size="12" font-weight="800">成本 04</text>
+  <text x="742" y="138" class="f" fill="#18181B" font-size="15.5" font-weight="800">修改時間</text>
+  <text x="742" y="160" class="f" fill="#52525B" font-size="12">調整文字、風格與細節</text>
+  <text x="742" y="178" class="f" fill="#EA580C" font-size="12" font-weight="700">直到符合實際交付標準</text>
+
+  <!-- Bottom comparison: 0->1 vs 1->100 -->
+  <rect x="36" y="216" width="434" height="148" rx="12" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1.5"/>
+  <rect x="54" y="232" width="116" height="22" rx="11" fill="#52525B"/>
+  <text x="112" y="247" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">從 0 到 1（較難）</text>
+  <text x="54" y="278" class="f" fill="#18181B" font-size="15" font-weight="800">無資料直接叫 AI 產出全文</text>
+  <text x="54" y="302" class="f" fill="#52525B" font-size="12.5">• AI 需自行猜方向、架構與觀點，容易偏離本意</text>
+  <text x="54" y="324" class="f" fill="#52525B" font-size="12.5">• 高度依賴個人風格、真實經驗與情緒價值時難一次到位</text>
+  <text x="54" y="346" class="f" fill="#18181B" font-size="12.5" font-weight="700">• 建議先請 AI 說明做法與所需資料，確認方向再執行</text>
+
+  <rect x="490" y="216" width="434" height="148" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2"/>
+  <rect x="508" y="232" width="128" height="22" rx="11" fill="#FBBF24"/>
+  <text x="572" y="247" text-anchor="middle" class="f" fill="#18181B" font-size="11.5" font-weight="800">從 1 到 100（較易）</text>
+  <text x="508" y="278" class="f" fill="#FFFFFF" font-size="15" font-weight="800">已有初稿、想法或明確基礎</text>
+  <text x="508" y="302" class="f" fill="#D4D4D8" font-size="12.5">• 請 AI 調整文字、整理段落與補足結構，修改成本低</text>
+  <text x="508" y="324" class="f" fill="#D4D4D8" font-size="12.5">• 只要答案正確、資訊完整就能交付的任務空間較大</text>
+  <text x="508" y="346" class="f" fill="#FBBF24" font-size="12.5" font-weight="700">• 判斷關鍵：整體時間是否真的減少且品質達標</text>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="t-l03 d-l03">
+  <title id="t-l03">用訪談建立 AI 工作角色的五步實戰循環</title>
+  <desc id="d-l03">呈現建立單一 AI 工作角色的五個步驟：先定角色大方向、讓 AI 一問一答訪談你產出初步說明書、直接拿去跑真實任務、依結果回頭請 AI 修正並再跑一次，流程順了再存成 .md 或 .txt 跨工具使用。</desc>
+  <defs>
+    <style>.f{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+    <marker id="arr-l03" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/>
+    </marker>
+    <marker id="arr-l03-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EA580C"/>
+    </marker>
+  </defs>
+  <rect width="960" height="360" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="26" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="46" class="f" fill="#18181B" font-size="18" font-weight="800">AI 工作角色不用一次寫到完美：訪談 → 實跑 → 修正 → 定稿</text>
+  <text x="52" y="68" class="f" fill="#52525B" font-size="12.5">先練穩一個真正需要的角色，不要一開始就急著建立一整支未測試的 AI 團隊</text>
+
+  <!-- 5 steps across 888px: 5*160 + 4*22 = 888 -->
+  <!-- Step 1 -->
+  <rect x="36" y="92" width="160" height="162" rx="10" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <rect x="48" y="106" width="52" height="20" rx="10" fill="#18181B"/>
+  <text x="74" y="120" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">Step 1</text>
+  <text x="48" y="148" class="f" fill="#18181B" font-size="14.5" font-weight="800">定角色大方向</text>
+  <text x="48" y="172" class="f" fill="#52525B" font-size="12">先確認想解決的</text>
+  <text x="48" y="190" class="f" fill="#52525B" font-size="12">工作類型與角色</text>
+  <text x="48" y="214" class="f" fill="#52525B" font-size="11.5">不必先想完細節</text>
+  <line x1="196" y1="173" x2="214" y2="173" stroke="#18181B" stroke-width="2" marker-end="url(#arr-l03)"/>
+
+  <!-- Step 2 -->
+  <rect x="218" y="92" width="160" height="162" rx="10" fill="#FFF3EB" stroke="#EA580C" stroke-width="2"/>
+  <rect x="230" y="106" width="52" height="20" rx="10" fill="#EA580C"/>
+  <text x="256" y="120" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">Step 2</text>
+  <text x="230" y="148" class="f" fill="#18181B" font-size="14.5" font-weight="800">讓 AI 訪問你</text>
+  <text x="230" y="172" class="f" fill="#52525B" font-size="12">一問一答釐清</text>
+  <text x="230" y="190" class="f" fill="#52525B" font-size="12">任務、格式與限制</text>
+  <text x="230" y="214" class="f" fill="#EA580C" font-size="11.5" font-weight="700">產出初步說明書</text>
+  <line x1="378" y1="173" x2="396" y2="173" stroke="#18181B" stroke-width="2" marker-end="url(#arr-l03)"/>
+
+  <!-- Step 3 -->
+  <rect x="400" y="92" width="160" height="162" rx="10" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <rect x="412" y="106" width="52" height="20" rx="10" fill="#18181B"/>
+  <text x="438" y="120" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">Step 3</text>
+  <text x="412" y="148" class="f" fill="#18181B" font-size="14.5" font-weight="800">先拿去實跑</text>
+  <text x="412" y="172" class="f" fill="#52525B" font-size="12">直接跑真實任務</text>
+  <text x="412" y="190" class="f" fill="#52525B" font-size="12">觀察範圍、流程與</text>
+  <text x="412" y="208" class="f" fill="#52525B" font-size="12">格式哪裡卡住</text>
+  <line x1="560" y1="173" x2="578" y2="173" stroke="#18181B" stroke-width="2" marker-end="url(#arr-l03)"/>
+
+  <!-- Step 4 -->
+  <rect x="582" y="92" width="160" height="162" rx="10" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <rect x="594" y="106" width="52" height="20" rx="10" fill="#18181B"/>
+  <text x="620" y="120" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">Step 4</text>
+  <text x="594" y="148" class="f" fill="#18181B" font-size="14.5" font-weight="800">依結果改設定</text>
+  <text x="594" y="172" class="f" fill="#52525B" font-size="12">指出不符期待處</text>
+  <text x="594" y="190" class="f" fill="#52525B" font-size="12">請 AI 修改原設定</text>
+  <text x="594" y="214" class="f" fill="#EA580C" font-size="11.5" font-weight="700">改完記得再跑一次</text>
+  <line x1="742" y1="173" x2="760" y2="173" stroke="#18181B" stroke-width="2" marker-end="url(#arr-l03)"/>
+
+  <!-- Step 5 -->
+  <rect x="764" y="92" width="160" height="162" rx="10" fill="#18181B" stroke="#18181B" stroke-width="2"/>
+  <rect x="776" y="106" width="52" height="20" rx="10" fill="#FBBF24"/>
+  <text x="802" y="120" text-anchor="middle" class="f" fill="#18181B" font-size="11.5" font-weight="800">Step 5</text>
+  <text x="776" y="148" class="f" fill="#FFFFFF" font-size="14.5" font-weight="800">定稿跨工具存</text>
+  <text x="776" y="172" class="f" fill="#D4D4D8" font-size="12">流程順了再存成</text>
+  <text x="776" y="190" class="f" fill="#D4D4D8" font-size="12">.md 或 .txt 文件</text>
+  <text x="776" y="214" class="f" fill="#FBBF24" font-size="11.5" font-weight="700">換工具仍須再實測</text>
+
+  <!-- Feedback loop arrow from Step 4 back to Step 3 -->
+  <path d="M 662 254 L 662 276 L 480 276 L 480 258" fill="none" stroke="#EA580C" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arr-l03-o)"/>
+  <text x="571" y="292" text-anchor="middle" class="f" fill="#EA580C" font-size="12" font-weight="700">不符期待就反覆調整再測試，不必重開新角色</text>
+
+  <!-- Footer -->
+  <rect x="36" y="308" width="888" height="34" rx="8" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1.5"/>
+  <text x="480" y="330" text-anchor="middle" class="f" fill="#18181B" font-size="12.5" font-weight="700">分工原則：若一個 AI 就能完成工作，就不必刻意拆成多個角色增加除錯與溝通成本</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="960" height="350" role="img" aria-labelledby="s1-t s1-d">
+  <title id="s1-t">SEO 運作四個階段：爬取、索引、排序、呈現</title>
+  <desc id="s1-d">以四階段流程圖呈現 Google 處理網頁的順序：爬取找到網頁、索引理解並收錄內容、排序決定更符合搜尋需求的網頁，最後在搜尋結果頁呈現讓使用者決定是否點擊，並標示收錄不等於有流量的提醒。</desc>
+  <defs><style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif; }
+      .bg { fill: #FFFBF5; }
+      .ink { fill: #18181B; }
+      .muted { fill: #52525B; }
+      .accent { fill: #EA580C; }
+      .card { fill: #FFFFFF; stroke: #18181B; stroke-width: 1.8; }
+      .card-focus { fill: #FFF3EB; stroke: #EA580C; stroke-width: 2.2; }
+      .card-dark { fill: #18181B; }</style><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B" /></marker></defs>
+  <rect class="bg" width="960" height="350" rx="14" />
+  <rect x="36" y="28" width="6" height="26" rx="2" class="accent" />
+  <text x="52" y="48" class="font ink" font-size="18" font-weight="800">Google 處理網頁的四個階段：爬取 → 索引 → 排序 → 呈現</text>
+  <text x="924" y="47" text-anchor="end" class="font muted" font-size="12" font-weight="600">四階段流程圖</text>
+
+  <!-- 4 cards: w=198, gap=32 => 198*4 + 32*3 = 888 (x=36, 266, 496, 726) -->
+  <rect x="36" y="84" width="198" height="176" rx="12" class="card" />
+  <rect x="54" y="100" width="66" height="22" rx="11" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1" />
+  <text x="87" y="115" text-anchor="middle" class="font ink" font-size="11.5" font-weight="700">階段 01</text>
+  <text x="54" y="150" class="font ink" font-size="15.5" font-weight="800">爬取 Crawling</text>
+  <text x="54" y="178" class="font muted" font-size="12.5">找到你的網頁</text>
+  <text x="54" y="200" class="font muted" font-size="12.5">透過連結與 Sitemap</text>
+  <text x="54" y="222" class="font muted" font-size="12.5">發現網頁存在並讀取</text>
+
+  <line x1="234" y1="172" x2="260" y2="172" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+
+  <rect x="266" y="84" width="198" height="176" rx="12" class="card" />
+  <rect x="284" y="100" width="66" height="22" rx="11" fill="#18181B" />
+  <text x="317" y="115" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">階段 02</text>
+  <text x="284" y="150" class="font ink" font-size="15.5" font-weight="800">索引 Indexing</text>
+  <text x="284" y="178" class="font muted" font-size="12.5">理解並收錄網頁</text>
+  <text x="284" y="200" class="font muted" font-size="12.5">分析主題與內容架構</text>
+  <text x="284" y="222" class="font muted" font-size="12.5">整理放進搜尋資料庫</text>
+
+  <line x1="464" y1="172" x2="490" y2="172" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+
+  <rect x="496" y="84" width="198" height="176" rx="12" class="card-focus" />
+  <rect x="514" y="100" width="66" height="22" rx="11" class="accent" />
+  <text x="547" y="115" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">階段 03</text>
+  <text x="514" y="150" class="font ink" font-size="15.5" font-weight="800">排序 Ranking</text>
+  <text x="514" y="178" class="font muted" font-size="12.5">比對搜尋需求</text>
+  <text x="514" y="200" class="font muted" font-size="12.5">評估相關性與可信度</text>
+  <text x="514" y="222" class="font accent" font-size="12.5" font-weight="700">決定結果頁先後順序</text>
+
+  <line x1="694" y1="172" x2="720" y2="172" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+
+  <rect x="726" y="84" width="198" height="176" rx="12" class="card-dark" />
+  <rect x="744" y="100" width="66" height="22" rx="11" fill="#FBBF24" />
+  <text x="777" y="115" text-anchor="middle" class="font ink" font-size="11.5" font-weight="800">階段 04</text>
+  <text x="744" y="150" class="font" fill="#FFFFFF" font-size="15.5" font-weight="800">呈現 Serving</text>
+  <text x="744" y="178" class="font" fill="#D4D4D8" font-size="12.5">出現在搜尋結果頁</text>
+  <text x="744" y="200" class="font" fill="#D4D4D8" font-size="12.5">標題與摘要影響判斷</text>
+  <text x="744" y="222" class="font" fill="#FBBF24" font-size="12.5" font-weight="700">由使用者決定點擊</text>
+
+  <rect x="36" y="280" width="888" height="46" rx="10" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1.4" />
+  <text x="56" y="308" class="font ink" font-size="13" font-weight="800">核心觀念：</text>
+  <text x="128" y="308" class="font muted" font-size="13">網頁被「收錄（索引）」只代表進入資料庫，不代表一定有排名或搜尋流量；四個階段須分別排查。</text>
+</svg>

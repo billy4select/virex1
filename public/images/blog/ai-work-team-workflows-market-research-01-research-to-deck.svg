@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="t-wmr d-wmr">
+  <title id="t-wmr">AI 市場研究到提案簡報五步工作流與七欄位交接架構</title>
+  <desc id="d-wmr">呈現從市場研究到拍板提案的五步分工：人類定義決策問題與範圍、AI 研究員找可查證來源與反例、透過七欄位摘要交接給分析師比較差異、簡報企劃排三幕大綱與 Action Title，最後人類抽查來源連結拍板。</desc>
+  <defs>
+    <style>.f{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+    <marker id="arr-wmr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/>
+    </marker>
+  </defs>
+  <rect width="960" height="360" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="26" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="46" class="f" fill="#18181B" font-size="18" font-weight="800">AI 市場研究到提案簡報五步架構：找證據、抓差異、排架構切開做</text>
+  <text x="52" y="68" class="f" fill="#52525B" font-size="12.5">不要一句「幫我做一份市場報告」一步到位，每條資料強制附來源與日期</text>
+
+  <!-- 5 steps across 888px: 5*160 + 4*22 = 888 -->
+  <rect x="36" y="92" width="160" height="166" rx="10" fill="#FFF3EB" stroke="#EA580C" stroke-width="2"/>
+  <rect x="48" y="106" width="76" height="20" rx="10" fill="#EA580C"/>
+  <text x="86" y="120" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">01 人類定義</text>
+  <text x="48" y="148" class="f" fill="#18181B" font-size="14" font-weight="800">決策問題與範圍</text>
+  <text x="48" y="172" class="f" fill="#52525B" font-size="11.5">確認要回答什麼決策</text>
+  <text x="48" y="190" class="f" fill="#52525B" font-size="11.5">限定市場、地區、</text>
+  <text x="48" y="208" class="f" fill="#52525B" font-size="11.5">時間與不處理範圍</text>
+  <line x1="196" y1="175" x2="214" y2="175" stroke="#18181B" stroke-width="2" marker-end="url(#arr-wmr)"/>
+
+  <rect x="218" y="92" width="160" height="166" rx="10" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <rect x="230" y="106" width="82" height="20" rx="10" fill="#18181B"/>
+  <text x="271" y="120" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">02 研究員</text>
+  <text x="230" y="148" class="f" fill="#18181B" font-size="14" font-weight="800">找證據與反例</text>
+  <text x="230" y="172" class="f" fill="#52525B" font-size="11.5">附來源、日期與可信</text>
+  <text x="230" y="190" class="f" fill="#52525B" font-size="11.5">無來源標「待確認」</text>
+  <text x="230" y="214" class="f" fill="#EA580C" font-size="11.5" font-weight="700">必列 1–2 個反例</text>
+  <line x1="378" y1="175" x2="396" y2="175" stroke="#18181B" stroke-width="2" marker-end="url(#arr-wmr)"/>
+
+  <rect x="400" y="92" width="160" height="166" rx="10" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <rect x="412" y="106" width="82" height="20" rx="10" fill="#18181B"/>
+  <text x="453" y="120" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">03 分析師</text>
+  <text x="412" y="148" class="f" fill="#18181B" font-size="14" font-weight="800">七欄交接抓差異</text>
+  <text x="412" y="172" class="f" fill="#52525B" font-size="11.5">競品固定 5 維度比較</text>
+  <text x="412" y="190" class="f" fill="#52525B" font-size="11.5">訪談嚴格分離原話</text>
+  <text x="412" y="208" class="f" fill="#52525B" font-size="11.5">引述與分析推論</text>
+  <line x1="560" y1="175" x2="578" y2="175" stroke="#18181B" stroke-width="2" marker-end="url(#arr-wmr)"/>
+
+  <rect x="582" y="92" width="160" height="166" rx="10" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <rect x="594" y="106" width="88" height="20" rx="10" fill="#18181B"/>
+  <text x="638" y="120" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">04 簡報企劃</text>
+  <text x="594" y="148" class="f" fill="#18181B" font-size="14" font-weight="800">先排三幕架構</text>
+  <text x="594" y="172" class="f" fill="#52525B" font-size="11.5">現況→選項→建議</text>
+  <text x="594" y="190" class="f" fill="#52525B" font-size="11.5">每頁 1 句 Action Title</text>
+  <text x="594" y="214" class="f" fill="#18181B" font-size="11.5" font-weight="700">刪掉沒證據的廢頁</text>
+  <line x1="742" y1="175" x2="760" y2="175" stroke="#18181B" stroke-width="2" marker-end="url(#arr-wmr)"/>
+
+  <rect x="764" y="92" width="160" height="166" rx="10" fill="#18181B" stroke="#18181B" stroke-width="2"/>
+  <rect x="776" y="106" width="76" height="20" rx="10" fill="#FBBF24"/>
+  <text x="814" y="120" text-anchor="middle" class="f" fill="#18181B" font-size="11.5" font-weight="800">05 人類拍板</text>
+  <text x="776" y="148" class="f" fill="#FFFFFF" font-size="14" font-weight="800">抽查來源定案</text>
+  <text x="776" y="172" class="f" fill="#D4D4D8" font-size="11.5">三分鐘抽點 3–5 連結</text>
+  <text x="776" y="190" class="f" fill="#D4D4D8" font-size="11.5">核對日期與原文數據</text>
+  <text x="776" y="214" class="f" fill="#FBBF24" font-size="11.5" font-weight="700">再進簡報工具排版</text>
+
+  <!-- Footer: 7-field handoff -->
+  <rect x="36" y="278" width="888" height="60" rx="10" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1.5"/>
+  <text x="54" y="302" class="f" fill="#EA580C" font-size="12.5" font-weight="800">跨角色交接防呆｜七欄位摘要（避免重讀上萬字）：</text>
+  <text x="54" y="324" class="f" fill="#18181B" font-size="12.5">工作任務 ／ 已完成項目 ／ 核心發現 ／ 來源清單 ／ 反例與風險 ／ 尚未確認資訊 ／ 需要下一位完成的事</text>
+</svg>

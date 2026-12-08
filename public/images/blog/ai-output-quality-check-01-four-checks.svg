@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="t-aqc d-aqc">
+  <title id="t-aqc">AI 產出查證與交付前四道把關順序</title>
+  <desc id="d-aqc">呈現使用 AI 前後的四個把關重點：先守住公司機密與客戶資料一律不貼的紅線、以終為始確認是否解決問題、不符需求時開新視窗換方法或自行修改局部錯誤，以及不確定對錯時跨 AI 比對並回頭查原理。</desc>
+  <defs>
+    <style>.f{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;}</style>
+    <marker id="arr-aqc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B"/>
+    </marker>
+  </defs>
+  <rect width="960" height="360" rx="14" fill="#FFFBF5"/>
+  <rect x="36" y="26" width="6" height="26" rx="2" fill="#EA580C"/>
+  <text x="52" y="46" class="f" fill="#18181B" font-size="18" font-weight="800">AI 產出查證四道把關：先守資料安全，再以終為始核對結果</text>
+  <text x="52" y="68" class="f" fill="#52525B" font-size="12.5">文字看起來完整不代表能用，最後交付仍由人負責判斷</text>
+
+  <!-- Card 1: Red line -->
+  <rect x="36" y="90" width="202" height="190" rx="12" fill="#FEE2E2" stroke="#B91C1C" stroke-width="2"/>
+  <rect x="52" y="106" width="84" height="22" rx="11" fill="#B91C1C"/>
+  <text x="94" y="121" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">01 投餵前紅線</text>
+  <text x="52" y="152" class="f" fill="#18181B" font-size="15" font-weight="800">機密與客資不貼</text>
+  <text x="52" y="178" class="f" fill="#52525B" font-size="12">• 公司機密與客戶資料</text>
+  <text x="52" y="198" class="f" fill="#52525B" font-size="12">  全部不提供給 AI</text>
+  <text x="52" y="222" class="f" fill="#B91C1C" font-size="12" font-weight="700">• 僅用公開或自整理素材</text>
+  <text x="52" y="242" class="f" fill="#B91C1C" font-size="12" font-weight="700">• 由使用者自己負責把關</text>
+  <line x1="238" y1="185" x2="262" y2="185" stroke="#18181B" stroke-width="2" marker-end="url(#arr-aqc)"/>
+
+  <!-- Card 2 -->
+  <rect x="266" y="90" width="202" height="190" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <rect x="282" y="106" width="84" height="22" rx="11" fill="#18181B"/>
+  <text x="324" y="121" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">02 以終為始</text>
+  <text x="282" y="152" class="f" fill="#18181B" font-size="15" font-weight="800">看有無解決問題</text>
+  <text x="282" y="178" class="f" fill="#52525B" font-size="12">• 先對照原本想完成的事</text>
+  <text x="282" y="198" class="f" fill="#52525B" font-size="12">• 結果符合或不符合</text>
+  <text x="282" y="218" class="f" fill="#52525B" font-size="12">  往往一翻兩瞪眼</text>
+  <text x="282" y="242" class="f" fill="#EA580C" font-size="12" font-weight="700">• 不靠漂亮排版自我安慰</text>
+  <line x1="468" y1="185" x2="492" y2="185" stroke="#18181B" stroke-width="2" marker-end="url(#arr-aqc)"/>
+
+  <!-- Card 3 -->
+  <rect x="496" y="90" width="202" height="190" rx="12" fill="#FFF3EB" stroke="#EA580C" stroke-width="2"/>
+  <rect x="512" y="106" width="84" height="22" rx="11" fill="#EA580C"/>
+  <text x="554" y="121" text-anchor="middle" class="f" fill="#FFFFFF" font-size="11.5" font-weight="800">03 修正策略</text>
+  <text x="512" y="152" class="f" fill="#18181B" font-size="15" font-weight="800">分流重問或自改</text>
+  <text x="512" y="178" class="f" fill="#18181B" font-size="12" font-weight="700">方向／結果不符：</text>
+  <text x="512" y="198" class="f" fill="#52525B" font-size="12">• 換方法開新視窗重問</text>
+  <text x="512" y="222" class="f" fill="#18181B" font-size="12" font-weight="700">達標但有局部錯誤：</text>
+  <text x="512" y="242" class="f" fill="#EA580C" font-size="12" font-weight="700">• 自己檢查修改不靠重查</text>
+  <line x1="698" y1="185" x2="722" y2="185" stroke="#18181B" stroke-width="2" marker-end="url(#arr-aqc)"/>
+
+  <!-- Card 4 -->
+  <rect x="726" y="90" width="198" height="190" rx="12" fill="#18181B" stroke="#18181B" stroke-width="2"/>
+  <rect x="742" y="106" width="84" height="22" rx="11" fill="#FBBF24"/>
+  <text x="784" y="121" text-anchor="middle" class="f" fill="#18181B" font-size="11.5" font-weight="800">04 陌生領域</text>
+  <text x="742" y="152" class="f" fill="#FFFFFF" font-size="15" font-weight="800">跨 AI 比對與查理</text>
+  <text x="742" y="178" class="f" fill="#D4D4D8" font-size="12">• 同題拿去問其他 AI</text>
+  <text x="742" y="198" class="f" fill="#D4D4D8" font-size="12">• 答案一致較可參考</text>
+  <text x="742" y="222" class="f" fill="#FBBF24" font-size="12" font-weight="700">• 若分歧或看不懂：</text>
+  <text x="742" y="242" class="f" fill="#FBBF24" font-size="12" font-weight="700">  回頭查基本原理與邏輯</text>
+
+  <!-- Footer -->
+  <rect x="36" y="298" width="888" height="40" rx="10" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1.5"/>
+  <text x="480" y="323" text-anchor="middle" class="f" fill="#18181B" font-size="13" font-weight="700">核心底線：AI 可以協助完成工作，但連原理都不懂時，完整答案不代表自己知道它對不對</text>
+</svg>

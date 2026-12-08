@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="b6-t b6-d">
+  <title id="b6-t">MVP 產品需求驗證與損益兩平評估五關卡</title>
+  <desc id="b6-d">呈現正式投入開發新產品前的五關評估：確認自身興趣與能力、確認其他人也有此問題、確認有人願意付錢、用 MVP 以較低成本取得真實市場反應，並透過損益兩平計算出打平門檻再決定投入上限。</desc>
+  <defs><style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif; }
+      .bg { fill: #FFFBF5; }
+      .ink { fill: #18181B; }
+      .muted { fill: #52525B; }
+      .accent { fill: #EA580C; }
+      .card { fill: #FFFFFF; stroke: #18181B; stroke-width: 1.8; }
+      .card-focus { fill: #FFF3EB; stroke: #EA580C; stroke-width: 2.2; }
+      .card-dark { fill: #18181B; }</style><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B" /></marker></defs>
+  <rect class="bg" width="960" height="360" rx="14" />
+  <rect x="36" y="28" width="6" height="26" rx="2" class="accent" />
+  <text x="52" y="48" class="font ink" font-size="18" font-weight="800">點子值不值得投入？先跑 MVP 測市場反應，再算損益兩平</text>
+  <text x="924" y="47" text-anchor="end" class="font muted" font-size="12" font-weight="600">五關驗證圖</text>
+
+  <!-- 5 cards w=152, gap=32 -->
+  <rect x="36" y="84" width="152" height="176" rx="10" class="card" />
+  <rect x="52" y="100" width="54" height="22" rx="11" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1" />
+  <text x="79" y="115" text-anchor="middle" class="font ink" font-size="11.5" font-weight="700">關卡 01</text>
+  <text x="52" y="148" class="font ink" font-size="14.5" font-weight="800">興趣與能力</text>
+  <text x="52" y="176" class="font muted" font-size="12.5">先確認自己有沒</text>
+  <text x="52" y="198" class="font muted" font-size="12.5">有興趣投入、具</text>
+  <text x="52" y="220" class="font muted" font-size="12.5">不具備執行條件</text>
+  <line x1="188" y1="172" x2="214" y2="172" stroke="#18181B" stroke-width="1.8" marker-end="url(#arrow)" />
+
+  <rect x="220" y="84" width="152" height="176" rx="10" class="card" />
+  <rect x="236" y="100" width="54" height="22" rx="11" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1" />
+  <text x="263" y="115" text-anchor="middle" class="font ink" font-size="11.5" font-weight="700">關卡 02</text>
+  <text x="236" y="148" class="font ink" font-size="14.5" font-weight="800">他人也有這問題</text>
+  <text x="236" y="176" class="font muted" font-size="12.5">確認不是只有自</text>
+  <text x="236" y="198" class="font muted" font-size="12.5">己遇到，觀察市</text>
+  <text x="236" y="220" class="font muted" font-size="12.5">場既有替代產品</text>
+  <line x1="372" y1="172" x2="398" y2="172" stroke="#18181B" stroke-width="1.8" marker-end="url(#arrow)" />
+
+  <rect x="404" y="84" width="152" height="176" rx="10" class="card" />
+  <rect x="420" y="100" width="54" height="22" rx="11" fill="#18181B" />
+  <text x="447" y="115" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">關卡 03</text>
+  <text x="420" y="148" class="font ink" font-size="14.5" font-weight="800">確認付費意願</text>
+  <text x="420" y="176" class="font muted" font-size="12.5">有人需要不代表</text>
+  <text x="420" y="198" class="font muted" font-size="12.5">願意付錢，也要</text>
+  <text x="420" y="220" class="font muted" font-size="12.5">檢視信任與阻力</text>
+  <line x1="556" y1="172" x2="582" y2="172" stroke="#18181B" stroke-width="1.8" marker-end="url(#arrow)" />
+
+  <rect x="588" y="84" width="152" height="176" rx="10" class="card-focus" />
+  <rect x="604" y="100" width="54" height="22" rx="11" class="accent" />
+  <text x="631" y="115" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">關卡 04</text>
+  <text x="604" y="148" class="font ink" font-size="14.5" font-weight="800">用 MVP 低成本測</text>
+  <text x="604" y="176" class="font muted" font-size="12.5">先做出最小可行</text>
+  <text x="604" y="198" class="font muted" font-size="12.5">版本，用低成本</text>
+  <text x="604" y="220" class="font accent" font-size="12.5" font-weight="700">取得真實反應</text>
+  <line x1="740" y1="172" x2="766" y2="172" stroke="#18181B" stroke-width="1.8" marker-end="url(#arrow)" />
+
+  <rect x="772" y="84" width="152" height="176" rx="10" class="card-dark" />
+  <rect x="788" y="100" width="66" height="22" rx="11" fill="#FBBF24" />
+  <text x="821" y="115" text-anchor="middle" class="font ink" font-size="11.5" font-weight="800">關卡 05</text>
+  <text x="788" y="148" class="font" fill="#FFFFFF" font-size="14.5" font-weight="800">算損益兩平點</text>
+  <text x="788" y="176" class="font" fill="#D4D4D8" font-size="12.5">算清至少賣幾份</text>
+  <text x="788" y="198" class="font" fill="#D4D4D8" font-size="12.5">才能打平成本，</text>
+  <text x="788" y="220" class="font" fill="#FBBF24" font-size="12.5" font-weight="700">再定時間金錢上限</text>
+
+  <rect x="36" y="280" width="888" height="52" rx="10" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1.4" />
+  <text x="56" y="303" class="font ink" font-size="12.5" font-weight="800">核心原則：先做出市場反應，再決定要不要放大投入</text>
+  <text x="56" y="323" class="font muted" font-size="12">若有人看到卻不買，先回頭排查需求切中度、信任感與價格呈現，而不是直接埋頭加功能。</text>
+</svg>

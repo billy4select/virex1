@@ -71,6 +71,8 @@ matrixRole: diagnosis
 
 如果希望 AI 每次都能交付符合需求的內容，就需要建立一套流程，而不是每次都靠運氣。
 
+![AI 工作效率的真實成本：拆解準備、溝通、檢查與修改四項隱性時間，並比較從 0 到 1 與從 1 到 100 的任務差異](/images/blog/ai-work-efficiency-time-quality-cost-01-real-cost.svg)
+
 ## 使用 AI 工作，最好先確認做法與需要的資料
 
 我自己使用 AI 時，通常不會一開始就要求它直接產出最後成果。

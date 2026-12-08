@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" role="img" aria-labelledby="s9-t s9-d">
+  <title id="s9-t">業績下滑四段乘法排查順序：流量、轉換率、客單價與回購率</title>
+  <desc id="s9-d">以四段拆解呈現業績下滑時的排查順序：流量下降先找原本貢獻最大的來源、流量沒掉改查轉換率與結帳到達頁、客單價下降看實際銷售品項、回購率依商品特性評估週期；底部提醒確認自身流程沒問題後再對照外部市場與競品。</desc>
+  <defs><style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif; }
+      .bg { fill: #FFFBF5; }
+      .ink { fill: #18181B; }
+      .muted { fill: #52525B; }
+      .accent { fill: #EA580C; }
+      .card { fill: #FFFFFF; stroke: #18181B; stroke-width: 1.8; }
+      .card-focus { fill: #FFF3EB; stroke: #EA580C; stroke-width: 2.2; }
+      .card-dark { fill: #18181B; }</style></defs>
+  <rect class="bg" width="960" height="380" rx="14" />
+  <rect x="36" y="28" width="6" height="26" rx="2" class="accent" />
+  <text x="52" y="48" class="font ink" font-size="18" font-weight="800">業績下滑先查哪一段？拆解四個指標找出真正變化的位置</text>
+  <text x="924" y="47" text-anchor="end" class="font muted" font-size="12" font-weight="600">診斷架構圖</text>
+
+  <!-- Formula banner -->
+  <rect x="36" y="74" width="888" height="38" rx="8" class="card-dark" />
+  <text x="480" y="98" text-anchor="middle" class="font" fill="#FFFFFF" font-size="14" font-weight="800">業績  ＝  <tspan fill="#FBBF24">流量</tspan>  ×  <tspan fill="#FBBF24">轉換率</tspan>  ×  <tspan fill="#FBBF24">客單價</tspan>  ×  <tspan fill="#FBBF24">回購率</tspan>　（先看哪一段掉，再動哪一段）</text>
+
+  <!-- 4 cards: w=207, gap=20 (x=36, 263, 490, 717) -->
+  <rect x="36" y="128" width="207" height="160" rx="10" class="card-focus" />
+  <rect x="52" y="144" width="76" height="22" rx="11" class="accent" />
+  <text x="90" y="159" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">01 查流量</text>
+  <text x="52" y="192" class="font ink" font-size="14.5" font-weight="800">找最大貢獻來源</text>
+  <text x="52" y="218" class="font muted" font-size="12.5">先看原本帶來最多流</text>
+  <text x="52" y="238" class="font muted" font-size="12.5">量的管道是否下滑，</text>
+  <text x="52" y="258" class="font muted" font-size="12.5">不急著盲目加預算</text>
+
+  <rect x="263" y="128" width="207" height="160" rx="10" class="card" />
+  <rect x="279" y="144" width="84" height="22" rx="11" fill="#18181B" />
+  <text x="321" y="159" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">02 查轉換率</text>
+  <text x="279" y="192" class="font ink" font-size="14.5" font-weight="800">從結帳往回排查</text>
+  <text x="279" y="218" class="font muted" font-size="12.5">流量沒掉時，先查結</text>
+  <text x="279" y="238" class="font muted" font-size="12.5">帳流程與到達頁跳出</text>
+  <text x="279" y="258" class="font muted" font-size="12.5">率、說明與價格卡點</text>
+
+  <rect x="490" y="128" width="207" height="160" rx="10" class="card" />
+  <rect x="506" y="144" width="84" height="22" rx="11" fill="#18181B" />
+  <text x="548" y="159" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">03 查客單價</text>
+  <text x="506" y="192" class="font ink" font-size="14.5" font-weight="800">看實際銷售品項</text>
+  <text x="506" y="218" class="font muted" font-size="12.5">檢查是否主力高單品</text>
+  <text x="506" y="238" class="font muted" font-size="12.5">賣少或低價品占比拉</text>
+  <text x="506" y="258" class="font muted" font-size="12.5">高，依品項別處理</text>
+
+  <rect x="717" y="128" width="207" height="160" rx="10" class="card" />
+  <rect x="733" y="144" width="84" height="22" rx="11" fill="#18181B" />
+  <text x="775" y="159" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">04 查回購率</text>
+  <text x="733" y="192" class="font ink" font-size="14.5" font-weight="800">依商品特性看週期</text>
+  <text x="733" y="218" class="font muted" font-size="12.5">不同商品消費週期不</text>
+  <text x="733" y="238" class="font muted" font-size="12.5">同，不可套用單一標</text>
+  <text x="733" y="258" class="font muted" font-size="12.5">準，並檢視獲客結構</text>
+
+  <!-- Bottom external check -->
+  <rect x="36" y="304" width="888" height="50" rx="10" fill="#F4F4F5" stroke="#D4D4D8" stroke-width="1.4" />
+  <text x="56" y="334" class="font ink" font-size="13" font-weight="800">外部對照提醒：</text>
+  <text x="156" y="334" class="font muted" font-size="13">確認自身流量與結帳流程都沒問題後，再進一步比對整體市場景氣與競品動態，避免誤判原因。</text>
+</svg>

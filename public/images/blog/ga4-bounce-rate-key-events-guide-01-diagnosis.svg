@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="s7-t s7-d">
+  <title id="s7-t">GA4 跳出率高三大處理方向分流圖</title>
+  <desc id="s7-d">呈現看到 GA4 跳出率高時的診斷分流：先對照流量來源與網頁目的，分為情況一付費流量找錯人先調廣告來源、情況二免費流量多則補延伸閱讀與站內導引、情況三受眾對但不買則檢查商品頁說明與購買流程。</desc>
+  <defs><style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", Arial, sans-serif; }
+      .bg { fill: #FFFBF5; }
+      .ink { fill: #18181B; }
+      .muted { fill: #52525B; }
+      .accent { fill: #EA580C; }
+      .card { fill: #FFFFFF; stroke: #18181B; stroke-width: 1.8; }
+      .card-focus { fill: #FFF3EB; stroke: #EA580C; stroke-width: 2.2; }
+      .card-dark { fill: #18181B; }</style><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#18181B" /></marker><marker id="arrow-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#EA580C" /></marker></defs>
+  <rect class="bg" width="960" height="360" rx="14" />
+  <rect x="36" y="28" width="6" height="26" rx="2" class="accent" />
+  <text x="52" y="48" class="font ink" font-size="18" font-weight="800">GA4 跳出率高先別急著改網頁：先看流量來源與網頁目的</text>
+  <text x="924" y="47" text-anchor="end" class="font muted" font-size="12" font-weight="600">決策分流圖</text>
+
+  <rect x="36" y="120" width="212" height="154" rx="12" class="card-dark" />
+  <rect x="54" y="138" width="84" height="22" rx="11" fill="#FBBF24" />
+  <text x="96" y="153" text-anchor="middle" class="font ink" font-size="11.5" font-weight="800">排查起點</text>
+  <text x="54" y="188" class="font" fill="#FFFFFF" font-size="15.5" font-weight="800">看到跳出率偏高</text>
+  <text x="54" y="214" class="font" fill="#D4D4D8" font-size="12.5">先一起核對「流量來</text>
+  <text x="54" y="234" class="font" fill="#D4D4D8" font-size="12.5">源」與「網頁目的」，</text>
+  <text x="54" y="254" class="font" fill="#FBBF24" font-size="12" font-weight="700">再決定調來源或改頁</text>
+
+  <path d="M 248 172 L 292 172 L 292 117 L 336 117" fill="none" stroke="#EA580C" stroke-width="2.2" marker-end="url(#arrow-o)" />
+  <line x1="248" y1="201" x2="336" y2="201" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 248 230 L 292 230 L 292 287 L 336 287" fill="none" stroke="#18181B" stroke-width="2" marker-end="url(#arrow)" />
+
+  <rect x="344" y="80" width="580" height="74" rx="10" class="card-focus" />
+  <rect x="362" y="94" width="96" height="22" rx="11" class="accent" />
+  <text x="410" y="109" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">情況一｜付費</text>
+  <text x="470" y="110" class="font ink" font-size="14.5" font-weight="800">付費流量找錯人 → 先調整廣告來源與受眾</text>
+  <text x="362" y="137" class="font muted" font-size="12.5">廣告帶進不對的客群或期待有落差時，優先修正廣告受眾、素材與投放設定。</text>
+
+  <rect x="344" y="165" width="580" height="74" rx="10" class="card" />
+  <rect x="362" y="179" width="96" height="22" rx="11" fill="#18181B" />
+  <text x="410" y="194" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">情況二｜免費</text>
+  <text x="470" y="195" class="font ink" font-size="14.5" font-weight="800">免費流量多但看完就走 → 補站內導引與延伸閱讀</text>
+  <text x="362" y="222" class="font muted" font-size="12.5">訪客可能已看完答案，可透過相關文章、導覽動線或下一步入口延續瀏覽。</text>
+
+  <rect x="344" y="250" width="580" height="74" rx="10" class="card" />
+  <rect x="362" y="264" width="96" height="22" rx="11" fill="#52525B" />
+  <text x="410" y="279" text-anchor="middle" class="font" fill="#FFFFFF" font-size="11.5" font-weight="700">情況三｜轉換</text>
+  <text x="470" y="280" class="font ink" font-size="14.5" font-weight="800">受眾對但不買／不轉換 → 檢查商品頁與重要事件</text>
+  <text x="362" y="307" class="font muted" font-size="12.5">回頭檢視頁面資訊清楚度、信任訊號與結帳流程，並搭配 GA4 重要事件確認目標。</text>
+</svg>
