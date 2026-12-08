@@ -84,7 +84,7 @@ crossPillars:
 
 ## 發布前的三個快速自檢
 
-![文章與提案發布前的三個說服力快速自檢：一句話結論、最弱反論點與具體行動收尾](/images/blog/writing-persuasion-3-self-checks.svg)
+![文章與提案發布前的三個說服力自檢：經驗證據、適用邊界與段落邏輯](/images/blog/writing-persuasion-3-self-checks.svg)
 
 寫完先放十分鐘再回頭讀一遍，只檢查三件事：
 

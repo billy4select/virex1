@@ -19,13 +19,13 @@ const hasEvidence = Boolean(testedAt || testNotes || sources.length > 0);
 {
   hasEvidence && (
     <section
-      aria-label="實測方式與參考來源"
+      aria-label="內容依據與參考來源"
       class="not-prose mt-10 rounded-2xl border border-border bg-surface/65 p-5 sm:p-6"
       data-pagefind-ignore
     >
       <div class="flex items-center gap-2 text-xs font-bold tracking-[0.14em] text-primary">
         <Icon name="lucide:shield-check" class="h-4 w-4 shrink-0" aria-hidden="true" />
-        <span>實測方式與參考來源</span>
+        <span>內容依據與參考來源</span>
       </div>
 
       {
