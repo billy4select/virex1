@@ -758,14 +758,11 @@ function main() {
     if (!a.tags.length) missingFields.tags.push(a.slug);
   }
 
-  const generatedAt = new Date().toISOString();
-
   // -------------------------------------------------------------------------
   // 產物 1：data/knowledge-index.json
   // -------------------------------------------------------------------------
   const knowledgeIndex = {
     schemaVersion: '1.0.0',
-    generatedAt,
     siteUrl,
     sources: {
       blogDir: 'src/content/blog',
@@ -895,7 +892,6 @@ function main() {
 
   const articleGraph = {
     schemaVersion: '1.0.0',
-    generatedAt,
     note: 'explicitRelations 為文章內文實際存在的超連結；derivedRelations 為依分類、子主題、Pillar、系列、學習路線與共同標籤推導出的關聯，兩者明確分離。',
     stats: {
       nodeCount: nodes.length,

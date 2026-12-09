@@ -1,6 +1,5 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-09T07:31:15.344Z",
   "note": "explicitRelations 為文章內文實際存在的超連結；derivedRelations 為依分類、子主題、Pillar、系列、學習路線與共同標籤推導出的關聯，兩者明確分離。",
   "stats": {
     "nodeCount": 76,
