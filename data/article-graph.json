@@ -1,0 +1,5231 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-09T07:31:15.344Z",
+  "note": "explicitRelations 為文章內文實際存在的超連結；derivedRelations 為依分類、子主題、Pillar、系列、學習路線與共同標籤推導出的關聯，兩者明確分離。",
+  "stats": {
+    "nodeCount": 76,
+    "explicitArticleLinkEdgeCount": 322,
+    "explicitArticleLinkOccurrenceCount": 418,
+    "explicitTopicLinkEdgeCount": 79,
+    "unresolvedArticleLinkCount": 0,
+    "zeroInboundArticlesCount": 2,
+    "zeroOutboundArticleLinksCount": 0,
+    "sharedTagPairsCount": 24
+  },
+  "nodes": [
+    {
+      "slug": "threads-algorithm-guide",
+      "title": "Threads 演算法怎麼運作？Meta 官方公開的推薦機制、排序訊號與 Dear Algo",
+      "path": "/blog/threads-algorithm-guide/",
+      "sourceFile": "src/content/blog/threads-algorithm-guide.md",
+      "category": "個人品牌與內容經營",
+      "categorySlug": "marketing-brand",
+      "subtopicSlug": "threads",
+      "pillar": "threads",
+      "crossPillars": [],
+      "matrixRole": "tool",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 0,
+      "outDegree": 4
+    },
+    {
+      "slug": "ai-era-skill-selection-generalist",
+      "title": "AI 時代如何選擇學習技能？從實際需求培養自己的通用型能力",
+      "path": "/blog/ai-era-skill-selection-generalist/",
+      "sourceFile": "src/content/blog/ai-era-skill-selection-generalist.md",
+      "category": "學習、職涯與個人成長",
+      "categorySlug": "learning-thinking",
+      "subtopicSlug": "learning-methods",
+      "pillar": "positioning",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 1,
+      "outDegree": 2
+    },
+    {
+      "slug": "ai-work-efficiency-time-quality-cost",
+      "title": "AI 真的能提升工作效率嗎？從時間、品質與修改成本算清楚",
+      "path": "/blog/ai-work-efficiency-time-quality-cost/",
+      "sourceFile": "src/content/blog/ai-work-efficiency-time-quality-cost.md",
+      "category": "工作方法與 AI",
+      "categorySlug": "work-ai",
+      "subtopicSlug": "ai-workflows",
+      "pillar": "ai-workflow",
+      "crossPillars": [],
+      "matrixRole": "diagnosis",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 1,
+      "outDegree": 3
+    },
+    {
+      "slug": "busy-without-progress-time-energy-priorities",
+      "title": "為什麼每天很忙卻沒進展？普通人的時間與精力取捨原則",
+      "path": "/blog/busy-without-progress-time-energy-priorities/",
+      "sourceFile": "src/content/blog/busy-without-progress-time-energy-priorities.md",
+      "category": "學習、職涯與個人成長",
+      "categorySlug": "learning-thinking",
+      "subtopicSlug": "learning-methods",
+      "pillar": "positioning",
+      "crossPillars": [],
+      "matrixRole": "diagnosis",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 0,
+      "outDegree": 3
+    },
+    {
+      "slug": "self-media-without-quitting-second-option",
+      "title": "不離職經營自媒體值得嗎？從分享、收入到工作之外的可能性",
+      "path": "/blog/self-media-without-quitting-second-option/",
+      "sourceFile": "src/content/blog/self-media-without-quitting-second-option.md",
+      "category": "學習、職涯與個人成長",
+      "categorySlug": "learning-thinking",
+      "subtopicSlug": "career-options",
+      "pillar": "positioning",
+      "crossPillars": [
+        "threads",
+        "monetization"
+      ],
+      "matrixRole": "diagnosis",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 2,
+      "outDegree": 4
+    },
+    {
+      "slug": "side-hustle-no-results-continue-or-stop",
+      "title": "副業做了一段時間沒成果，還要繼續嗎？從收入、個人成長與生活目標重新思考",
+      "path": "/blog/side-hustle-no-results-continue-or-stop/",
+      "sourceFile": "src/content/blog/side-hustle-no-results-continue-or-stop.md",
+      "category": "學習、職涯與個人成長",
+      "categorySlug": "learning-thinking",
+      "subtopicSlug": "career-options",
+      "pillar": "positioning",
+      "crossPillars": [
+        "monetization"
+      ],
+      "matrixRole": "diagnosis",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 1,
+      "outDegree": 4
+    },
+    {
+      "slug": "ai-output-quality-check",
+      "title": "AI 生成內容如何查證？資料安全、內容檢查與結果驗證",
+      "path": "/blog/ai-output-quality-check/",
+      "sourceFile": "src/content/blog/ai-output-quality-check.md",
+      "category": "工作方法與 AI",
+      "categorySlug": "work-ai",
+      "subtopicSlug": "ai-workflows",
+      "pillar": "ai-workflow",
+      "crossPillars": [
+        "positioning"
+      ],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 15,
+      "outDegree": 3
+    },
+    {
+      "slug": "ai-work-start-guide",
+      "title": "上班族如何使用 AI？日常工作應用與入門教學（2027）",
+      "path": "/blog/ai-work-start-guide/",
+      "sourceFile": "src/content/blog/ai-work-start-guide.md",
+      "category": "工作方法與 AI",
+      "categorySlug": "work-ai",
+      "subtopicSlug": "ai-tools",
+      "pillar": "ai-workflow",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 15,
+      "outDegree": 6
+    },
+    {
+      "slug": "audience-is-not-a-label",
+      "title": "目標客群怎麼找？從現有客戶與競品使用者做 TA 分析",
+      "path": "/blog/audience-is-not-a-label/",
+      "sourceFile": "src/content/blog/audience-is-not-a-label.md",
+      "category": "個人品牌與內容經營",
+      "categorySlug": "marketing-brand",
+      "subtopicSlug": "marketing-diagnosis",
+      "pillar": "monetization",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 8,
+      "outDegree": 3
+    },
+    {
+      "slug": "business-thinking-start-guide",
+      "title": "商業思維怎麼學？從品牌如何賣東西理解一門生意",
+      "path": "/blog/business-thinking-start-guide/",
+      "sourceFile": "src/content/blog/business-thinking-start-guide.md",
+      "category": "商業思考與自我經營",
+      "categorySlug": "business-thinking",
+      "subtopicSlug": "business-models",
+      "pillar": "monetization",
+      "crossPillars": [
+        "positioning",
+        "threads"
+      ],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 7,
+      "outDegree": 5
+    },
+    {
+      "slug": "career-opportunity-cost-decision",
+      "title": "轉職機會成本怎麼評估（2027）？新工作值得去嗎？先比較現況與生活代價",
+      "path": "/blog/career-opportunity-cost-decision/",
+      "sourceFile": "src/content/blog/career-opportunity-cost-decision.md",
+      "category": "學習、職涯與個人成長",
+      "categorySlug": "learning-thinking",
+      "subtopicSlug": "career-options",
+      "pillar": "positioning",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 2,
+      "outDegree": 2
+    },
+    {
+      "slug": "content-channel-trust-growth",
+      "title": "內容行銷如何建立品牌信任？從曝光、轉換到長期關係",
+      "path": "/blog/content-channel-trust-growth/",
+      "sourceFile": "src/content/blog/content-channel-trust-growth.md",
+      "category": "個人品牌與內容經營",
+      "categorySlug": "marketing-brand",
+      "subtopicSlug": "personal-brand",
+      "pillar": "threads",
+      "crossPillars": [
+        "monetization"
+      ],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 5,
+      "outDegree": 3
+    },
+    {
+      "slug": "deliberate-practice-knowledge-work",
+      "title": "如何提升工作能力？從實際工作、框架與跨領域學習開始",
+      "path": "/blog/deliberate-practice-knowledge-work/",
+      "sourceFile": "src/content/blog/deliberate-practice-knowledge-work.md",
+      "category": "學習、職涯與個人成長",
+      "categorySlug": "learning-thinking",
+      "subtopicSlug": "learning-methods",
+      "pillar": "positioning",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 4,
+      "outDegree": 4
+    },
+    {
+      "slug": "ga4-bounce-rate-key-events-guide",
+      "title": "GA4 跳出率怎麼看？計算方式、正常值與改善方法，附重要事件設定教學",
+      "path": "/blog/ga4-bounce-rate-key-events-guide/",
+      "sourceFile": "src/content/blog/ga4-bounce-rate-key-events-guide.md",
+      "category": "個人品牌與內容經營",
+      "categorySlug": "marketing-brand",
+      "subtopicSlug": "marketing-diagnosis",
+      "pillar": "seo",
+      "crossPillars": [
+        "monetization"
+      ],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 3,
+      "outDegree": 3
+    },
+    {
+      "slug": "gsc-crawled-not-indexed-fix",
+      "title": "SEO 文章未被 Google 收錄怎麼辦？GSC 索引問題檢查教學",
+      "path": "/blog/gsc-crawled-not-indexed-fix/",
+      "sourceFile": "src/content/blog/gsc-crawled-not-indexed-fix.md",
+      "category": "個人品牌與內容經營",
+      "categorySlug": "marketing-brand",
+      "subtopicSlug": "content-seo",
+      "pillar": "seo",
+      "crossPillars": [
+        "ai-workflow"
+      ],
+      "matrixRole": "diagnosis",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 5,
+      "outDegree": 4
+    },
+    {
+      "slug": "judgment-in-ai-era",
+      "title": "如何培養判斷力？從實務經驗與持續觀察開始",
+      "path": "/blog/judgment-in-ai-era/",
+      "sourceFile": "src/content/blog/judgment-in-ai-era.md",
+      "category": "學習、職涯與個人成長",
+      "categorySlug": "learning-thinking",
+      "subtopicSlug": "learning-methods",
+      "pillar": "positioning",
+      "crossPillars": [
+        "ai-workflow"
+      ],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 7,
+      "outDegree": 4
+    },
+    {
+      "slug": "learn-new-field-with-ai-30-days",
+      "title": "用 AI 學習新領域怎麼開始？從建立知識框架到深入學習",
+      "path": "/blog/learn-new-field-with-ai-30-days/",
+      "sourceFile": "src/content/blog/learn-new-field-with-ai-30-days.md",
+      "category": "工作方法與 AI",
+      "categorySlug": "work-ai",
+      "subtopicSlug": "pkm",
+      "pillar": "positioning",
+      "crossPillars": [
+        "ai-workflow"
+      ],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 3,
+      "outDegree": 4
+    },
+    {
+      "slug": "learning-thinking-start-guide",
+      "title": "讀書怎麼記得更牢？從理解、思考到輸出建立閱讀方法",
+      "path": "/blog/learning-thinking-start-guide/",
+      "sourceFile": "src/content/blog/learning-thinking-start-guide.md",
+      "category": "學習、職涯與個人成長",
+      "categorySlug": "learning-thinking",
+      "subtopicSlug": "learning-methods",
+      "pillar": "positioning",
+      "crossPillars": [
+        "ai-workflow"
+      ],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 4,
+      "outDegree": 3
+    },
+    {
+      "slug": "marketing-diagnosis",
+      "title": "業績下滑原因怎麼分析？從流量、轉換率、客單價與回購找問題",
+      "path": "/blog/marketing-diagnosis/",
+      "sourceFile": "src/content/blog/marketing-diagnosis.md",
+      "category": "個人品牌與內容經營",
+      "categorySlug": "marketing-brand",
+      "subtopicSlug": "marketing-diagnosis",
+      "pillar": "monetization",
+      "crossPillars": [
+        "seo"
+      ],
+      "matrixRole": "diagnosis",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 9,
+      "outDegree": 3
+    },
+    {
+      "slug": "marketing-positioning",
+      "title": "品牌定位怎麼做？從顧客認知、競品與企業方向找定位",
+      "path": "/blog/marketing-positioning/",
+      "sourceFile": "src/content/blog/marketing-positioning.md",
+      "category": "個人品牌與內容經營",
+      "categorySlug": "marketing-brand",
+      "subtopicSlug": "personal-brand",
+      "pillar": "monetization",
+      "crossPillars": [
+        "threads"
+      ],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 2,
+      "outDegree": 3
+    },
+    {
+      "slug": "mvp-validation-and-break-even-guide",
+      "title": "點子值不值得投入？用 MVP 驗證產品需求、付費意願與損益兩平",
+      "path": "/blog/mvp-validation-and-break-even-guide/",
+      "sourceFile": "src/content/blog/mvp-validation-and-break-even-guide.md",
+      "category": "商業思考與自我經營",
+      "categorySlug": "business-thinking",
+      "subtopicSlug": "validation-pricing",
+      "pillar": "monetization",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 6,
+      "outDegree": 4
+    },
+    {
+      "slug": "pricing-strategy-value-based-guide",
+      "title": "產品定價策略怎麼訂？成本、競爭與價值定價比較與實戰建議",
+      "path": "/blog/pricing-strategy-value-based-guide/",
+      "sourceFile": "src/content/blog/pricing-strategy-value-based-guide.md",
+      "category": "商業思考與自我經營",
+      "categorySlug": "business-thinking",
+      "subtopicSlug": "validation-pricing",
+      "pillar": "monetization",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 6,
+      "outDegree": 5
+    },
+    {
+      "slug": "self-media-first-month-positioning-or-posting",
+      "title": "自媒體新手怎麼開始？第一個月的定位與發文計畫（2027）",
+      "path": "/blog/self-media-first-month-positioning-or-posting/",
+      "sourceFile": "src/content/blog/self-media-first-month-positioning-or-posting.md",
+      "category": "個人品牌與內容經營",
+      "categorySlug": "marketing-brand",
+      "subtopicSlug": "personal-brand",
+      "pillar": "threads",
+      "crossPillars": [
+        "monetization"
+      ],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 2,
+      "outDegree": 4
+    },
+    {
+      "slug": "senior-employees-ai-upskilling-strategy-not-replaced",
+      "title": "AI 會取代我的工作嗎？哪些工作任務容易被 AI 自動化？",
+      "path": "/blog/senior-employees-ai-upskilling-strategy-not-replaced/",
+      "sourceFile": "src/content/blog/senior-employees-ai-upskilling-strategy-not-replaced.md",
+      "category": "學習、職涯與個人成長",
+      "categorySlug": "learning-thinking",
+      "subtopicSlug": "career-options",
+      "pillar": "positioning",
+      "crossPillars": [
+        "ai-workflow"
+      ],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 2,
+      "outDegree": 5
+    },
+    {
+      "slug": "substack-taiwan-newsletter-guide",
+      "title": "Substack 台灣怎麼用（2027）？適合誰經營、如何累積讀者與收費限制",
+      "path": "/blog/substack-taiwan-newsletter-guide/",
+      "sourceFile": "src/content/blog/substack-taiwan-newsletter-guide.md",
+      "category": "個人品牌與內容經營",
+      "categorySlug": "marketing-brand",
+      "subtopicSlug": "threads",
+      "pillar": "threads",
+      "crossPillars": [
+        "monetization"
+      ],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 2,
+      "outDegree": 4
+    },
+    {
+      "slug": "threads-no-traffic-diagnosis",
+      "title": "Threads 流量低的原因有哪些？從內容定位、受眾到互動找問題",
+      "path": "/blog/threads-no-traffic-diagnosis/",
+      "sourceFile": "src/content/blog/threads-no-traffic-diagnosis.md",
+      "category": "個人品牌與內容經營",
+      "categorySlug": "marketing-brand",
+      "subtopicSlug": "threads",
+      "pillar": "threads",
+      "crossPillars": [],
+      "matrixRole": "diagnosis",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 5,
+      "outDegree": 3
+    },
+    {
+      "slug": "threads-not-pro",
+      "title": "Threads 新手經營教學：如何開始發文並找到內容方向",
+      "path": "/blog/threads-not-pro/",
+      "sourceFile": "src/content/blog/threads-not-pro.md",
+      "category": "個人品牌與內容經營",
+      "categorySlug": "marketing-brand",
+      "subtopicSlug": "threads",
+      "pillar": "threads",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 3,
+      "outDegree": 5
+    },
+    {
+      "slug": "working-professional-self-study-guide",
+      "title": "上班族自學怎麼安排？從解決問題開始，比硬排學習時間更重要",
+      "path": "/blog/working-professional-self-study-guide/",
+      "sourceFile": "src/content/blog/working-professional-self-study-guide.md",
+      "category": "學習、職涯與個人成長",
+      "categorySlug": "learning-thinking",
+      "subtopicSlug": "learning-methods",
+      "pillar": "positioning",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 6,
+      "outDegree": 4
+    },
+    {
+      "slug": "storytelling-marketing-book-notes",
+      "title": "《故事行銷》重點整理與心得：故事如何提升商品價值與說服力",
+      "path": "/blog/storytelling-marketing-book-notes/",
+      "sourceFile": "src/content/blog/storytelling-marketing-book-notes.md",
+      "category": "學習、職涯與個人成長",
+      "categorySlug": "learning-thinking",
+      "subtopicSlug": "book-notes",
+      "pillar": "monetization",
+      "crossPillars": [
+        "threads"
+      ],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 2,
+      "outDegree": 7
+    },
+    {
+      "slug": "traffic-pool-book-notes",
+      "title": "《流量池》重點整理與心得：楊飛談獲客、裂變、留存到品牌私域",
+      "path": "/blog/traffic-pool-book-notes/",
+      "sourceFile": "src/content/blog/traffic-pool-book-notes.md",
+      "category": "商業思考與自我經營",
+      "categorySlug": "business-thinking",
+      "subtopicSlug": "market-strategy",
+      "pillar": "monetization",
+      "crossPillars": [
+        "threads"
+      ],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 4,
+      "outDegree": 7
+    },
+    {
+      "slug": "almanack-of-naval-ravikant-book-notes",
+      "title": "《納瓦爾寶典》重點整理與心得：專屬知識與人生槓桿",
+      "path": "/blog/almanack-of-naval-ravikant-book-notes/",
+      "sourceFile": "src/content/blog/almanack-of-naval-ravikant-book-notes.md",
+      "category": "學習、職涯與個人成長",
+      "categorySlug": "learning-thinking",
+      "subtopicSlug": "book-notes",
+      "pillar": "positioning",
+      "crossPillars": [
+        "threads",
+        "monetization"
+      ],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 3,
+      "outDegree": 8
+    },
+    {
+      "slug": "expert-secrets-book-notes",
+      "title": "《專家機密》重點整理與心得：銷售漏斗、價值階梯與知識變現",
+      "path": "/blog/expert-secrets-book-notes/",
+      "sourceFile": "src/content/blog/expert-secrets-book-notes.md",
+      "category": "學習、職涯與個人成長",
+      "categorySlug": "learning-thinking",
+      "subtopicSlug": "book-notes",
+      "pillar": "monetization",
+      "crossPillars": [
+        "threads"
+      ],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 1,
+      "outDegree": 8
+    },
+    {
+      "slug": "google-ai-pro-vs-free-limits-family-sharing",
+      "title": "Google AI Pro（Gemini）值得買嗎（2027）？費用、真實體驗與適用需求整理",
+      "path": "/blog/google-ai-pro-vs-free-limits-family-sharing/",
+      "sourceFile": "src/content/blog/google-ai-pro-vs-free-limits-family-sharing.md",
+      "category": "工作方法與 AI",
+      "categorySlug": "work-ai",
+      "subtopicSlug": "ai-tools",
+      "pillar": "ai-workflow",
+      "crossPillars": [],
+      "matrixRole": "tool",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 3,
+      "outDegree": 4
+    },
+    {
+      "slug": "laws-of-communication-book-notes",
+      "title": "《溝通的黃金法則》重點整理與心得：麥斯威爾 16 項溝通法則與職場應用",
+      "path": "/blog/laws-of-communication-book-notes/",
+      "sourceFile": "src/content/blog/laws-of-communication-book-notes.md",
+      "category": "學習、職涯與個人成長",
+      "categorySlug": "learning-thinking",
+      "subtopicSlug": "book-notes",
+      "pillar": "threads",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 3,
+      "outDegree": 9
+    },
+    {
+      "slug": "seven-habits-book-notes",
+      "title": "《與成功有約》重點整理與心得：高效能人士的七個習慣與職場實戰",
+      "path": "/blog/seven-habits-book-notes/",
+      "sourceFile": "src/content/blog/seven-habits-book-notes.md",
+      "category": "學習、職涯與個人成長",
+      "categorySlug": "learning-thinking",
+      "subtopicSlug": "book-notes",
+      "pillar": "positioning",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 2,
+      "outDegree": 7
+    },
+    {
+      "slug": "visible-thinking-book-notes",
+      "title": "《看得見的高效思考》重點整理與心得：劉奕酉教你把想法變成好懂的視覺表達",
+      "path": "/blog/visible-thinking-book-notes/",
+      "sourceFile": "src/content/blog/visible-thinking-book-notes.md",
+      "category": "學習、職涯與個人成長",
+      "categorySlug": "learning-thinking",
+      "subtopicSlug": "book-notes",
+      "pillar": "positioning",
+      "crossPillars": [
+        "threads"
+      ],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 4,
+      "outDegree": 6
+    },
+    {
+      "slug": "what-i-didnt-learn-in-business-school",
+      "title": "《不只是件白襯衫》重點整理與心得：商學院沒教的策略實戰與行銷判斷",
+      "path": "/blog/what-i-didnt-learn-in-business-school/",
+      "sourceFile": "src/content/blog/what-i-didnt-learn-in-business-school.md",
+      "category": "商業思考與自我經營",
+      "categorySlug": "business-thinking",
+      "subtopicSlug": "market-strategy",
+      "pillar": "monetization",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 1,
+      "outDegree": 6
+    },
+    {
+      "slug": "free-zero-price-business-models",
+      "title": "《免費！揭開零定價的獲利祕密》重點整理與心得：四種免費商業模式解析",
+      "path": "/blog/free-zero-price-business-models/",
+      "sourceFile": "src/content/blog/free-zero-price-business-models.md",
+      "category": "商業思考與自我經營",
+      "categorySlug": "business-thinking",
+      "subtopicSlug": "business-models",
+      "pillar": "monetization",
+      "crossPillars": [
+        "threads"
+      ],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 5,
+      "outDegree": 4
+    },
+    {
+      "slug": "ai-work-team-resources-glossary",
+      "title": "AI 名詞解釋：Prompt、AI 幻覺、上下文視窗與工作流",
+      "path": "/blog/ai-work-team-resources-glossary/",
+      "sourceFile": "src/content/blog/ai-work-team-resources-glossary.md",
+      "category": "工作方法與 AI",
+      "categorySlug": "work-ai",
+      "subtopicSlug": "pkm",
+      "pillar": "ai-workflow",
+      "crossPillars": [],
+      "matrixRole": "tool",
+      "series": "打造 AI 工作團隊",
+      "seriesOrder": 13,
+      "inDegree": 2,
+      "outDegree": 3
+    },
+    {
+      "slug": "ai-work-team-resources-prompts",
+      "title": "職場 AI Prompt 指令範本庫：研究、寫作、會議與客服可直接複製",
+      "path": "/blog/ai-work-team-resources-prompts/",
+      "sourceFile": "src/content/blog/ai-work-team-resources-prompts.md",
+      "category": "工作方法與 AI",
+      "categorySlug": "work-ai",
+      "subtopicSlug": "ai-templates",
+      "pillar": "ai-workflow",
+      "crossPillars": [],
+      "matrixRole": "tool",
+      "series": "打造 AI 工作團隊",
+      "seriesOrder": 11,
+      "inDegree": 3,
+      "outDegree": 5
+    },
+    {
+      "slug": "ai-work-team-workflows-content-creation",
+      "title": "AI 行銷工作流程：文章、社群貼文與電子報產製模板",
+      "path": "/blog/ai-work-team-workflows-content-creation/",
+      "sourceFile": "src/content/blog/ai-work-team-workflows-content-creation.md",
+      "category": "工作方法與 AI",
+      "categorySlug": "work-ai",
+      "subtopicSlug": "ai-templates",
+      "pillar": "ai-workflow",
+      "crossPillars": [
+        "seo",
+        "threads"
+      ],
+      "matrixRole": "howto",
+      "series": "打造 AI 工作團隊",
+      "seriesOrder": 7,
+      "inDegree": 2,
+      "outDegree": 5
+    },
+    {
+      "slug": "ai-work-team-workflows-customer-reply",
+      "title": "AI 客服工作流程：客戶回覆、客訴分類與 FAQ 提示詞模板",
+      "path": "/blog/ai-work-team-workflows-customer-reply/",
+      "sourceFile": "src/content/blog/ai-work-team-workflows-customer-reply.md",
+      "category": "工作方法與 AI",
+      "categorySlug": "work-ai",
+      "subtopicSlug": "ai-templates",
+      "pillar": "ai-workflow",
+      "crossPillars": [
+        "monetization"
+      ],
+      "matrixRole": "howto",
+      "series": "打造 AI 工作團隊",
+      "seriesOrder": 9,
+      "inDegree": 2,
+      "outDegree": 3
+    },
+    {
+      "slug": "ai-work-team-workflows-market-research",
+      "title": "AI 市場研究怎麼做？用 AI 整理訪談、分析資料與製作簡報",
+      "path": "/blog/ai-work-team-workflows-market-research/",
+      "sourceFile": "src/content/blog/ai-work-team-workflows-market-research.md",
+      "category": "工作方法與 AI",
+      "categorySlug": "work-ai",
+      "subtopicSlug": "ai-templates",
+      "pillar": "ai-workflow",
+      "crossPillars": [
+        "monetization"
+      ],
+      "matrixRole": "howto",
+      "series": "打造 AI 工作團隊",
+      "seriesOrder": 8,
+      "inDegree": 2,
+      "outDegree": 4
+    },
+    {
+      "slug": "ai-work-team-workflows-meeting-notes",
+      "title": "AI 會議紀錄與專案管理：議程、進度追蹤、週報與 SOP 模板",
+      "path": "/blog/ai-work-team-workflows-meeting-notes/",
+      "sourceFile": "src/content/blog/ai-work-team-workflows-meeting-notes.md",
+      "category": "工作方法與 AI",
+      "categorySlug": "work-ai",
+      "subtopicSlug": "ai-templates",
+      "pillar": "ai-workflow",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": "打造 AI 工作團隊",
+      "seriesOrder": 10,
+      "inDegree": 4,
+      "outDegree": 3
+    },
+    {
+      "slug": "analyze-company-strategy-public-info",
+      "title": "如何分析一家公司？用公開資訊看懂企業策略與商業模式",
+      "path": "/blog/analyze-company-strategy-public-info/",
+      "sourceFile": "src/content/blog/analyze-company-strategy-public-info.md",
+      "category": "商業思考與自我經營",
+      "categorySlug": "business-thinking",
+      "subtopicSlug": "market-strategy",
+      "pillar": "monetization",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 5,
+      "outDegree": 3
+    },
+    {
+      "slug": "how-ai-changes-cost-and-competition",
+      "title": "AI 如何改變商業模式？成本結構與競爭優勢的變化",
+      "path": "/blog/how-ai-changes-cost-and-competition/",
+      "sourceFile": "src/content/blog/how-ai-changes-cost-and-competition.md",
+      "category": "商業思考與自我經營",
+      "categorySlug": "business-thinking",
+      "subtopicSlug": "business-models",
+      "pillar": "monetization",
+      "crossPillars": [
+        "ai-workflow"
+      ],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 3,
+      "outDegree": 3
+    },
+    {
+      "slug": "seo-internal-links",
+      "title": "SEO 內部連結怎麼做？用主題集群把網站權重集中到核心頁面",
+      "path": "/blog/seo-internal-links/",
+      "sourceFile": "src/content/blog/seo-internal-links.md",
+      "category": "個人品牌與內容經營",
+      "categorySlug": "marketing-brand",
+      "subtopicSlug": "content-seo",
+      "pillar": "seo",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": "SEO 從零開始",
+      "seriesOrder": 5,
+      "inDegree": 3,
+      "outDegree": 3
+    },
+    {
+      "slug": "seo-keywords",
+      "title": "SEO 關鍵字怎麼找？從搜尋需求與顧客問題挖掘關鍵字",
+      "path": "/blog/seo-keywords/",
+      "sourceFile": "src/content/blog/seo-keywords.md",
+      "category": "個人品牌與內容經營",
+      "categorySlug": "marketing-brand",
+      "subtopicSlug": "content-seo",
+      "pillar": "seo",
+      "crossPillars": [
+        "monetization"
+      ],
+      "matrixRole": "howto",
+      "series": "SEO 從零開始",
+      "seriesOrder": 3,
+      "inDegree": 5,
+      "outDegree": 3
+    },
+    {
+      "slug": "seo-on-page",
+      "title": "SEO 文章結構怎麼寫？標題、首段、H2、圖片與 On-Page 六項檢查",
+      "path": "/blog/seo-on-page/",
+      "sourceFile": "src/content/blog/seo-on-page.md",
+      "category": "個人品牌與內容經營",
+      "categorySlug": "marketing-brand",
+      "subtopicSlug": "content-seo",
+      "pillar": "seo",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": "SEO 從零開始",
+      "seriesOrder": 4,
+      "inDegree": 7,
+      "outDegree": 5
+    },
+    {
+      "slug": "why-business-exists-nine-questions",
+      "title": "商業模式怎麼分析？從需求、價值與成本看一門生意為什麼成立",
+      "path": "/blog/why-business-exists-nine-questions/",
+      "sourceFile": "src/content/blog/why-business-exists-nine-questions.md",
+      "category": "商業思考與自我經營",
+      "categorySlug": "business-thinking",
+      "subtopicSlug": "business-models",
+      "pillar": "monetization",
+      "crossPillars": [],
+      "matrixRole": "diagnosis",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 6,
+      "outDegree": 8
+    },
+    {
+      "slug": "threads-monetize",
+      "title": "Threads 如何經營？發文頻率、留言互動與自然導流",
+      "path": "/blog/threads-monetize/",
+      "sourceFile": "src/content/blog/threads-monetize.md",
+      "category": "個人品牌與內容經營",
+      "categorySlug": "marketing-brand",
+      "subtopicSlug": "threads",
+      "pillar": "threads",
+      "crossPillars": [
+        "monetization"
+      ],
+      "matrixRole": "howto",
+      "series": "Threads 經營教學",
+      "seriesOrder": 3,
+      "inDegree": 6,
+      "outDegree": 2
+    },
+    {
+      "slug": "threads-what-to-post",
+      "title": "Threads 要發什麼？10 個發文題材與貼文寫法",
+      "path": "/blog/threads-what-to-post/",
+      "sourceFile": "src/content/blog/threads-what-to-post.md",
+      "category": "個人品牌與內容經營",
+      "categorySlug": "marketing-brand",
+      "subtopicSlug": "threads",
+      "pillar": "threads",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": "Threads 經營教學",
+      "seriesOrder": 2,
+      "inDegree": 4,
+      "outDegree": 4
+    },
+    {
+      "slug": "seo-how-seo-works",
+      "title": "SEO 是什麼？用圖書館理解 Google 爬取、索引與排名",
+      "path": "/blog/seo-how-seo-works/",
+      "sourceFile": "src/content/blog/seo-how-seo-works.md",
+      "category": "個人品牌與內容經營",
+      "categorySlug": "marketing-brand",
+      "subtopicSlug": "content-seo",
+      "pillar": "seo",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 3,
+      "outDegree": 3
+    },
+    {
+      "slug": "seo-self-study-guide",
+      "title": "SEO 自學怎麼開始？先理解 Google 原理，再從用戶搜尋需求開始",
+      "path": "/blog/seo-self-study-guide/",
+      "sourceFile": "src/content/blog/seo-self-study-guide.md",
+      "category": "個人品牌與內容經營",
+      "categorySlug": "marketing-brand",
+      "subtopicSlug": "content-seo",
+      "pillar": "seo",
+      "crossPillars": [
+        "ai-workflow"
+      ],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 3,
+      "outDegree": 6
+    },
+    {
+      "slug": "free-seo-tools",
+      "title": "免費 SEO 工具推薦：GSC、GA4 搭配 AI，先把網站看懂",
+      "path": "/blog/free-seo-tools/",
+      "sourceFile": "src/content/blog/free-seo-tools.md",
+      "category": "個人品牌與內容經營",
+      "categorySlug": "marketing-brand",
+      "subtopicSlug": "content-seo",
+      "pillar": "seo",
+      "crossPillars": [
+        "ai-workflow"
+      ],
+      "matrixRole": "tool",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 4,
+      "outDegree": 5
+    },
+    {
+      "slug": "career-strategy-after-35",
+      "title": "35 歲轉職前怎麼規劃？評估市場價值、風險與家庭因素（2027）",
+      "path": "/blog/career-strategy-after-35/",
+      "sourceFile": "src/content/blog/career-strategy-after-35.md",
+      "category": "學習、職涯與個人成長",
+      "categorySlug": "learning-thinking",
+      "subtopicSlug": "career-options",
+      "pillar": "positioning",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 4,
+      "outDegree": 5
+    },
+    {
+      "slug": "personal-brand-trust-not-reach",
+      "title": "個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）",
+      "path": "/blog/personal-brand-trust-not-reach/",
+      "sourceFile": "src/content/blog/personal-brand-trust-not-reach.md",
+      "category": "個人品牌與內容經營",
+      "categorySlug": "marketing-brand",
+      "subtopicSlug": "personal-brand",
+      "pillar": "threads",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 16,
+      "outDegree": 3
+    },
+    {
+      "slug": "one-person-company-ai-work-system",
+      "title": "一人公司怎麼經營？工作流程、AI 協作與時間管理（2027）",
+      "path": "/blog/one-person-company-ai-work-system/",
+      "sourceFile": "src/content/blog/one-person-company-ai-work-system.md",
+      "category": "商業思考與自我經營",
+      "categorySlug": "business-thinking",
+      "subtopicSlug": "solo-monetization",
+      "pillar": "ai-workflow",
+      "crossPillars": [
+        "monetization"
+      ],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 4,
+      "outDegree": 4
+    },
+    {
+      "slug": "content-to-product-knowledge-business",
+      "title": "知識變現怎麼開始？從專業找到第一個付費客戶（2027）",
+      "path": "/blog/content-to-product-knowledge-business/",
+      "sourceFile": "src/content/blog/content-to-product-knowledge-business.md",
+      "category": "商業思考與自我經營",
+      "categorySlug": "business-thinking",
+      "subtopicSlug": "solo-monetization",
+      "pillar": "monetization",
+      "crossPillars": [
+        "positioning"
+      ],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 11,
+      "outDegree": 4
+    },
+    {
+      "slug": "ai-work-team-resources-templates",
+      "title": "AI 工作流程提示詞範本：12 組可直接複製使用",
+      "path": "/blog/ai-work-team-resources-templates/",
+      "sourceFile": "src/content/blog/ai-work-team-resources-templates.md",
+      "category": "工作方法與 AI",
+      "categorySlug": "work-ai",
+      "subtopicSlug": "ai-templates",
+      "pillar": "ai-workflow",
+      "crossPillars": [],
+      "matrixRole": "tool",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 4,
+      "outDegree": 5
+    },
+    {
+      "slug": "ai-work-team-lesson-06",
+      "title": "AI 工作流程如何測試與優化？從錯誤案例修正 AI 工作規範",
+      "path": "/blog/ai-work-team-lesson-06/",
+      "sourceFile": "src/content/blog/ai-work-team-lesson-06.md",
+      "category": "工作方法與 AI",
+      "categorySlug": "work-ai",
+      "subtopicSlug": "ai-workflows",
+      "pillar": "ai-workflow",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 4,
+      "outDegree": 4
+    },
+    {
+      "slug": "ai-work-team-lesson-05",
+      "title": "多個 AI 工具如何分工協作？工作交接與跨 AI 任務接力",
+      "path": "/blog/ai-work-team-lesson-05/",
+      "sourceFile": "src/content/blog/ai-work-team-lesson-05.md",
+      "category": "工作方法與 AI",
+      "categorySlug": "work-ai",
+      "subtopicSlug": "ai-workflows",
+      "pillar": "ai-workflow",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 4,
+      "outDegree": 4
+    },
+    {
+      "slug": "ai-work-team-lesson-04",
+      "title": "如何讓 ChatGPT 了解你？用 AI 訪談建立個人背景設定文件",
+      "path": "/blog/ai-work-team-lesson-04/",
+      "sourceFile": "src/content/blog/ai-work-team-lesson-04.md",
+      "category": "工作方法與 AI",
+      "categorySlug": "work-ai",
+      "subtopicSlug": "ai-workflows",
+      "pillar": "ai-workflow",
+      "crossPillars": [
+        "positioning"
+      ],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 3,
+      "outDegree": 3
+    },
+    {
+      "slug": "ai-work-team-lesson-03",
+      "title": "如何設定 AI 工作角色？透過訪談建立適合自己的 AI 助手",
+      "path": "/blog/ai-work-team-lesson-03/",
+      "sourceFile": "src/content/blog/ai-work-team-lesson-03.md",
+      "category": "工作方法與 AI",
+      "categorySlug": "work-ai",
+      "subtopicSlug": "ai-workflows",
+      "pillar": "ai-workflow",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 4,
+      "outDegree": 4
+    },
+    {
+      "slug": "ai-work-team-lesson-02",
+      "title": "免費 AI 工具推薦與比較：ChatGPT、Gemini、Claude、Grok、Perplexity 怎麼選？",
+      "path": "/blog/ai-work-team-lesson-02/",
+      "sourceFile": "src/content/blog/ai-work-team-lesson-02.md",
+      "category": "工作方法與 AI",
+      "categorySlug": "work-ai",
+      "subtopicSlug": "ai-tools",
+      "pillar": "ai-workflow",
+      "crossPillars": [],
+      "matrixRole": "tool",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 4,
+      "outDegree": 5
+    },
+    {
+      "slug": "ai-batch-review-analysis",
+      "title": "AI 分析客戶評論與留言：從上百則評論抓出真正值得改的方向",
+      "path": "/blog/ai-batch-review-analysis/",
+      "sourceFile": "src/content/blog/ai-batch-review-analysis.md",
+      "category": "工作方法與 AI",
+      "categorySlug": "work-ai",
+      "subtopicSlug": "ai-tools",
+      "pillar": "ai-workflow",
+      "crossPillars": [
+        "monetization"
+      ],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 2,
+      "outDegree": 4
+    },
+    {
+      "slug": "marketing-metrics-2026-what-to-track",
+      "title": "行銷 KPI 有哪些？常見行銷指標與 5 個決策數字（2027）",
+      "path": "/blog/marketing-metrics-2026-what-to-track/",
+      "sourceFile": "src/content/blog/marketing-metrics-2026-what-to-track.md",
+      "category": "個人品牌與內容經營",
+      "categorySlug": "marketing-brand",
+      "subtopicSlug": "marketing-diagnosis",
+      "pillar": "monetization",
+      "crossPillars": [],
+      "matrixRole": "diagnosis",
+      "series": "行銷從診斷開始",
+      "seriesOrder": 7,
+      "inDegree": 7,
+      "outDegree": 4
+    },
+    {
+      "slug": "website-speed-seo-checks",
+      "title": "網站速度怎麼檢查？PageSpeed Insights 與 Core Web Vitals 看卡點",
+      "path": "/blog/website-speed-seo-checks/",
+      "sourceFile": "src/content/blog/website-speed-seo-checks.md",
+      "category": "個人品牌與內容經營",
+      "categorySlug": "marketing-brand",
+      "subtopicSlug": "content-seo",
+      "pillar": "seo",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 2,
+      "outDegree": 4
+    },
+    {
+      "slug": "sales-forecast-4-methods",
+      "title": "業績預估怎麼做？4 種營收預估方法、公式與可直接套用的試算範例",
+      "path": "/blog/sales-forecast-4-methods/",
+      "sourceFile": "src/content/blog/sales-forecast-4-methods.md",
+      "category": "商業思考與自我經營",
+      "categorySlug": "business-thinking",
+      "subtopicSlug": "market-strategy",
+      "pillar": "monetization",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 5,
+      "outDegree": 4
+    },
+    {
+      "slug": "notebooklm-complete-guide-2026",
+      "title": "NotebookLM 教學（2027）：功能實測、提問指令與知識庫",
+      "path": "/blog/notebooklm-complete-guide-2026/",
+      "sourceFile": "src/content/blog/notebooklm-complete-guide-2026.md",
+      "category": "工作方法與 AI",
+      "categorySlug": "work-ai",
+      "subtopicSlug": "pkm",
+      "pillar": "ai-workflow",
+      "crossPillars": [],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 3,
+      "outDegree": 4
+    },
+    {
+      "slug": "claude-vs-chatgpt-proposal",
+      "title": "Claude vs ChatGPT 怎麼選（2027）？文案、長文與工作情境比較",
+      "path": "/blog/claude-vs-chatgpt-proposal/",
+      "sourceFile": "src/content/blog/claude-vs-chatgpt-proposal.md",
+      "category": "工作方法與 AI",
+      "categorySlug": "work-ai",
+      "subtopicSlug": "ai-tools",
+      "pillar": "ai-workflow",
+      "crossPillars": [],
+      "matrixRole": "tool",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 6,
+      "outDegree": 3
+    },
+    {
+      "slug": "ai-copywriting-mistakes",
+      "title": "AI 寫廣告文案的 3 個常見問題：短文案還行，長文越寫越容易出錯",
+      "path": "/blog/ai-copywriting-mistakes/",
+      "sourceFile": "src/content/blog/ai-copywriting-mistakes.md",
+      "category": "工作方法與 AI",
+      "categorySlug": "work-ai",
+      "subtopicSlug": "ai-tools",
+      "pillar": "ai-workflow",
+      "crossPillars": [
+        "monetization"
+      ],
+      "matrixRole": "diagnosis",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 4,
+      "outDegree": 6
+    },
+    {
+      "slug": "personal-knowledge-system-minimal",
+      "title": "個人知識管理怎麼做？用 3 個步驟建立能持續使用的知識系統",
+      "path": "/blog/personal-knowledge-system-minimal/",
+      "sourceFile": "src/content/blog/personal-knowledge-system-minimal.md",
+      "category": "工作方法與 AI",
+      "categorySlug": "work-ai",
+      "subtopicSlug": "pkm",
+      "pillar": "positioning",
+      "crossPillars": [
+        "ai-workflow",
+        "threads"
+      ],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 7,
+      "outDegree": 3
+    },
+    {
+      "slug": "search-intent-guide",
+      "title": "搜尋意圖是什麼？4 種類型與判斷方法，先看搜尋者要完成什麼事",
+      "path": "/blog/search-intent-guide/",
+      "sourceFile": "src/content/blog/search-intent-guide.md",
+      "category": "個人品牌與內容經營",
+      "categorySlug": "marketing-brand",
+      "subtopicSlug": "content-seo",
+      "pillar": "seo",
+      "crossPillars": [
+        "monetization"
+      ],
+      "matrixRole": "howto",
+      "series": "SEO 從零開始",
+      "seriesOrder": 2,
+      "inDegree": 3,
+      "outDegree": 4
+    },
+    {
+      "slug": "writing-persuasion-logic",
+      "title": "有說服力的文章怎麼寫？用故事與證據建立論點",
+      "path": "/blog/writing-persuasion-logic/",
+      "sourceFile": "src/content/blog/writing-persuasion-logic.md",
+      "category": "個人品牌與內容經營",
+      "categorySlug": "marketing-brand",
+      "subtopicSlug": "threads",
+      "pillar": "threads",
+      "crossPillars": [
+        "monetization"
+      ],
+      "matrixRole": "howto",
+      "series": null,
+      "seriesOrder": null,
+      "inDegree": 4,
+      "outDegree": 3
+    },
+    {
+      "slug": "digital-marketing-basics",
+      "title": "數位行銷是什麼？常見方式、工作內容與入門觀念",
+      "path": "/blog/digital-marketing-basics/",
+      "sourceFile": "src/content/blog/digital-marketing-basics.md",
+      "category": "個人品牌與內容經營",
+      "categorySlug": "marketing-brand",
+      "subtopicSlug": "marketing-diagnosis",
+      "pillar": "monetization",
+      "crossPillars": [
+        "seo"
+      ],
+      "matrixRole": "howto",
+      "series": "行銷從診斷開始",
+      "seriesOrder": 1,
+      "inDegree": 3,
+      "outDegree": 4
+    }
+  ],
+  "explicitRelations": {
+    "articleLinks": [
+      {
+        "from": "threads-algorithm-guide",
+        "to": "threads-monetize",
+        "count": 3,
+        "anchorTexts": [
+          "Threads 導流與變現觀察",
+          "Threads 如何經營？發文頻率、留言互動與自然導流"
+        ]
+      },
+      {
+        "from": "threads-algorithm-guide",
+        "to": "threads-no-traffic-diagnosis",
+        "count": 3,
+        "anchorTexts": [
+          "Threads 流量低的原因有哪些？從內容定位、受眾到互動找問題"
+        ]
+      },
+      {
+        "from": "threads-algorithm-guide",
+        "to": "threads-not-pro",
+        "count": 2,
+        "anchorTexts": [
+          "Threads 新手經營教學：如何開始發文並找到內容方向"
+        ]
+      },
+      {
+        "from": "threads-algorithm-guide",
+        "to": "threads-what-to-post",
+        "count": 2,
+        "anchorTexts": [
+          "Threads 要發什麼？10 個發文題材與貼文寫法"
+        ]
+      },
+      {
+        "from": "ai-era-skill-selection-generalist",
+        "to": "personal-knowledge-system-minimal",
+        "count": 1,
+        "anchorTexts": [
+          "個人知識管理怎麼做？"
+        ]
+      },
+      {
+        "from": "ai-era-skill-selection-generalist",
+        "to": "working-professional-self-study-guide",
+        "count": 1,
+        "anchorTexts": [
+          "上班族自學怎麼安排？從解決問題開始"
+        ]
+      },
+      {
+        "from": "ai-work-efficiency-time-quality-cost",
+        "to": "ai-output-quality-check",
+        "count": 1,
+        "anchorTexts": [
+          "AI 生成內容如何查證？"
+        ]
+      },
+      {
+        "from": "ai-work-efficiency-time-quality-cost",
+        "to": "ai-work-start-guide",
+        "count": 1,
+        "anchorTexts": [
+          "上班族如何使用 AI？"
+        ]
+      },
+      {
+        "from": "ai-work-efficiency-time-quality-cost",
+        "to": "ai-work-team-lesson-06",
+        "count": 1,
+        "anchorTexts": [
+          "AI 工作流程如何測試與優化？"
+        ]
+      },
+      {
+        "from": "busy-without-progress-time-energy-priorities",
+        "to": "self-media-without-quitting-second-option",
+        "count": 1,
+        "anchorTexts": [
+          "不離職經營自媒體值得嗎？從分享、收入到工作之外的可能性"
+        ]
+      },
+      {
+        "from": "busy-without-progress-time-energy-priorities",
+        "to": "seven-habits-book-notes",
+        "count": 1,
+        "anchorTexts": [
+          "《與成功有約》重點整理與心得"
+        ]
+      },
+      {
+        "from": "busy-without-progress-time-energy-priorities",
+        "to": "working-professional-self-study-guide",
+        "count": 1,
+        "anchorTexts": [
+          "上班族自學怎麼安排？從解決問題開始"
+        ]
+      },
+      {
+        "from": "self-media-without-quitting-second-option",
+        "to": "almanack-of-naval-ravikant-book-notes",
+        "count": 1,
+        "anchorTexts": [
+          "《納瓦爾寶典》重點整理與心得"
+        ]
+      },
+      {
+        "from": "self-media-without-quitting-second-option",
+        "to": "content-to-product-knowledge-business",
+        "count": 1,
+        "anchorTexts": [
+          "知識變現怎麼開始？"
+        ]
+      },
+      {
+        "from": "self-media-without-quitting-second-option",
+        "to": "personal-brand-trust-not-reach",
+        "count": 1,
+        "anchorTexts": [
+          "個人品牌怎麼建立？"
+        ]
+      },
+      {
+        "from": "self-media-without-quitting-second-option",
+        "to": "side-hustle-no-results-continue-or-stop",
+        "count": 1,
+        "anchorTexts": [
+          "副業做了一段時間沒成果，還要繼續嗎？從收入、個人成長與生活目標重新思考"
+        ]
+      },
+      {
+        "from": "side-hustle-no-results-continue-or-stop",
+        "to": "marketing-diagnosis",
+        "count": 1,
+        "anchorTexts": [
+          "業績下滑原因怎麼分析？"
+        ]
+      },
+      {
+        "from": "side-hustle-no-results-continue-or-stop",
+        "to": "mvp-validation-and-break-even-guide",
+        "count": 1,
+        "anchorTexts": [
+          "點子值不值得投入？用 MVP 驗證產品需求、付費意願與損益兩平"
+        ]
+      },
+      {
+        "from": "side-hustle-no-results-continue-or-stop",
+        "to": "self-media-without-quitting-second-option",
+        "count": 1,
+        "anchorTexts": [
+          "不離職經營自媒體值得嗎？從分享、收入到工作之外的可能性"
+        ]
+      },
+      {
+        "from": "side-hustle-no-results-continue-or-stop",
+        "to": "threads-no-traffic-diagnosis",
+        "count": 1,
+        "anchorTexts": [
+          "Threads 沒流量怎麼辦？"
+        ]
+      },
+      {
+        "from": "ai-output-quality-check",
+        "to": "ai-work-start-guide",
+        "count": 2,
+        "anchorTexts": [
+          "上班族 AI 入門（2027）：如何把 AI 用進日常工作？從一件麻煩事開始",
+          "上班族如何使用 AI？日常工作應用與入門教學（2027）"
+        ]
+      },
+      {
+        "from": "ai-output-quality-check",
+        "to": "ai-work-team-lesson-06",
+        "count": 1,
+        "anchorTexts": [
+          "AI 工作流程如何測試與優化？從錯誤案例修正 AI 工作規範"
+        ]
+      },
+      {
+        "from": "ai-output-quality-check",
+        "to": "judgment-in-ai-era",
+        "count": 2,
+        "anchorTexts": [
+          "AI 時代如何培養判斷力？多做、多看，累積自己的實務經驗",
+          "如何培養判斷力？從實務經驗與持續觀察開始"
+        ]
+      },
+      {
+        "from": "ai-work-start-guide",
+        "to": "ai-output-quality-check",
+        "count": 1,
+        "anchorTexts": [
+          "AI 生成內容如何查證？資料安全、內容檢查與結果驗證"
+        ]
+      },
+      {
+        "from": "ai-work-start-guide",
+        "to": "ai-work-efficiency-time-quality-cost",
+        "count": 1,
+        "anchorTexts": [
+          "AI 真的能提升工作效率嗎？從時間、品質與修改成本算清楚"
+        ]
+      },
+      {
+        "from": "ai-work-start-guide",
+        "to": "ai-work-team-lesson-02",
+        "count": 1,
+        "anchorTexts": [
+          "免費 AI 工具推薦與比較：ChatGPT、Gemini、Claude、Grok、Perplexity 怎麼選？"
+        ]
+      },
+      {
+        "from": "ai-work-start-guide",
+        "to": "ai-work-team-lesson-03",
+        "count": 1,
+        "anchorTexts": [
+          "如何設定 AI 工作角色？透過訪談建立適合自己的 AI 助手"
+        ]
+      },
+      {
+        "from": "ai-work-start-guide",
+        "to": "ai-work-team-resources-glossary",
+        "count": 1,
+        "anchorTexts": [
+          "AI 名詞解釋：Prompt、AI 幻覺、上下文視窗與工作流"
+        ]
+      },
+      {
+        "from": "ai-work-start-guide",
+        "to": "ai-work-team-resources-templates",
+        "count": 1,
+        "anchorTexts": [
+          "AI 工作流程模板下載：12 組可直接複製的提示詞"
+        ]
+      },
+      {
+        "from": "audience-is-not-a-label",
+        "to": "digital-marketing-basics",
+        "count": 1,
+        "anchorTexts": [
+          "數位行銷是什麼？入門認識消費者、通路與行銷方式"
+        ]
+      },
+      {
+        "from": "audience-is-not-a-label",
+        "to": "marketing-positioning",
+        "count": 1,
+        "anchorTexts": [
+          "品牌定位怎麼做？從顧客認知、競品與企業方向找定位"
+        ]
+      },
+      {
+        "from": "audience-is-not-a-label",
+        "to": "mvp-validation-and-break-even-guide",
+        "count": 2,
+        "anchorTexts": [
+          "MVP 是什麼？如何驗證產品需求、付費意願與損益兩平點計算",
+          "MVP 怎麼驗證？產品需求、付費意願與損益兩平計算"
+        ]
+      },
+      {
+        "from": "business-thinking-start-guide",
+        "to": "analyze-company-strategy-public-info",
+        "count": 1,
+        "anchorTexts": [
+          "如何分析一家公司？用公開資訊看懂企業策略與商業模式"
+        ]
+      },
+      {
+        "from": "business-thinking-start-guide",
+        "to": "how-ai-changes-cost-and-competition",
+        "count": 1,
+        "anchorTexts": [
+          "AI 如何改變商業模式？成本結構與競爭優勢的變化"
+        ]
+      },
+      {
+        "from": "business-thinking-start-guide",
+        "to": "personal-brand-trust-not-reach",
+        "count": 1,
+        "anchorTexts": [
+          "個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）"
+        ]
+      },
+      {
+        "from": "business-thinking-start-guide",
+        "to": "pricing-strategy-value-based-guide",
+        "count": 1,
+        "anchorTexts": [
+          "產品定價策略怎麼訂？成本、競爭與價值定價比較與實戰建議"
+        ]
+      },
+      {
+        "from": "business-thinking-start-guide",
+        "to": "why-business-exists-nine-questions",
+        "count": 1,
+        "anchorTexts": [
+          "商業模式怎麼分析？從需求、價值與成本看一門生意為什麼成立"
+        ]
+      },
+      {
+        "from": "career-opportunity-cost-decision",
+        "to": "business-thinking-start-guide",
+        "count": 2,
+        "anchorTexts": [
+          "商業思考入門：從品牌如何賣東西，學會如何行銷自己",
+          "商業思維怎麼學？從品牌如何賣東西理解一門生意"
+        ]
+      },
+      {
+        "from": "career-opportunity-cost-decision",
+        "to": "working-professional-self-study-guide",
+        "count": 2,
+        "anchorTexts": [
+          "上班族自學怎麼安排？從解決問題開始，比硬排學習時間更重要"
+        ]
+      },
+      {
+        "from": "content-channel-trust-growth",
+        "to": "personal-brand-trust-not-reach",
+        "count": 2,
+        "anchorTexts": [
+          "行銷與個人品牌新手入門（2027）：從目標開始，找到適合自己的經營方式",
+          "個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）"
+        ]
+      },
+      {
+        "from": "content-channel-trust-growth",
+        "to": "substack-taiwan-newsletter-guide",
+        "count": 2,
+        "anchorTexts": [
+          "Substack 台灣怎麼用（2027）？適合誰經營、如何累積讀者與收費限制"
+        ]
+      },
+      {
+        "from": "content-channel-trust-growth",
+        "to": "threads-no-traffic-diagnosis",
+        "count": 1,
+        "anchorTexts": [
+          "Threads 沒流量怎麼辦？從內容定位、受眾到互動，找出流量低的原因"
+        ]
+      },
+      {
+        "from": "deliberate-practice-knowledge-work",
+        "to": "ai-work-start-guide",
+        "count": 1,
+        "anchorTexts": [
+          "上班族 AI 入門（2027）：如何把 AI 用進日常工作？從一件麻煩事開始"
+        ]
+      },
+      {
+        "from": "deliberate-practice-knowledge-work",
+        "to": "judgment-in-ai-era",
+        "count": 2,
+        "anchorTexts": [
+          "AI 時代如何培養判斷力？多做、多看，累積自己的實務經驗",
+          "如何培養判斷力？從實務經驗與持續觀察開始"
+        ]
+      },
+      {
+        "from": "deliberate-practice-knowledge-work",
+        "to": "learning-thinking-start-guide",
+        "count": 2,
+        "anchorTexts": [
+          "讀書總是記不住？從閱讀、思考到輸出，找到適合自己的讀書方法",
+          "讀書怎麼記得更牢？從理解、思考到輸出建立閱讀方法"
+        ]
+      },
+      {
+        "from": "deliberate-practice-knowledge-work",
+        "to": "working-professional-self-study-guide",
+        "count": 2,
+        "anchorTexts": [
+          "上班族自學怎麼安排？從解決問題開始，比硬排學習時間更重要"
+        ]
+      },
+      {
+        "from": "ga4-bounce-rate-key-events-guide",
+        "to": "digital-marketing-basics",
+        "count": 1,
+        "anchorTexts": [
+          "數位行銷是什麼？入門認識消費者、通路與行銷方式"
+        ]
+      },
+      {
+        "from": "ga4-bounce-rate-key-events-guide",
+        "to": "marketing-metrics-2026-what-to-track",
+        "count": 2,
+        "anchorTexts": [
+          "行銷指標有哪些？怎麼看懂數據背後的問題？",
+          "行銷 KPI 有哪些？常見行銷指標與 5 個決策數字（2027）"
+        ]
+      },
+      {
+        "from": "ga4-bounce-rate-key-events-guide",
+        "to": "seo-on-page",
+        "count": 1,
+        "anchorTexts": [
+          "SEO 文章結構怎麼寫？標題、首段、H2、圖片與 On-Page 六項檢查"
+        ]
+      },
+      {
+        "from": "gsc-crawled-not-indexed-fix",
+        "to": "ai-work-start-guide",
+        "count": 1,
+        "anchorTexts": [
+          "上班族 AI 入門（2027）：如何把 AI 用進日常工作？從一件麻煩事開始"
+        ]
+      },
+      {
+        "from": "gsc-crawled-not-indexed-fix",
+        "to": "seo-how-seo-works",
+        "count": 1,
+        "anchorTexts": [
+          "SEO 是什麼？用圖書館理解 Google 爬取、索引與排名"
+        ]
+      },
+      {
+        "from": "gsc-crawled-not-indexed-fix",
+        "to": "seo-keywords",
+        "count": 2,
+        "anchorTexts": [
+          "關鍵字怎麼找？從搜尋意圖拆解長尾與核心詞",
+          "SEO 關鍵字怎麼找？從搜尋需求與顧客問題挖掘關鍵字"
+        ]
+      },
+      {
+        "from": "gsc-crawled-not-indexed-fix",
+        "to": "seo-on-page",
+        "count": 2,
+        "anchorTexts": [
+          "SEO 頁面優化怎麼做？標題、內文與結構檢核",
+          "SEO 文章結構怎麼寫？標題、首段、H2、圖片與 On-Page 六項檢查"
+        ]
+      },
+      {
+        "from": "judgment-in-ai-era",
+        "to": "ai-output-quality-check",
+        "count": 2,
+        "anchorTexts": [
+          "AI 產出怎麼檢查？用 4 個標準判斷能不能直接用",
+          "AI 生成內容如何查證？資料安全、內容檢查與結果驗證"
+        ]
+      },
+      {
+        "from": "judgment-in-ai-era",
+        "to": "ai-work-start-guide",
+        "count": 2,
+        "anchorTexts": [
+          "上班族 AI 入門（2027）：如何把 AI 用進日常工作？從一件麻煩事開始",
+          "上班族如何使用 AI？日常工作應用與入門教學（2027）"
+        ]
+      },
+      {
+        "from": "judgment-in-ai-era",
+        "to": "business-thinking-start-guide",
+        "count": 1,
+        "anchorTexts": [
+          "商業思維怎麼學？從品牌如何賣東西理解一門生意"
+        ]
+      },
+      {
+        "from": "judgment-in-ai-era",
+        "to": "marketing-metrics-2026-what-to-track",
+        "count": 1,
+        "anchorTexts": [
+          "行銷指標有哪些？怎麼看懂數據背後的問題？"
+        ]
+      },
+      {
+        "from": "learn-new-field-with-ai-30-days",
+        "to": "ai-output-quality-check",
+        "count": 2,
+        "anchorTexts": [
+          "AI 產出怎麼檢查？從資料安全、結果確認到交付前的人工判斷",
+          "AI 生成內容如何查證？資料安全、內容檢查與結果驗證"
+        ]
+      },
+      {
+        "from": "learn-new-field-with-ai-30-days",
+        "to": "ai-work-start-guide",
+        "count": 2,
+        "anchorTexts": [
+          "上班族 AI 入門（2027）：如何把 AI 用進日常工作？從一件麻煩事開始",
+          "上班族如何使用 AI？日常工作應用與入門教學（2027）"
+        ]
+      },
+      {
+        "from": "learn-new-field-with-ai-30-days",
+        "to": "learning-thinking-start-guide",
+        "count": 1,
+        "anchorTexts": [
+          "讀書總是記不住？從閱讀、思考到輸出，找到適合自己的讀書方法"
+        ]
+      },
+      {
+        "from": "learn-new-field-with-ai-30-days",
+        "to": "working-professional-self-study-guide",
+        "count": 2,
+        "anchorTexts": [
+          "上班族自學怎麼安排？從解決問題開始，比硬排學習時間更重要"
+        ]
+      },
+      {
+        "from": "learning-thinking-start-guide",
+        "to": "ai-work-start-guide",
+        "count": 1,
+        "anchorTexts": [
+          "上班族如何使用 AI？日常工作應用與入門教學（2027）"
+        ]
+      },
+      {
+        "from": "learning-thinking-start-guide",
+        "to": "business-thinking-start-guide",
+        "count": 1,
+        "anchorTexts": [
+          "商業思維怎麼學？從品牌如何賣東西理解一門生意"
+        ]
+      },
+      {
+        "from": "learning-thinking-start-guide",
+        "to": "working-professional-self-study-guide",
+        "count": 1,
+        "anchorTexts": [
+          "上班族自學怎麼安排？從解決問題開始，比硬排學習時間更重要"
+        ]
+      },
+      {
+        "from": "marketing-diagnosis",
+        "to": "ga4-bounce-rate-key-events-guide",
+        "count": 2,
+        "anchorTexts": [
+          "GA4 跳出率怎麼看？計算方式、正常值與改善方法，附重要事件設定教學"
+        ]
+      },
+      {
+        "from": "marketing-diagnosis",
+        "to": "marketing-metrics-2026-what-to-track",
+        "count": 2,
+        "anchorTexts": [
+          "行銷指標有哪些？怎麼看懂數據背後的問題？",
+          "行銷 KPI 有哪些？常見行銷指標與 5 個決策數字（2027）"
+        ]
+      },
+      {
+        "from": "marketing-diagnosis",
+        "to": "pricing-strategy-value-based-guide",
+        "count": 2,
+        "anchorTexts": [
+          "產品定價策略怎麼訂？成本、競爭與價值定價比較與實戰建議"
+        ]
+      },
+      {
+        "from": "marketing-positioning",
+        "to": "audience-is-not-a-label",
+        "count": 2,
+        "anchorTexts": [
+          "目標客群 TA 怎麼找？從現有客戶、競品使用者到實際購買行為",
+          "目標客群怎麼找？從現有客戶與競品使用者做 TA 分析"
+        ]
+      },
+      {
+        "from": "marketing-positioning",
+        "to": "content-channel-trust-growth",
+        "count": 2,
+        "anchorTexts": [
+          "內容行銷、通路到品牌信任：曝光之後，關係如何延續",
+          "內容行銷如何建立品牌信任？從曝光、轉換到長期關係"
+        ]
+      },
+      {
+        "from": "marketing-positioning",
+        "to": "personal-brand-trust-not-reach",
+        "count": 2,
+        "anchorTexts": [
+          "行銷與個人品牌新手入門（2027）：從目標開始，找到適合自己的經營方式",
+          "個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）"
+        ]
+      },
+      {
+        "from": "mvp-validation-and-break-even-guide",
+        "to": "business-thinking-start-guide",
+        "count": 1,
+        "anchorTexts": [
+          "商業思維怎麼學？從品牌如何賣東西理解一門生意"
+        ]
+      },
+      {
+        "from": "mvp-validation-and-break-even-guide",
+        "to": "content-to-product-knowledge-business",
+        "count": 2,
+        "anchorTexts": [
+          "把內容變成知識產品：從免費分享到付費交付的轉換路線",
+          "知識變現怎麼開始？從專業找到第一個付費客戶（2027）"
+        ]
+      },
+      {
+        "from": "mvp-validation-and-break-even-guide",
+        "to": "pricing-strategy-value-based-guide",
+        "count": 2,
+        "anchorTexts": [
+          "產品定價策略怎麼訂？成本、競爭與價值定價比較與實戰建議"
+        ]
+      },
+      {
+        "from": "mvp-validation-and-break-even-guide",
+        "to": "sales-forecast-4-methods",
+        "count": 1,
+        "anchorTexts": [
+          "業績預估怎麼做？4 種營收預估方法、公式與可直接套用的試算範例"
+        ]
+      },
+      {
+        "from": "pricing-strategy-value-based-guide",
+        "to": "business-thinking-start-guide",
+        "count": 2,
+        "anchorTexts": [
+          "商業思維怎麼學？從品牌如何賣東西理解一門生意"
+        ]
+      },
+      {
+        "from": "pricing-strategy-value-based-guide",
+        "to": "content-to-product-knowledge-business",
+        "count": 2,
+        "anchorTexts": [
+          "把內容變成知識產品：從免費分享到付費交付的轉換路線",
+          "知識變現怎麼開始？從專業找到第一個付費客戶（2027）"
+        ]
+      },
+      {
+        "from": "pricing-strategy-value-based-guide",
+        "to": "free-zero-price-business-models",
+        "count": 2,
+        "anchorTexts": [
+          "免費商業模式怎麼賺錢？四種常見結構與轉換邏輯",
+          "《免費！揭開零定價的獲利祕密》重點整理與心得：四種免費商業模式解析"
+        ]
+      },
+      {
+        "from": "pricing-strategy-value-based-guide",
+        "to": "mvp-validation-and-break-even-guide",
+        "count": 2,
+        "anchorTexts": [
+          "最小可行性驗證與損益兩平計算",
+          "MVP 怎麼驗證？產品需求、付費意願與損益兩平計算"
+        ]
+      },
+      {
+        "from": "pricing-strategy-value-based-guide",
+        "to": "sales-forecast-4-methods",
+        "count": 1,
+        "anchorTexts": [
+          "業績預估怎麼做？4 種營收預估方法、公式與可直接套用的試算範例"
+        ]
+      },
+      {
+        "from": "self-media-first-month-positioning-or-posting",
+        "to": "personal-brand-trust-not-reach",
+        "count": 2,
+        "anchorTexts": [
+          "行銷與個人品牌新手入門（2027）：從目標開始，找到適合自己的經營方式",
+          "個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）"
+        ]
+      },
+      {
+        "from": "self-media-first-month-positioning-or-posting",
+        "to": "personal-knowledge-system-minimal",
+        "count": 1,
+        "anchorTexts": [
+          "個人知識管理怎麼做？用 3 個步驟建立能持續使用的知識系統"
+        ]
+      },
+      {
+        "from": "self-media-first-month-positioning-or-posting",
+        "to": "sales-forecast-4-methods",
+        "count": 1,
+        "anchorTexts": [
+          "營收預估怎麼做？四種常見預測方法與適用情境"
+        ]
+      },
+      {
+        "from": "self-media-first-month-positioning-or-posting",
+        "to": "substack-taiwan-newsletter-guide",
+        "count": 1,
+        "anchorTexts": [
+          "Substack 台灣怎麼用（2027）？適合誰經營、如何累積讀者與收費限制"
+        ]
+      },
+      {
+        "from": "senior-employees-ai-upskilling-strategy-not-replaced",
+        "to": "ai-work-start-guide",
+        "count": 2,
+        "anchorTexts": [
+          "上班族 AI 入門（2027）：如何把 AI 用進日常工作？從一件麻煩事開始",
+          "上班族如何使用 AI？日常工作應用與入門教學（2027）"
+        ]
+      },
+      {
+        "from": "senior-employees-ai-upskilling-strategy-not-replaced",
+        "to": "career-opportunity-cost-decision",
+        "count": 2,
+        "anchorTexts": [
+          "轉職機會成本怎麼評估（2027）？新工作值得去嗎？先比較現況與生活代價"
+        ]
+      },
+      {
+        "from": "senior-employees-ai-upskilling-strategy-not-replaced",
+        "to": "career-strategy-after-35",
+        "count": 1,
+        "anchorTexts": [
+          "35 歲轉職前怎麼規劃？評估市場價值、風險與家庭因素（2027）"
+        ]
+      },
+      {
+        "from": "senior-employees-ai-upskilling-strategy-not-replaced",
+        "to": "deliberate-practice-knowledge-work",
+        "count": 1,
+        "anchorTexts": [
+          "如何提升工作能力？從實際工作、框架與跨領域學習開始"
+        ]
+      },
+      {
+        "from": "senior-employees-ai-upskilling-strategy-not-replaced",
+        "to": "judgment-in-ai-era",
+        "count": 2,
+        "anchorTexts": [
+          "AI 時代如何培養判斷力？多做、多看，累積自己的實務經驗",
+          "如何培養判斷力？從實務經驗與持續觀察開始"
+        ]
+      },
+      {
+        "from": "substack-taiwan-newsletter-guide",
+        "to": "content-to-product-knowledge-business",
+        "count": 1,
+        "anchorTexts": [
+          "知識變現怎麼開始？從專業找到第一個付費客戶（2027）"
+        ]
+      },
+      {
+        "from": "substack-taiwan-newsletter-guide",
+        "to": "free-zero-price-business-models",
+        "count": 1,
+        "anchorTexts": [
+          "《免費！揭開零定價的獲利祕密》重點整理與心得：四種免費商業模式解析"
+        ]
+      },
+      {
+        "from": "substack-taiwan-newsletter-guide",
+        "to": "personal-brand-trust-not-reach",
+        "count": 2,
+        "anchorTexts": [
+          "行銷與個人品牌新手入門（2027）：從目標開始，找到適合自己的經營方式",
+          "個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）"
+        ]
+      },
+      {
+        "from": "substack-taiwan-newsletter-guide",
+        "to": "threads-monetize",
+        "count": 1,
+        "anchorTexts": [
+          "Threads 如何經營？發文頻率、留言互動與自然導流"
+        ]
+      },
+      {
+        "from": "threads-no-traffic-diagnosis",
+        "to": "personal-brand-trust-not-reach",
+        "count": 2,
+        "anchorTexts": [
+          "個人品牌怎麼開始？先搞懂定位、內容與受眾關係",
+          "個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）"
+        ]
+      },
+      {
+        "from": "threads-no-traffic-diagnosis",
+        "to": "threads-monetize",
+        "count": 1,
+        "anchorTexts": [
+          "Threads 如何經營？發文頻率、留言互動與自然導流"
+        ]
+      },
+      {
+        "from": "threads-no-traffic-diagnosis",
+        "to": "threads-what-to-post",
+        "count": 1,
+        "anchorTexts": [
+          "Threads 要發什麼？10 個發文題材與貼文寫法"
+        ]
+      },
+      {
+        "from": "threads-not-pro",
+        "to": "personal-brand-trust-not-reach",
+        "count": 1,
+        "anchorTexts": [
+          "個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）"
+        ]
+      },
+      {
+        "from": "threads-not-pro",
+        "to": "self-media-first-month-positioning-or-posting",
+        "count": 1,
+        "anchorTexts": [
+          "自媒體新手怎麼開始？第一個月的定位與發文計畫（2027）"
+        ]
+      },
+      {
+        "from": "threads-not-pro",
+        "to": "threads-monetize",
+        "count": 1,
+        "anchorTexts": [
+          "Threads 如何經營？發文頻率、留言互動與自然導流"
+        ]
+      },
+      {
+        "from": "threads-not-pro",
+        "to": "threads-no-traffic-diagnosis",
+        "count": 1,
+        "anchorTexts": [
+          "Threads 沒流量怎麼辦？從內容定位、受眾到互動，找出流量低的原因"
+        ]
+      },
+      {
+        "from": "threads-not-pro",
+        "to": "threads-what-to-post",
+        "count": 2,
+        "anchorTexts": [
+          "Threads 要發什麼？從日常觀察、觀點到互動選題",
+          "Threads 要發什麼？10 個發文題材與貼文寫法"
+        ]
+      },
+      {
+        "from": "working-professional-self-study-guide",
+        "to": "ai-era-skill-selection-generalist",
+        "count": 1,
+        "anchorTexts": [
+          "AI 時代如何選擇學習技能？從實際需求培養自己的通用型能力"
+        ]
+      },
+      {
+        "from": "working-professional-self-study-guide",
+        "to": "learn-new-field-with-ai-30-days",
+        "count": 1,
+        "anchorTexts": [
+          "用 AI 學習新領域怎麼開始？從建立知識框架到深入學習"
+        ]
+      },
+      {
+        "from": "working-professional-self-study-guide",
+        "to": "learning-thinking-start-guide",
+        "count": 1,
+        "anchorTexts": [
+          "讀書怎麼記得更牢？從理解、思考到輸出建立閱讀方法"
+        ]
+      },
+      {
+        "from": "working-professional-self-study-guide",
+        "to": "personal-brand-trust-not-reach",
+        "count": 2,
+        "anchorTexts": [
+          "個人品牌怎麼開始？先搞懂定位、內容與受眾關係",
+          "個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）"
+        ]
+      },
+      {
+        "from": "storytelling-marketing-book-notes",
+        "to": "ai-copywriting-mistakes",
+        "count": 1,
+        "anchorTexts": [
+          "提煉賣點、餵真實資料與避開 AI 長文案毛病"
+        ]
+      },
+      {
+        "from": "storytelling-marketing-book-notes",
+        "to": "content-channel-trust-growth",
+        "count": 1,
+        "anchorTexts": [
+          "內容行銷如何建立品牌信任？從曝光、轉換到長期關係"
+        ]
+      },
+      {
+        "from": "storytelling-marketing-book-notes",
+        "to": "laws-of-communication-book-notes",
+        "count": 1,
+        "anchorTexts": [
+          "《溝通的黃金法則》"
+        ]
+      },
+      {
+        "from": "storytelling-marketing-book-notes",
+        "to": "marketing-positioning",
+        "count": 1,
+        "anchorTexts": [
+          "行銷從診斷開始｜第 4 章：從比較對象找到品牌定位"
+        ]
+      },
+      {
+        "from": "storytelling-marketing-book-notes",
+        "to": "personal-brand-trust-not-reach",
+        "count": 1,
+        "anchorTexts": [
+          "個人品牌怎麼做才有效？讓對的人理解、信任、記得你"
+        ]
+      },
+      {
+        "from": "storytelling-marketing-book-notes",
+        "to": "traffic-pool-book-notes",
+        "count": 1,
+        "anchorTexts": [
+          "《流量池》"
+        ]
+      },
+      {
+        "from": "storytelling-marketing-book-notes",
+        "to": "visible-thinking-book-notes",
+        "count": 1,
+        "anchorTexts": [
+          "《看得見的高效思考》"
+        ]
+      },
+      {
+        "from": "traffic-pool-book-notes",
+        "to": "audience-is-not-a-label",
+        "count": 1,
+        "anchorTexts": [
+          "受眾不是標籤：用情境、任務與替代方案重新定義客群"
+        ]
+      },
+      {
+        "from": "traffic-pool-book-notes",
+        "to": "content-channel-trust-growth",
+        "count": 1,
+        "anchorTexts": [
+          "從內容、通路到信任：成長不是把曝光做大，而是把信任累積起來"
+        ]
+      },
+      {
+        "from": "traffic-pool-book-notes",
+        "to": "content-to-product-knowledge-business",
+        "count": 1,
+        "anchorTexts": [
+          "知識變現怎麼開始？從專業找到第一個付費客戶（2027）"
+        ]
+      },
+      {
+        "from": "traffic-pool-book-notes",
+        "to": "free-zero-price-business-models",
+        "count": 1,
+        "anchorTexts": [
+          "《免費！揭開零定價的獲利祕密》重點整理與心得：四種免費商業模式解析"
+        ]
+      },
+      {
+        "from": "traffic-pool-book-notes",
+        "to": "marketing-diagnosis",
+        "count": 1,
+        "anchorTexts": [
+          "行銷從診斷開始｜第 2 章：流量 × 轉換 × 客單價 × 回購四段診斷"
+        ]
+      },
+      {
+        "from": "traffic-pool-book-notes",
+        "to": "personal-brand-trust-not-reach",
+        "count": 1,
+        "anchorTexts": [
+          "個人品牌怎麼做才有效？讓對的人理解、信任、記得你"
+        ]
+      },
+      {
+        "from": "traffic-pool-book-notes",
+        "to": "what-i-didnt-learn-in-business-school",
+        "count": 1,
+        "anchorTexts": [
+          "《不只是件白襯衫》重點整理與心得：商學院沒教的策略實戰與行銷判斷"
+        ]
+      },
+      {
+        "from": "almanack-of-naval-ravikant-book-notes",
+        "to": "career-strategy-after-35",
+        "count": 2,
+        "anchorTexts": [
+          "35 歲轉職前怎麼規劃？盤點自己能帶走的市場價值",
+          "35 歲轉職前怎麼規劃？評估市場價值、風險與家庭因素"
+        ]
+      },
+      {
+        "from": "almanack-of-naval-ravikant-book-notes",
+        "to": "content-to-product-knowledge-business",
+        "count": 2,
+        "anchorTexts": [
+          "知識怎麼變成收入？從內容到產品的 3 種模式",
+          "知識變現怎麼開始？從專業找到第一個付費客戶（2027）"
+        ]
+      },
+      {
+        "from": "almanack-of-naval-ravikant-book-notes",
+        "to": "free-zero-price-business-models",
+        "count": 2,
+        "anchorTexts": [
+          "《免費！揭開零定價的獲利祕密》"
+        ]
+      },
+      {
+        "from": "almanack-of-naval-ravikant-book-notes",
+        "to": "judgment-in-ai-era",
+        "count": 1,
+        "anchorTexts": [
+          "AI 時代如何培養判斷力？為什麼問對問題比找答案重要"
+        ]
+      },
+      {
+        "from": "almanack-of-naval-ravikant-book-notes",
+        "to": "one-person-company-ai-work-system",
+        "count": 1,
+        "anchorTexts": [
+          "一人公司怎麼運作？用 AI 建立可穩定交付的工作系統"
+        ]
+      },
+      {
+        "from": "almanack-of-naval-ravikant-book-notes",
+        "to": "personal-brand-trust-not-reach",
+        "count": 1,
+        "anchorTexts": [
+          "個人品牌怎麼做才有效？讓對的人理解、信任、記得你"
+        ]
+      },
+      {
+        "from": "almanack-of-naval-ravikant-book-notes",
+        "to": "traffic-pool-book-notes",
+        "count": 1,
+        "anchorTexts": [
+          "《流量池》"
+        ]
+      },
+      {
+        "from": "almanack-of-naval-ravikant-book-notes",
+        "to": "visible-thinking-book-notes",
+        "count": 1,
+        "anchorTexts": [
+          "《看得見的高效思考》"
+        ]
+      },
+      {
+        "from": "expert-secrets-book-notes",
+        "to": "audience-is-not-a-label",
+        "count": 1,
+        "anchorTexts": [
+          "受眾分析與五個市場需求實測驗證方法"
+        ]
+      },
+      {
+        "from": "expert-secrets-book-notes",
+        "to": "career-strategy-after-35",
+        "count": 1,
+        "anchorTexts": [
+          "職涯規劃與可帶走市場價值的盤點方法"
+        ]
+      },
+      {
+        "from": "expert-secrets-book-notes",
+        "to": "content-to-product-knowledge-business",
+        "count": 1,
+        "anchorTexts": [
+          "知識怎麼變成收入？從內容到產品的 3 種模式"
+        ]
+      },
+      {
+        "from": "expert-secrets-book-notes",
+        "to": "laws-of-communication-book-notes",
+        "count": 1,
+        "anchorTexts": [
+          "《溝通的黃金法則》"
+        ]
+      },
+      {
+        "from": "expert-secrets-book-notes",
+        "to": "marketing-diagnosis",
+        "count": 1,
+        "anchorTexts": [
+          "行銷從診斷開始｜第 2 章：用「流量 × 轉換 × 客單價 × 回購」做行銷診斷"
+        ]
+      },
+      {
+        "from": "expert-secrets-book-notes",
+        "to": "personal-brand-trust-not-reach",
+        "count": 1,
+        "anchorTexts": [
+          "個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）"
+        ]
+      },
+      {
+        "from": "expert-secrets-book-notes",
+        "to": "storytelling-marketing-book-notes",
+        "count": 2,
+        "anchorTexts": [
+          "《故事行銷》"
+        ]
+      },
+      {
+        "from": "expert-secrets-book-notes",
+        "to": "traffic-pool-book-notes",
+        "count": 1,
+        "anchorTexts": [
+          "《流量池》"
+        ]
+      },
+      {
+        "from": "google-ai-pro-vs-free-limits-family-sharing",
+        "to": "ai-output-quality-check",
+        "count": 1,
+        "anchorTexts": [
+          "AI 生成內容如何查證？資料安全、內容檢查與結果驗證"
+        ]
+      },
+      {
+        "from": "google-ai-pro-vs-free-limits-family-sharing",
+        "to": "ai-work-team-lesson-02",
+        "count": 1,
+        "anchorTexts": [
+          "免費 AI 工具推薦與比較：ChatGPT、Gemini、Claude、Grok、Perplexity 怎麼選？"
+        ]
+      },
+      {
+        "from": "google-ai-pro-vs-free-limits-family-sharing",
+        "to": "claude-vs-chatgpt-proposal",
+        "count": 1,
+        "anchorTexts": [
+          "Claude vs ChatGPT 怎麼選（2027）？文案、長文與工作情境比較"
+        ]
+      },
+      {
+        "from": "google-ai-pro-vs-free-limits-family-sharing",
+        "to": "notebooklm-complete-guide-2026",
+        "count": 2,
+        "anchorTexts": [
+          "NotebookLM 教學（2027）：功能實測、提問指令與知識庫"
+        ]
+      },
+      {
+        "from": "laws-of-communication-book-notes",
+        "to": "almanack-of-naval-ravikant-book-notes",
+        "count": 1,
+        "anchorTexts": [
+          "《納瓦爾寶典》"
+        ]
+      },
+      {
+        "from": "laws-of-communication-book-notes",
+        "to": "audience-is-not-a-label",
+        "count": 1,
+        "anchorTexts": [
+          "受眾不是標籤：用情境、任務與替代方案重新定義客群"
+        ]
+      },
+      {
+        "from": "laws-of-communication-book-notes",
+        "to": "claude-vs-chatgpt-proposal",
+        "count": 1,
+        "anchorTexts": [
+          "客戶簡報前，用 Claude 跑一遍「反對意見模擬」實戰流程"
+        ]
+      },
+      {
+        "from": "laws-of-communication-book-notes",
+        "to": "content-channel-trust-growth",
+        "count": 2,
+        "anchorTexts": [
+          "從內容、通路到信任：成長不是把曝光做大，而是把信任累積起來",
+          "內容行銷如何建立品牌信任？從曝光、轉換到長期關係"
+        ]
+      },
+      {
+        "from": "laws-of-communication-book-notes",
+        "to": "judgment-in-ai-era",
+        "count": 1,
+        "anchorTexts": [
+          "AI 時代如何培養判斷力？從提問、證據到後果，重新看待判斷"
+        ]
+      },
+      {
+        "from": "laws-of-communication-book-notes",
+        "to": "personal-brand-trust-not-reach",
+        "count": 1,
+        "anchorTexts": [
+          "個人品牌怎麼做才有效？讓對的人理解、信任、記得你"
+        ]
+      },
+      {
+        "from": "laws-of-communication-book-notes",
+        "to": "seven-habits-book-notes",
+        "count": 1,
+        "anchorTexts": [
+          "《與成功有約》七個習慣"
+        ]
+      },
+      {
+        "from": "laws-of-communication-book-notes",
+        "to": "traffic-pool-book-notes",
+        "count": 2,
+        "anchorTexts": [
+          "《流量池》：流量不只是把人帶進來，而是讓每一次接觸都能變成下一次生意",
+          "《流量池》"
+        ]
+      },
+      {
+        "from": "laws-of-communication-book-notes",
+        "to": "visible-thinking-book-notes",
+        "count": 2,
+        "anchorTexts": [
+          "《看得見的高效思考》：真正有說服力的表達，從你能不能把想法整理清楚開始",
+          "《看得見的高效思考》"
+        ]
+      },
+      {
+        "from": "seven-habits-book-notes",
+        "to": "almanack-of-naval-ravikant-book-notes",
+        "count": 2,
+        "anchorTexts": [
+          "《納瓦爾寶典》"
+        ]
+      },
+      {
+        "from": "seven-habits-book-notes",
+        "to": "deliberate-practice-knowledge-work",
+        "count": 1,
+        "anchorTexts": [
+          "如何提升工作能力？從實際工作、框架與跨領域學習開始"
+        ]
+      },
+      {
+        "from": "seven-habits-book-notes",
+        "to": "expert-secrets-book-notes",
+        "count": 1,
+        "anchorTexts": [
+          "《專家機密》"
+        ]
+      },
+      {
+        "from": "seven-habits-book-notes",
+        "to": "judgment-in-ai-era",
+        "count": 1,
+        "anchorTexts": [
+          "如何培養判斷力？從實務經驗與持續觀察開始"
+        ]
+      },
+      {
+        "from": "seven-habits-book-notes",
+        "to": "laws-of-communication-book-notes",
+        "count": 2,
+        "anchorTexts": [
+          "《溝通的黃金法則》"
+        ]
+      },
+      {
+        "from": "seven-habits-book-notes",
+        "to": "personal-brand-trust-not-reach",
+        "count": 1,
+        "anchorTexts": [
+          "個人品牌怎麼做才有效？讓對的人理解、信任、記得你"
+        ]
+      },
+      {
+        "from": "seven-habits-book-notes",
+        "to": "senior-employees-ai-upskilling-strategy-not-replaced",
+        "count": 1,
+        "anchorTexts": [
+          "AI 時代如何用解決問題與判斷能力避免被取代"
+        ]
+      },
+      {
+        "from": "visible-thinking-book-notes",
+        "to": "ai-output-quality-check",
+        "count": 1,
+        "anchorTexts": [
+          "AI 產出怎麼檢查？四道審核關卡與主管週會報告實戰"
+        ]
+      },
+      {
+        "from": "visible-thinking-book-notes",
+        "to": "audience-is-not-a-label",
+        "count": 1,
+        "anchorTexts": [
+          "受眾不是標籤：用情境、任務與替代方案重新定義客群"
+        ]
+      },
+      {
+        "from": "visible-thinking-book-notes",
+        "to": "deliberate-practice-knowledge-work",
+        "count": 1,
+        "anchorTexts": [
+          "如何提升工作能力？從實際工作、框架與跨領域學習開始"
+        ]
+      },
+      {
+        "from": "visible-thinking-book-notes",
+        "to": "judgment-in-ai-era",
+        "count": 2,
+        "anchorTexts": [
+          "AI 時代如何培養判斷力？為什麼問對問題比找答案重要",
+          "如何培養判斷力？從實務經驗與持續觀察開始"
+        ]
+      },
+      {
+        "from": "visible-thinking-book-notes",
+        "to": "learning-thinking-start-guide",
+        "count": 1,
+        "anchorTexts": [
+          "讀書怎麼記得更牢？從理解、思考到輸出建立閱讀方法"
+        ]
+      },
+      {
+        "from": "visible-thinking-book-notes",
+        "to": "personal-knowledge-system-minimal",
+        "count": 1,
+        "anchorTexts": [
+          "個人知識管理怎麼做？收集、理解到輸出的最小系統"
+        ]
+      },
+      {
+        "from": "what-i-didnt-learn-in-business-school",
+        "to": "ai-work-start-guide",
+        "count": 1,
+        "anchorTexts": [
+          "上班族如何使用 AI？日常工作應用與入門教學（2027）"
+        ]
+      },
+      {
+        "from": "what-i-didnt-learn-in-business-school",
+        "to": "analyze-company-strategy-public-info",
+        "count": 1,
+        "anchorTexts": [
+          "如何分析一家公司？用公開資訊看懂企業策略與商業模式"
+        ]
+      },
+      {
+        "from": "what-i-didnt-learn-in-business-school",
+        "to": "audience-is-not-a-label",
+        "count": 1,
+        "anchorTexts": [
+          "受眾不是標籤：用情境、任務與替代方案重新定義客群"
+        ]
+      },
+      {
+        "from": "what-i-didnt-learn-in-business-school",
+        "to": "career-strategy-after-35",
+        "count": 1,
+        "anchorTexts": [
+          "如何盤點離職後能帶走的市場價值與職涯規劃"
+        ]
+      },
+      {
+        "from": "what-i-didnt-learn-in-business-school",
+        "to": "free-zero-price-business-models",
+        "count": 1,
+        "anchorTexts": [
+          "《免費！揭開零定價的獲利祕密》重點整理與心得：四種免費商業模式解析"
+        ]
+      },
+      {
+        "from": "what-i-didnt-learn-in-business-school",
+        "to": "marketing-diagnosis",
+        "count": 1,
+        "anchorTexts": [
+          "行銷從診斷開始｜第 2 章：流量 × 轉換 × 客單價 × 回購四段診斷"
+        ]
+      },
+      {
+        "from": "free-zero-price-business-models",
+        "to": "content-channel-trust-growth",
+        "count": 1,
+        "anchorTexts": [
+          "從內容、通路到信任：成長不是把曝光做大，而是把信任累積起來"
+        ]
+      },
+      {
+        "from": "free-zero-price-business-models",
+        "to": "content-to-product-knowledge-business",
+        "count": 1,
+        "anchorTexts": [
+          "知識怎麼變成收入？從內容到產品的 3 種模式"
+        ]
+      },
+      {
+        "from": "free-zero-price-business-models",
+        "to": "how-ai-changes-cost-and-competition",
+        "count": 1,
+        "anchorTexts": [
+          "AI 如何改變商業模式？成本結構與競爭優勢的變化"
+        ]
+      },
+      {
+        "from": "free-zero-price-business-models",
+        "to": "why-business-exists-nine-questions",
+        "count": 1,
+        "anchorTexts": [
+          "商業模式怎麼分析？從需求、價值與成本看一門生意為什麼成立"
+        ]
+      },
+      {
+        "from": "ai-work-team-resources-glossary",
+        "to": "ai-output-quality-check",
+        "count": 1,
+        "anchorTexts": [
+          "AI 生成內容如何查證？資料安全、內容檢查與結果驗證"
+        ]
+      },
+      {
+        "from": "ai-work-team-resources-glossary",
+        "to": "ai-work-team-resources-prompts",
+        "count": 1,
+        "anchorTexts": [
+          "職場 AI Prompt 指令範本庫：研究、寫作、會議與客服可直接複製"
+        ]
+      },
+      {
+        "from": "ai-work-team-resources-glossary",
+        "to": "ai-work-team-resources-templates",
+        "count": 1,
+        "anchorTexts": [
+          "AI 工作流程模板下載：12 組可直接複製的提示詞"
+        ]
+      },
+      {
+        "from": "ai-work-team-resources-prompts",
+        "to": "ai-work-team-resources-templates",
+        "count": 2,
+        "anchorTexts": [
+          "AI 工作流程模板下載：12 組可直接複製的提示詞"
+        ]
+      },
+      {
+        "from": "ai-work-team-resources-prompts",
+        "to": "ai-work-team-workflows-content-creation",
+        "count": 1,
+        "anchorTexts": [
+          "AI 行銷工作流程：文章、社群貼文與電子報產製模板"
+        ]
+      },
+      {
+        "from": "ai-work-team-resources-prompts",
+        "to": "ai-work-team-workflows-customer-reply",
+        "count": 1,
+        "anchorTexts": [
+          "AI 客服工作流程：客戶回覆、客訴分類與 FAQ 提示詞模板"
+        ]
+      },
+      {
+        "from": "ai-work-team-resources-prompts",
+        "to": "ai-work-team-workflows-market-research",
+        "count": 1,
+        "anchorTexts": [
+          "AI 市場研究怎麼做？用 AI 整理訪談、分析資料與製作簡報"
+        ]
+      },
+      {
+        "from": "ai-work-team-resources-prompts",
+        "to": "ai-work-team-workflows-meeting-notes",
+        "count": 1,
+        "anchorTexts": [
+          "AI 會議紀錄與專案管理：議程、進度追蹤、週報與 SOP 模板"
+        ]
+      },
+      {
+        "from": "ai-work-team-workflows-content-creation",
+        "to": "ai-copywriting-mistakes",
+        "count": 1,
+        "anchorTexts": [
+          "AI 寫廣告文案的 3 個常見問題：短文案還行，長文越寫越容易出錯"
+        ]
+      },
+      {
+        "from": "ai-work-team-workflows-content-creation",
+        "to": "ai-output-quality-check",
+        "count": 1,
+        "anchorTexts": [
+          "AI 生成內容如何查證？資料安全、內容檢查與結果驗證"
+        ]
+      },
+      {
+        "from": "ai-work-team-workflows-content-creation",
+        "to": "ai-work-start-guide",
+        "count": 1,
+        "anchorTexts": [
+          "上班族如何使用 AI？日常工作應用與入門教學（2027）"
+        ]
+      },
+      {
+        "from": "ai-work-team-workflows-content-creation",
+        "to": "ai-work-team-resources-templates",
+        "count": 1,
+        "anchorTexts": [
+          "AI 工作流程模板下載：12 組可直接複製的提示詞"
+        ]
+      },
+      {
+        "from": "ai-work-team-workflows-content-creation",
+        "to": "writing-persuasion-logic",
+        "count": 1,
+        "anchorTexts": [
+          "有說服力的文章怎麼寫？用故事與證據建立論點"
+        ]
+      },
+      {
+        "from": "ai-work-team-workflows-customer-reply",
+        "to": "ai-output-quality-check",
+        "count": 1,
+        "anchorTexts": [
+          "AI 生成內容如何查證？資料安全、內容檢查與結果驗證"
+        ]
+      },
+      {
+        "from": "ai-work-team-workflows-customer-reply",
+        "to": "ai-work-start-guide",
+        "count": 1,
+        "anchorTexts": [
+          "上班族如何使用 AI？日常工作應用與入門教學（2027）"
+        ]
+      },
+      {
+        "from": "ai-work-team-workflows-customer-reply",
+        "to": "ai-work-team-workflows-meeting-notes",
+        "count": 1,
+        "anchorTexts": [
+          "AI 會議紀錄與專案管理：議程、進度追蹤、週報與 SOP 模板"
+        ]
+      },
+      {
+        "from": "ai-work-team-workflows-market-research",
+        "to": "ai-batch-review-analysis",
+        "count": 1,
+        "anchorTexts": [
+          "AI 分析客戶評論與留言：從上百則評論抓出真正值得改的方向"
+        ]
+      },
+      {
+        "from": "ai-work-team-workflows-market-research",
+        "to": "ai-output-quality-check",
+        "count": 1,
+        "anchorTexts": [
+          "AI 生成內容如何查證？資料安全、內容檢查與結果驗證"
+        ]
+      },
+      {
+        "from": "ai-work-team-workflows-market-research",
+        "to": "claude-vs-chatgpt-proposal",
+        "count": 1,
+        "anchorTexts": [
+          "Claude vs ChatGPT 怎麼選（2027）？寫提案與長文實測比較"
+        ]
+      },
+      {
+        "from": "ai-work-team-workflows-market-research",
+        "to": "notebooklm-complete-guide-2026",
+        "count": 1,
+        "anchorTexts": [
+          "NotebookLM 教學（2027）：功能實測、提問指令與知識庫"
+        ]
+      },
+      {
+        "from": "ai-work-team-workflows-meeting-notes",
+        "to": "ai-output-quality-check",
+        "count": 1,
+        "anchorTexts": [
+          "AI 生成內容如何查證？資料安全、內容檢查與結果驗證"
+        ]
+      },
+      {
+        "from": "ai-work-team-workflows-meeting-notes",
+        "to": "ai-work-start-guide",
+        "count": 1,
+        "anchorTexts": [
+          "上班族如何使用 AI？日常工作應用與入門教學（2027）"
+        ]
+      },
+      {
+        "from": "ai-work-team-workflows-meeting-notes",
+        "to": "personal-knowledge-system-minimal",
+        "count": 1,
+        "anchorTexts": [
+          "個人知識管理怎麼做？用 3 個步驟建立能持續使用的知識系統"
+        ]
+      },
+      {
+        "from": "analyze-company-strategy-public-info",
+        "to": "marketing-diagnosis",
+        "count": 1,
+        "anchorTexts": [
+          "業績下滑原因怎麼分析？從流量、轉換率、客單價與回購找問題"
+        ]
+      },
+      {
+        "from": "analyze-company-strategy-public-info",
+        "to": "sales-forecast-4-methods",
+        "count": 1,
+        "anchorTexts": [
+          "業績預估怎麼做？4 種營收預估方法與試算範例"
+        ]
+      },
+      {
+        "from": "analyze-company-strategy-public-info",
+        "to": "why-business-exists-nine-questions",
+        "count": 1,
+        "anchorTexts": [
+          "一門生意為什麼成立？商業模式九大問題與獲利結構完整指南"
+        ]
+      },
+      {
+        "from": "how-ai-changes-cost-and-competition",
+        "to": "analyze-company-strategy-public-info",
+        "count": 1,
+        "anchorTexts": [
+          "如何分析一家公司？用公開資訊看懂企業策略與商業模式"
+        ]
+      },
+      {
+        "from": "how-ai-changes-cost-and-competition",
+        "to": "pricing-strategy-value-based-guide",
+        "count": 1,
+        "anchorTexts": [
+          "產品定價策略怎麼訂？成本、競爭與價值定價比較與實戰建議"
+        ]
+      },
+      {
+        "from": "how-ai-changes-cost-and-competition",
+        "to": "why-business-exists-nine-questions",
+        "count": 1,
+        "anchorTexts": [
+          "一門生意為什麼成立"
+        ]
+      },
+      {
+        "from": "seo-internal-links",
+        "to": "gsc-crawled-not-indexed-fix",
+        "count": 2,
+        "anchorTexts": [
+          "GSC 已檢索未建立索引排查清單",
+          "下一章｜SEO 文章未被 Google 收錄怎麼辦？GSC 索引問題檢查教學"
+        ]
+      },
+      {
+        "from": "seo-internal-links",
+        "to": "seo-on-page",
+        "count": 1,
+        "anchorTexts": [
+          "上一章｜SEO 文章結構怎麼寫？標題、首段、H2、圖片與 On-Page 六項檢查"
+        ]
+      },
+      {
+        "from": "seo-internal-links",
+        "to": "seo-self-study-guide",
+        "count": 1,
+        "anchorTexts": [
+          "SEO 自學怎麼開始？先理解 Google 原理，再從用戶搜尋需求開始"
+        ]
+      },
+      {
+        "from": "seo-keywords",
+        "to": "free-seo-tools",
+        "count": 1,
+        "anchorTexts": [
+          "免費 SEO 工具推薦：GSC、GA4 搭配 AI，先把網站看懂"
+        ]
+      },
+      {
+        "from": "seo-keywords",
+        "to": "search-intent-guide",
+        "count": 1,
+        "anchorTexts": [
+          "上一章｜搜尋意圖是什麼？4 種類型與判斷方法，先看搜尋者要完成什麼事"
+        ]
+      },
+      {
+        "from": "seo-keywords",
+        "to": "seo-on-page",
+        "count": 1,
+        "anchorTexts": [
+          "下一章｜SEO 文章結構怎麼寫？標題、首段、H2、圖片與 On-Page 六項檢查"
+        ]
+      },
+      {
+        "from": "seo-on-page",
+        "to": "gsc-crawled-not-indexed-fix",
+        "count": 1,
+        "anchorTexts": [
+          "SEO 文章未被 Google 收錄怎麼辦？GSC 索引問題檢查教學"
+        ]
+      },
+      {
+        "from": "seo-on-page",
+        "to": "seo-internal-links",
+        "count": 1,
+        "anchorTexts": [
+          "下一章｜SEO 內部連結怎麼做？用主題集群把網站權重集中到核心頁面"
+        ]
+      },
+      {
+        "from": "seo-on-page",
+        "to": "seo-keywords",
+        "count": 1,
+        "anchorTexts": [
+          "上一章｜SEO 關鍵字怎麼找？從搜尋需求與顧客問題挖掘關鍵字"
+        ]
+      },
+      {
+        "from": "seo-on-page",
+        "to": "website-speed-seo-checks",
+        "count": 1,
+        "anchorTexts": [
+          "網站速度怎麼檢查？PageSpeed Insights 與 Core Web Vitals 看卡點"
+        ]
+      },
+      {
+        "from": "seo-on-page",
+        "to": "writing-persuasion-logic",
+        "count": 1,
+        "anchorTexts": [
+          "有說服力的文章怎麼寫？用故事與證據建立論點"
+        ]
+      },
+      {
+        "from": "why-business-exists-nine-questions",
+        "to": "analyze-company-strategy-public-info",
+        "count": 1,
+        "anchorTexts": [
+          "如何分析一家公司？用公開資訊看懂企業策略與商業模式"
+        ]
+      },
+      {
+        "from": "why-business-exists-nine-questions",
+        "to": "audience-is-not-a-label",
+        "count": 1,
+        "anchorTexts": [
+          "目標客群怎麼找？從現有客戶與競品使用者做 TA 分析"
+        ]
+      },
+      {
+        "from": "why-business-exists-nine-questions",
+        "to": "how-ai-changes-cost-and-competition",
+        "count": 1,
+        "anchorTexts": [
+          "AI 正在改變哪些成本與競爭優勢？"
+        ]
+      },
+      {
+        "from": "why-business-exists-nine-questions",
+        "to": "marketing-diagnosis",
+        "count": 1,
+        "anchorTexts": [
+          "行銷從診斷開始：四段業績診斷"
+        ]
+      },
+      {
+        "from": "why-business-exists-nine-questions",
+        "to": "marketing-metrics-2026-what-to-track",
+        "count": 1,
+        "anchorTexts": [
+          "CAC、ROAS 與損益兩平指標對照"
+        ]
+      },
+      {
+        "from": "why-business-exists-nine-questions",
+        "to": "mvp-validation-and-break-even-guide",
+        "count": 2,
+        "anchorTexts": [
+          "MVP 怎麼驗證？產品需求、付費意願與損益兩平計算",
+          "點子值不值得投入？用 MVP 驗證產品需求、付費意願與損益兩平"
+        ]
+      },
+      {
+        "from": "why-business-exists-nine-questions",
+        "to": "pricing-strategy-value-based-guide",
+        "count": 2,
+        "anchorTexts": [
+          "產品定價策略怎麼訂？成本、競爭與價值定價比較與實戰建議"
+        ]
+      },
+      {
+        "from": "why-business-exists-nine-questions",
+        "to": "sales-forecast-4-methods",
+        "count": 1,
+        "anchorTexts": [
+          "業績預估怎麼做？4 種營收預估方法、公式與可直接套用的試算範例"
+        ]
+      },
+      {
+        "from": "threads-monetize",
+        "to": "threads-not-pro",
+        "count": 1,
+        "anchorTexts": [
+          "第一篇｜Threads 新手經營教學：如何開始發文並找到內容方向"
+        ]
+      },
+      {
+        "from": "threads-monetize",
+        "to": "threads-what-to-post",
+        "count": 1,
+        "anchorTexts": [
+          "上一篇｜Threads 要發什麼？10 個發文題材與貼文寫法"
+        ]
+      },
+      {
+        "from": "threads-what-to-post",
+        "to": "threads-monetize",
+        "count": 1,
+        "anchorTexts": [
+          "下一篇｜Threads 如何經營？發文頻率、留言互動與自然導流"
+        ]
+      },
+      {
+        "from": "threads-what-to-post",
+        "to": "threads-no-traffic-diagnosis",
+        "count": 1,
+        "anchorTexts": [
+          "Threads 沒流量怎麼辦？從內容定位、受眾到互動，找出流量低的原因"
+        ]
+      },
+      {
+        "from": "threads-what-to-post",
+        "to": "threads-not-pro",
+        "count": 1,
+        "anchorTexts": [
+          "上一篇｜Threads 新手經營教學：如何開始發文並找到內容方向"
+        ]
+      },
+      {
+        "from": "threads-what-to-post",
+        "to": "writing-persuasion-logic",
+        "count": 1,
+        "anchorTexts": [
+          "有說服力的文章怎麼寫？用故事與證據建立論點"
+        ]
+      },
+      {
+        "from": "seo-how-seo-works",
+        "to": "free-seo-tools",
+        "count": 1,
+        "anchorTexts": [
+          "免費 SEO 工具推薦：GSC、GA4 搭配 AI，先把網站看懂"
+        ]
+      },
+      {
+        "from": "seo-how-seo-works",
+        "to": "seo-internal-links",
+        "count": 2,
+        "anchorTexts": [
+          "內部連結怎麼做？用主題關聯與自然脈絡強化網站結構",
+          "SEO 內部連結怎麼做？用主題集群把網站權重集中到核心頁面"
+        ]
+      },
+      {
+        "from": "seo-how-seo-works",
+        "to": "seo-self-study-guide",
+        "count": 2,
+        "anchorTexts": [
+          "SEO 自學怎麼開始？先理解原理，再從用戶搜尋需求開始",
+          "SEO 自學怎麼開始？先理解 Google 原理，再從用戶搜尋需求開始"
+        ]
+      },
+      {
+        "from": "seo-self-study-guide",
+        "to": "digital-marketing-basics",
+        "count": 1,
+        "anchorTexts": [
+          "數位行銷是什麼？入門認識消費者、通路與行銷方式"
+        ]
+      },
+      {
+        "from": "seo-self-study-guide",
+        "to": "free-seo-tools",
+        "count": 2,
+        "anchorTexts": [
+          "免費 SEO 工具推薦：GSC、GA4 搭配 AI，先把網站看懂"
+        ]
+      },
+      {
+        "from": "seo-self-study-guide",
+        "to": "search-intent-guide",
+        "count": 1,
+        "anchorTexts": [
+          "搜尋意圖是什麼？4 種類型與判斷方法"
+        ]
+      },
+      {
+        "from": "seo-self-study-guide",
+        "to": "seo-how-seo-works",
+        "count": 1,
+        "anchorTexts": [
+          "SEO 是什麼？用圖書館理解 Google 爬取、索引與排名"
+        ]
+      },
+      {
+        "from": "seo-self-study-guide",
+        "to": "seo-keywords",
+        "count": 1,
+        "anchorTexts": [
+          "SEO 關鍵字怎麼找？從搜尋需求與顧客問題挖掘關鍵字"
+        ]
+      },
+      {
+        "from": "seo-self-study-guide",
+        "to": "seo-on-page",
+        "count": 2,
+        "anchorTexts": [
+          "SEO On Page 優化：網站內容與頁面優化",
+          "SEO 文章結構怎麼寫？標題、首段、H2、圖片與 On-Page 六項檢查"
+        ]
+      },
+      {
+        "from": "free-seo-tools",
+        "to": "ga4-bounce-rate-key-events-guide",
+        "count": 2,
+        "anchorTexts": [
+          "GA4 跳出率與重要事件怎麼看？從進站互動判讀內容價值",
+          "GA4 跳出率怎麼看？計算方式、正常值與改善方法，附重要事件設定教學"
+        ]
+      },
+      {
+        "from": "free-seo-tools",
+        "to": "gsc-crawled-not-indexed-fix",
+        "count": 2,
+        "anchorTexts": [
+          "GSC「已檢索－目前尚未索引」怎麼辦？常見原因與排查順序",
+          "SEO 文章未被 Google 收錄怎麼辦？GSC 索引問題檢查教學"
+        ]
+      },
+      {
+        "from": "free-seo-tools",
+        "to": "seo-internal-links",
+        "count": 1,
+        "anchorTexts": [
+          "主題集群與內部連結"
+        ]
+      },
+      {
+        "from": "free-seo-tools",
+        "to": "seo-keywords",
+        "count": 2,
+        "anchorTexts": [
+          "SEO 關鍵字怎麼找？從搜尋意圖到長尾詞的實戰方法",
+          "SEO 關鍵字怎麼找？從搜尋需求與顧客問題挖掘關鍵字"
+        ]
+      },
+      {
+        "from": "free-seo-tools",
+        "to": "website-speed-seo-checks",
+        "count": 2,
+        "anchorTexts": [
+          "網站速度怎麼檢查？用 PageSpeed Insights 看懂核心網頁指標與改善優先順序",
+          "網站速度怎麼檢查？PageSpeed Insights 與 Core Web Vitals 看卡點"
+        ]
+      },
+      {
+        "from": "career-strategy-after-35",
+        "to": "career-opportunity-cost-decision",
+        "count": 2,
+        "anchorTexts": [
+          "職涯選擇怎麼做？用機會成本看轉職、留任與副業的取捨",
+          "轉職機會成本怎麼評估（2027）？新工作值得去嗎？先比較現況與生活代價"
+        ]
+      },
+      {
+        "from": "career-strategy-after-35",
+        "to": "content-to-product-knowledge-business",
+        "count": 2,
+        "anchorTexts": [
+          "知識變現怎麼做（2027）？從現有專業開始，找到第一個願意付費的客戶",
+          "知識變現怎麼開始？從專業找到第一個付費客戶（2027）"
+        ]
+      },
+      {
+        "from": "career-strategy-after-35",
+        "to": "deliberate-practice-knowledge-work",
+        "count": 1,
+        "anchorTexts": [
+          "如何提升工作能力？從實際工作、框架與跨領域學習開始"
+        ]
+      },
+      {
+        "from": "career-strategy-after-35",
+        "to": "one-person-company-ai-work-system",
+        "count": 1,
+        "anchorTexts": [
+          "一人公司怎麼經營？工作流程、AI 協作與時間管理（2027）"
+        ]
+      },
+      {
+        "from": "career-strategy-after-35",
+        "to": "senior-employees-ai-upskilling-strategy-not-replaced",
+        "count": 1,
+        "anchorTexts": [
+          "AI 會取代我的工作嗎？哪些工作任務容易被 AI 自動化？"
+        ]
+      },
+      {
+        "from": "personal-brand-trust-not-reach",
+        "to": "business-thinking-start-guide",
+        "count": 1,
+        "anchorTexts": [
+          "商業思維怎麼學？從品牌如何賣東西理解一門生意"
+        ]
+      },
+      {
+        "from": "personal-brand-trust-not-reach",
+        "to": "content-to-product-knowledge-business",
+        "count": 2,
+        "anchorTexts": [
+          "知識變現怎麼做（2027）？從現有專業開始，找到第一個願意付費的客戶",
+          "知識變現怎麼開始？從專業找到第一個付費客戶（2027）"
+        ]
+      },
+      {
+        "from": "personal-brand-trust-not-reach",
+        "to": "self-media-first-month-positioning-or-posting",
+        "count": 2,
+        "anchorTexts": [
+          "自媒體第一個月做什麼（2027）？先找到初心，再拆解第一個行動",
+          "自媒體新手怎麼開始？第一個月的定位與發文計畫（2027）"
+        ]
+      },
+      {
+        "from": "one-person-company-ai-work-system",
+        "to": "ai-output-quality-check",
+        "count": 2,
+        "anchorTexts": [
+          "AI 產出品質怎麼把關？我用來避免「看起來很像、實際不能用」的 5 個檢查步驟",
+          "AI 生成內容如何查證？資料安全、內容檢查與結果驗證"
+        ]
+      },
+      {
+        "from": "one-person-company-ai-work-system",
+        "to": "ai-work-team-lesson-06",
+        "count": 2,
+        "anchorTexts": [
+          "AI 工作流怎麼測試與優化？從實際錯誤找原因，讓 AI 修正工作規範",
+          "AI 工作流程如何測試與優化？從錯誤案例修正 AI 工作規範"
+        ]
+      },
+      {
+        "from": "one-person-company-ai-work-system",
+        "to": "content-to-product-knowledge-business",
+        "count": 2,
+        "anchorTexts": [
+          "知識變現怎麼做（2027）？從現有專業開始，找到第一個願意付費的客戶",
+          "知識變現怎麼開始？從專業找到第一個付費客戶（2027）"
+        ]
+      },
+      {
+        "from": "one-person-company-ai-work-system",
+        "to": "personal-knowledge-system-minimal",
+        "count": 2,
+        "anchorTexts": [
+          "個人知識管理（PKM）怎麼做？收集、理解到輸出的最小系統（2026）",
+          "個人知識管理怎麼做？用 3 個步驟建立能持續使用的知識系統"
+        ]
+      },
+      {
+        "from": "content-to-product-knowledge-business",
+        "to": "mvp-validation-and-break-even-guide",
+        "count": 2,
+        "anchorTexts": [
+          "MVP 驗證與損益平衡怎麼算？新手推出產品前必做的實戰評估",
+          "MVP 怎麼驗證？產品需求、付費意願與損益兩平計算"
+        ]
+      },
+      {
+        "from": "content-to-product-knowledge-business",
+        "to": "personal-brand-trust-not-reach",
+        "count": 2,
+        "anchorTexts": [
+          "個人品牌怎麼建立信任而不是只追曝光？我的實戰做法",
+          "個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）"
+        ]
+      },
+      {
+        "from": "content-to-product-knowledge-business",
+        "to": "pricing-strategy-value-based-guide",
+        "count": 2,
+        "anchorTexts": [
+          "定價策略怎麼做？從成本、競爭到價值定價的實戰指南",
+          "產品定價策略怎麼訂？成本、競爭與價值定價比較與實戰建議"
+        ]
+      },
+      {
+        "from": "content-to-product-knowledge-business",
+        "to": "threads-monetize",
+        "count": 2,
+        "anchorTexts": [
+          "Threads 怎麼變現？從內容累積、信任建立到自然成交的實戰路徑",
+          "Threads 如何經營？發文頻率、留言互動與自然導流"
+        ]
+      },
+      {
+        "from": "ai-work-team-resources-templates",
+        "to": "ai-work-team-lesson-03",
+        "count": 2,
+        "anchorTexts": [
+          "AI 角色分工怎麼設？讓 AI 訪問你，建立適合自己的工作角色",
+          "如何設定 AI 工作角色？透過訪談建立適合自己的 AI 助手"
+        ]
+      },
+      {
+        "from": "ai-work-team-resources-templates",
+        "to": "ai-work-team-lesson-04",
+        "count": 1,
+        "anchorTexts": [
+          "如何讓 ChatGPT 了解你？用 AI 訪談建立個人背景設定文件"
+        ]
+      },
+      {
+        "from": "ai-work-team-resources-templates",
+        "to": "ai-work-team-lesson-05",
+        "count": 1,
+        "anchorTexts": [
+          "多個 AI 工具如何分工協作？工作交接與跨 AI 任務接力"
+        ]
+      },
+      {
+        "from": "ai-work-team-resources-templates",
+        "to": "ai-work-team-lesson-06",
+        "count": 1,
+        "anchorTexts": [
+          "AI 工作流程如何測試與優化？從錯誤案例修正 AI 工作規範"
+        ]
+      },
+      {
+        "from": "ai-work-team-resources-templates",
+        "to": "ai-work-team-resources-prompts",
+        "count": 3,
+        "anchorTexts": [
+          "職場 AI Prompt 指令範本庫：研究、寫作、會議與客服可直接複製",
+          "職場 AI Prompt 指令範本庫"
+        ]
+      },
+      {
+        "from": "ai-work-team-lesson-06",
+        "to": "ai-output-quality-check",
+        "count": 2,
+        "anchorTexts": [
+          "AI 產出品質怎麼把關？我用來避免「看起來很像、實際不能用」的 5 個檢查步驟",
+          "AI 生成內容如何查證？資料安全、內容檢查與結果驗證"
+        ]
+      },
+      {
+        "from": "ai-work-team-lesson-06",
+        "to": "ai-work-team-lesson-05",
+        "count": 1,
+        "anchorTexts": [
+          "多個 AI 工具如何分工協作？工作交接與跨 AI 任務接力"
+        ]
+      },
+      {
+        "from": "ai-work-team-lesson-06",
+        "to": "ai-work-team-workflows-content-creation",
+        "count": 1,
+        "anchorTexts": [
+          "AI 行銷工作流程：文章、社群貼文與電子報產製模板"
+        ]
+      },
+      {
+        "from": "ai-work-team-lesson-06",
+        "to": "ai-work-team-workflows-meeting-notes",
+        "count": 2,
+        "anchorTexts": [
+          "AI 怎麼幫你整理會議與專案經驗？把做完的事變成可複用的知識",
+          "AI 會議紀錄與專案管理：議程、進度追蹤、週報與 SOP 模板"
+        ]
+      },
+      {
+        "from": "ai-work-team-lesson-05",
+        "to": "ai-work-team-lesson-02",
+        "count": 2,
+        "anchorTexts": [
+          "免費 AI 工具推薦與比較：ChatGPT、Gemini、Claude、Grok、Perplexity 怎麼選？"
+        ]
+      },
+      {
+        "from": "ai-work-team-lesson-05",
+        "to": "ai-work-team-lesson-04",
+        "count": 1,
+        "anchorTexts": [
+          "如何讓 ChatGPT 了解你？用 AI 訪談建立個人背景設定文件"
+        ]
+      },
+      {
+        "from": "ai-work-team-lesson-05",
+        "to": "ai-work-team-workflows-market-research",
+        "count": 1,
+        "anchorTexts": [
+          "AI 市場研究怎麼做？用 AI 整理訪談、分析資料與製作簡報"
+        ]
+      },
+      {
+        "from": "ai-work-team-lesson-05",
+        "to": "one-person-company-ai-work-system",
+        "count": 2,
+        "anchorTexts": [
+          "一人公司怎麼用 AI 建立工作系統？我的實戰架構與日常運作",
+          "一人公司怎麼經營？工作流程、AI 協作與時間管理（2027）"
+        ]
+      },
+      {
+        "from": "ai-work-team-lesson-04",
+        "to": "ai-work-team-lesson-03",
+        "count": 2,
+        "anchorTexts": [
+          "AI 角色分工怎麼設？讓 AI 訪問你，建立適合自己的工作角色",
+          "如何設定 AI 工作角色？透過訪談建立適合自己的 AI 助手"
+        ]
+      },
+      {
+        "from": "ai-work-team-lesson-04",
+        "to": "ai-work-team-lesson-05",
+        "count": 1,
+        "anchorTexts": [
+          "多個 AI 工具如何分工協作？工作交接與跨 AI 任務接力"
+        ]
+      },
+      {
+        "from": "ai-work-team-lesson-04",
+        "to": "personal-knowledge-system-minimal",
+        "count": 2,
+        "anchorTexts": [
+          "個人知識管理（PKM）怎麼做？收集、理解到輸出的最小系統（2026）",
+          "個人知識管理怎麼做？用 3 個步驟建立能持續使用的知識系統"
+        ]
+      },
+      {
+        "from": "ai-work-team-lesson-03",
+        "to": "ai-work-start-guide",
+        "count": 1,
+        "anchorTexts": [
+          "上班族如何使用 AI？日常工作應用與入門教學（2027）"
+        ]
+      },
+      {
+        "from": "ai-work-team-lesson-03",
+        "to": "ai-work-team-lesson-04",
+        "count": 1,
+        "anchorTexts": [
+          "下一課｜如何讓 ChatGPT 了解你？用 AI 訪談建立個人背景設定文件"
+        ]
+      },
+      {
+        "from": "ai-work-team-lesson-03",
+        "to": "ai-work-team-lesson-05",
+        "count": 1,
+        "anchorTexts": [
+          "多個 AI 工具如何分工協作？工作交接與跨 AI 任務接力"
+        ]
+      },
+      {
+        "from": "ai-work-team-lesson-03",
+        "to": "ai-work-team-resources-prompts",
+        "count": 2,
+        "anchorTexts": [
+          "AI 工作團隊提示詞範本庫",
+          "職場 AI Prompt 指令範本庫：研究、寫作、會議與客服可直接複製"
+        ]
+      },
+      {
+        "from": "ai-work-team-lesson-02",
+        "to": "ai-work-start-guide",
+        "count": 2,
+        "anchorTexts": [
+          "怎麼開始用 AI 工作？從 ChatGPT 問出第一個問題開始",
+          "上班族如何使用 AI？日常工作應用與入門教學（2027）"
+        ]
+      },
+      {
+        "from": "ai-work-team-lesson-02",
+        "to": "ai-work-team-lesson-03",
+        "count": 1,
+        "anchorTexts": [
+          "如何設定 AI 工作角色？透過訪談建立適合自己的 AI 助手"
+        ]
+      },
+      {
+        "from": "ai-work-team-lesson-02",
+        "to": "ai-work-team-resources-glossary",
+        "count": 1,
+        "anchorTexts": [
+          "AI 名詞解釋：Prompt、AI 幻覺、上下文視窗與工作流"
+        ]
+      },
+      {
+        "from": "ai-work-team-lesson-02",
+        "to": "claude-vs-chatgpt-proposal",
+        "count": 2,
+        "anchorTexts": [
+          "Claude vs. ChatGPT 寫提案怎麼選？我的實戰分工與使用建議",
+          "Claude vs ChatGPT 怎麼選（2027）？寫提案與長文實測比較"
+        ]
+      },
+      {
+        "from": "ai-work-team-lesson-02",
+        "to": "google-ai-pro-vs-free-limits-family-sharing",
+        "count": 2,
+        "anchorTexts": [
+          "Google AI Pro 方案值得買嗎？免費版限制、額度差異與家庭共用解析",
+          "Google AI Pro（Gemini）值得買嗎（2027）？費用與額度實測"
+        ]
+      },
+      {
+        "from": "ai-batch-review-analysis",
+        "to": "ai-copywriting-mistakes",
+        "count": 1,
+        "anchorTexts": [
+          "提煉賣點、餵真實資料與避開 AI 長文案三大毛病"
+        ]
+      },
+      {
+        "from": "ai-batch-review-analysis",
+        "to": "ai-work-start-guide",
+        "count": 1,
+        "anchorTexts": [
+          "上班族如何使用 AI？日常工作應用與入門教學（2027）"
+        ]
+      },
+      {
+        "from": "ai-batch-review-analysis",
+        "to": "ai-work-team-workflows-customer-reply",
+        "count": 1,
+        "anchorTexts": [
+          "AI 客服工作流程：客戶回覆、客訴分類與 FAQ 提示詞模板"
+        ]
+      },
+      {
+        "from": "ai-batch-review-analysis",
+        "to": "notebooklm-complete-guide-2026",
+        "count": 1,
+        "anchorTexts": [
+          "NotebookLM 教學（2027）：功能實測、提問指令與知識庫"
+        ]
+      },
+      {
+        "from": "marketing-metrics-2026-what-to-track",
+        "to": "ga4-bounce-rate-key-events-guide",
+        "count": 1,
+        "anchorTexts": [
+          "GA4 跳出率怎麼看？計算方式、正常值與改善方法，附重要事件設定教學"
+        ]
+      },
+      {
+        "from": "marketing-metrics-2026-what-to-track",
+        "to": "marketing-diagnosis",
+        "count": 2,
+        "anchorTexts": [
+          "業績掉了先查哪一段",
+          "業績下滑原因怎麼分析？從流量、轉換率、客單價與回購找問題"
+        ]
+      },
+      {
+        "from": "marketing-metrics-2026-what-to-track",
+        "to": "mvp-validation-and-break-even-guide",
+        "count": 1,
+        "anchorTexts": [
+          "MVP 怎麼驗證？產品需求、付費意願與損益兩平計算"
+        ]
+      },
+      {
+        "from": "marketing-metrics-2026-what-to-track",
+        "to": "why-business-exists-nine-questions",
+        "count": 1,
+        "anchorTexts": [
+          "定價與獲利結構"
+        ]
+      },
+      {
+        "from": "website-speed-seo-checks",
+        "to": "free-seo-tools",
+        "count": 1,
+        "anchorTexts": [
+          "免費 SEO 工具怎麼選"
+        ]
+      },
+      {
+        "from": "website-speed-seo-checks",
+        "to": "gsc-crawled-not-indexed-fix",
+        "count": 1,
+        "anchorTexts": [
+          "SEO 文章未被 Google 收錄怎麼辦？GSC 索引問題檢查教學"
+        ]
+      },
+      {
+        "from": "website-speed-seo-checks",
+        "to": "seo-on-page",
+        "count": 1,
+        "anchorTexts": [
+          "SEO 文章發布前檢查清單"
+        ]
+      },
+      {
+        "from": "website-speed-seo-checks",
+        "to": "seo-self-study-guide",
+        "count": 1,
+        "anchorTexts": [
+          "SEO 自學怎麼開始？先理解 Google 原理，再從用戶搜尋需求開始"
+        ]
+      },
+      {
+        "from": "sales-forecast-4-methods",
+        "to": "analyze-company-strategy-public-info",
+        "count": 1,
+        "anchorTexts": [
+          "如何分析一家公司？用公開資訊看懂企業策略與商業模式"
+        ]
+      },
+      {
+        "from": "sales-forecast-4-methods",
+        "to": "marketing-diagnosis",
+        "count": 1,
+        "anchorTexts": [
+          "業績掉了，先查哪一段？"
+        ]
+      },
+      {
+        "from": "sales-forecast-4-methods",
+        "to": "marketing-metrics-2026-what-to-track",
+        "count": 1,
+        "anchorTexts": [
+          "行銷 KPI 有哪些？常見行銷指標與 5 個決策數字（2027）"
+        ]
+      },
+      {
+        "from": "sales-forecast-4-methods",
+        "to": "why-business-exists-nine-questions",
+        "count": 1,
+        "anchorTexts": [
+          "商業模式怎麼分析？從需求、價值與成本看一門生意為什麼成立"
+        ]
+      },
+      {
+        "from": "notebooklm-complete-guide-2026",
+        "to": "claude-vs-chatgpt-proposal",
+        "count": 1,
+        "anchorTexts": [
+          "Claude vs ChatGPT 怎麼選（2027）？寫提案與長文實測比較"
+        ]
+      },
+      {
+        "from": "notebooklm-complete-guide-2026",
+        "to": "google-ai-pro-vs-free-limits-family-sharing",
+        "count": 2,
+        "anchorTexts": [
+          "Google AI Pro（Gemini）值得買嗎（2027）？費用與額度實測"
+        ]
+      },
+      {
+        "from": "notebooklm-complete-guide-2026",
+        "to": "learn-new-field-with-ai-30-days",
+        "count": 1,
+        "anchorTexts": [
+          "用 AI 學習新領域怎麼開始？從建立知識框架到深入學習"
+        ]
+      },
+      {
+        "from": "notebooklm-complete-guide-2026",
+        "to": "personal-knowledge-system-minimal",
+        "count": 1,
+        "anchorTexts": [
+          "個人知識管理怎麼做？用 3 個步驟建立能持續使用的知識系統"
+        ]
+      },
+      {
+        "from": "claude-vs-chatgpt-proposal",
+        "to": "ai-output-quality-check",
+        "count": 1,
+        "anchorTexts": [
+          "AI 生成內容如何查證？資料安全、內容檢查與結果驗證"
+        ]
+      },
+      {
+        "from": "claude-vs-chatgpt-proposal",
+        "to": "ai-work-team-lesson-02",
+        "count": 1,
+        "anchorTexts": [
+          "免費 AI 工具推薦與比較：ChatGPT、Gemini、Claude、Grok、Perplexity 怎麼選？"
+        ]
+      },
+      {
+        "from": "claude-vs-chatgpt-proposal",
+        "to": "google-ai-pro-vs-free-limits-family-sharing",
+        "count": 2,
+        "anchorTexts": [
+          "Google AI Pro（Gemini）值得買嗎（2027）？費用、真實體驗與適用需求整理"
+        ]
+      },
+      {
+        "from": "ai-copywriting-mistakes",
+        "to": "ai-batch-review-analysis",
+        "count": 1,
+        "anchorTexts": [
+          "AI 分析客戶評論與留言：從上百則評論抓出真正值得改的方向"
+        ]
+      },
+      {
+        "from": "ai-copywriting-mistakes",
+        "to": "ai-output-quality-check",
+        "count": 1,
+        "anchorTexts": [
+          "AI 生成內容如何查證？資料安全、內容檢查與結果驗證"
+        ]
+      },
+      {
+        "from": "ai-copywriting-mistakes",
+        "to": "audience-is-not-a-label",
+        "count": 1,
+        "anchorTexts": [
+          "目標客群怎麼找？從現有客戶與競品使用者做 TA 分析"
+        ]
+      },
+      {
+        "from": "ai-copywriting-mistakes",
+        "to": "claude-vs-chatgpt-proposal",
+        "count": 1,
+        "anchorTexts": [
+          "Claude vs ChatGPT：行銷人寫提案差別"
+        ]
+      },
+      {
+        "from": "ai-copywriting-mistakes",
+        "to": "marketing-metrics-2026-what-to-track",
+        "count": 1,
+        "anchorTexts": [
+          "行銷 KPI 有哪些？常見行銷指標與 5 個決策數字（2027）"
+        ]
+      },
+      {
+        "from": "ai-copywriting-mistakes",
+        "to": "writing-persuasion-logic",
+        "count": 2,
+        "anchorTexts": [
+          "內容行銷怎麼寫出故事",
+          "有說服力的文章怎麼寫？用故事與證據建立論點"
+        ]
+      },
+      {
+        "from": "personal-knowledge-system-minimal",
+        "to": "ai-work-team-workflows-meeting-notes",
+        "count": 1,
+        "anchorTexts": [
+          "AI 會議紀錄與專案管理：議程、進度追蹤、週報與 SOP 模板"
+        ]
+      },
+      {
+        "from": "personal-knowledge-system-minimal",
+        "to": "learn-new-field-with-ai-30-days",
+        "count": 1,
+        "anchorTexts": [
+          "用 AI 學習新領域怎麼開始？從建立知識框架到深入學習"
+        ]
+      },
+      {
+        "from": "personal-knowledge-system-minimal",
+        "to": "one-person-company-ai-work-system",
+        "count": 1,
+        "anchorTexts": [
+          "一人公司怎麼經營？工作流程、AI 協作與時間管理（2027）"
+        ]
+      },
+      {
+        "from": "search-intent-guide",
+        "to": "gsc-crawled-not-indexed-fix",
+        "count": 1,
+        "anchorTexts": [
+          "SEO 文章未被 Google 收錄怎麼辦？GSC 索引問題檢查教學"
+        ]
+      },
+      {
+        "from": "search-intent-guide",
+        "to": "seo-how-seo-works",
+        "count": 1,
+        "anchorTexts": [
+          "SEO 是什麼？用圖書館理解 Google 爬取、索引與排名"
+        ]
+      },
+      {
+        "from": "search-intent-guide",
+        "to": "seo-keywords",
+        "count": 1,
+        "anchorTexts": [
+          "關鍵字怎麼找？"
+        ]
+      },
+      {
+        "from": "search-intent-guide",
+        "to": "seo-on-page",
+        "count": 1,
+        "anchorTexts": [
+          "SEO 寫作怎麼做？"
+        ]
+      },
+      {
+        "from": "writing-persuasion-logic",
+        "to": "ai-copywriting-mistakes",
+        "count": 1,
+        "anchorTexts": [
+          "AI 寫廣告文案的 3 個常見問題：短文案還行，長文越寫越容易出錯"
+        ]
+      },
+      {
+        "from": "writing-persuasion-logic",
+        "to": "storytelling-marketing-book-notes",
+        "count": 1,
+        "anchorTexts": [
+          "《故事行銷》重點整理與心得：故事如何提升商品價值與說服力"
+        ]
+      },
+      {
+        "from": "writing-persuasion-logic",
+        "to": "visible-thinking-book-notes",
+        "count": 1,
+        "anchorTexts": [
+          "《看得見的高效思考》重點整理與心得：劉奕酉教你把想法變成好懂的視覺表達"
+        ]
+      },
+      {
+        "from": "digital-marketing-basics",
+        "to": "business-thinking-start-guide",
+        "count": 1,
+        "anchorTexts": [
+          "商業思維怎麼學？從品牌如何賣東西理解一門生意"
+        ]
+      },
+      {
+        "from": "digital-marketing-basics",
+        "to": "marketing-diagnosis",
+        "count": 1,
+        "anchorTexts": [
+          "業績下滑原因怎麼分析？從流量、轉換率、客單價與回購找問題"
+        ]
+      },
+      {
+        "from": "digital-marketing-basics",
+        "to": "marketing-metrics-2026-what-to-track",
+        "count": 1,
+        "anchorTexts": [
+          "行銷 KPI 有哪些？常見行銷指標與 5 個決策數字（2027）"
+        ]
+      },
+      {
+        "from": "digital-marketing-basics",
+        "to": "search-intent-guide",
+        "count": 1,
+        "anchorTexts": [
+          "搜尋意圖是什麼？4 種類型與判斷方法，先看搜尋者要完成什麼事"
+        ]
+      }
+    ],
+    "unresolvedArticleLinks": [],
+    "topicLinks": [
+      {
+        "from": "threads-algorithm-guide",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 1
+      },
+      {
+        "from": "ai-era-skill-selection-generalist",
+        "topicSlug": "learning-thinking",
+        "path": "/topics/learning-thinking/",
+        "count": 1
+      },
+      {
+        "from": "ai-work-efficiency-time-quality-cost",
+        "topicSlug": "work-ai",
+        "path": "/topics/work-ai/",
+        "count": 1
+      },
+      {
+        "from": "busy-without-progress-time-energy-priorities",
+        "topicSlug": "learning-thinking",
+        "path": "/topics/learning-thinking/",
+        "count": 1
+      },
+      {
+        "from": "self-media-without-quitting-second-option",
+        "topicSlug": "learning-thinking",
+        "path": "/topics/learning-thinking/",
+        "count": 1
+      },
+      {
+        "from": "side-hustle-no-results-continue-or-stop",
+        "topicSlug": "learning-thinking",
+        "path": "/topics/learning-thinking/",
+        "count": 1
+      },
+      {
+        "from": "ai-output-quality-check",
+        "topicSlug": "work-ai",
+        "path": "/topics/work-ai/",
+        "count": 1
+      },
+      {
+        "from": "ai-work-start-guide",
+        "topicSlug": "work-ai",
+        "path": "/topics/work-ai/",
+        "count": 1
+      },
+      {
+        "from": "audience-is-not-a-label",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 1
+      },
+      {
+        "from": "business-thinking-start-guide",
+        "topicSlug": "business-thinking",
+        "path": "/topics/business-thinking/",
+        "count": 1
+      },
+      {
+        "from": "career-opportunity-cost-decision",
+        "topicSlug": "learning-thinking",
+        "path": "/topics/learning-thinking/",
+        "count": 1
+      },
+      {
+        "from": "content-channel-trust-growth",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 1
+      },
+      {
+        "from": "deliberate-practice-knowledge-work",
+        "topicSlug": "learning-thinking",
+        "path": "/topics/learning-thinking/",
+        "count": 1
+      },
+      {
+        "from": "ga4-bounce-rate-key-events-guide",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 1
+      },
+      {
+        "from": "gsc-crawled-not-indexed-fix",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 1
+      },
+      {
+        "from": "judgment-in-ai-era",
+        "topicSlug": "learning-thinking",
+        "path": "/topics/learning-thinking/",
+        "count": 1
+      },
+      {
+        "from": "judgment-in-ai-era",
+        "topicSlug": "work-ai",
+        "path": "/topics/work-ai/",
+        "count": 1
+      },
+      {
+        "from": "learn-new-field-with-ai-30-days",
+        "topicSlug": "work-ai",
+        "path": "/topics/work-ai/",
+        "count": 1
+      },
+      {
+        "from": "learning-thinking-start-guide",
+        "topicSlug": "learning-thinking",
+        "path": "/topics/learning-thinking/",
+        "count": 1
+      },
+      {
+        "from": "marketing-diagnosis",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 1
+      },
+      {
+        "from": "marketing-positioning",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 1
+      },
+      {
+        "from": "mvp-validation-and-break-even-guide",
+        "topicSlug": "business-thinking",
+        "path": "/topics/business-thinking/",
+        "count": 1
+      },
+      {
+        "from": "pricing-strategy-value-based-guide",
+        "topicSlug": "business-thinking",
+        "path": "/topics/business-thinking/",
+        "count": 1
+      },
+      {
+        "from": "self-media-first-month-positioning-or-posting",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 1
+      },
+      {
+        "from": "senior-employees-ai-upskilling-strategy-not-replaced",
+        "topicSlug": "learning-thinking",
+        "path": "/topics/learning-thinking/",
+        "count": 1
+      },
+      {
+        "from": "substack-taiwan-newsletter-guide",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 1
+      },
+      {
+        "from": "threads-no-traffic-diagnosis",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 1
+      },
+      {
+        "from": "threads-not-pro",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 1
+      },
+      {
+        "from": "working-professional-self-study-guide",
+        "topicSlug": "learning-thinking",
+        "path": "/topics/learning-thinking/",
+        "count": 1
+      },
+      {
+        "from": "storytelling-marketing-book-notes",
+        "topicSlug": "learning-thinking",
+        "path": "/topics/learning-thinking/",
+        "count": 1
+      },
+      {
+        "from": "traffic-pool-book-notes",
+        "topicSlug": "business-thinking",
+        "path": "/topics/business-thinking/",
+        "count": 1
+      },
+      {
+        "from": "almanack-of-naval-ravikant-book-notes",
+        "topicSlug": "learning-thinking",
+        "path": "/topics/learning-thinking/",
+        "count": 1
+      },
+      {
+        "from": "expert-secrets-book-notes",
+        "topicSlug": "learning-thinking",
+        "path": "/topics/learning-thinking/",
+        "count": 1
+      },
+      {
+        "from": "google-ai-pro-vs-free-limits-family-sharing",
+        "topicSlug": "work-ai",
+        "path": "/topics/work-ai/",
+        "count": 1
+      },
+      {
+        "from": "laws-of-communication-book-notes",
+        "topicSlug": "learning-thinking",
+        "path": "/topics/learning-thinking/",
+        "count": 1
+      },
+      {
+        "from": "seven-habits-book-notes",
+        "topicSlug": "learning-thinking",
+        "path": "/topics/learning-thinking/",
+        "count": 1
+      },
+      {
+        "from": "visible-thinking-book-notes",
+        "topicSlug": "learning-thinking",
+        "path": "/topics/learning-thinking/",
+        "count": 1
+      },
+      {
+        "from": "what-i-didnt-learn-in-business-school",
+        "topicSlug": "business-thinking",
+        "path": "/topics/business-thinking/",
+        "count": 1
+      },
+      {
+        "from": "free-zero-price-business-models",
+        "topicSlug": "business-thinking",
+        "path": "/topics/business-thinking/",
+        "count": 1
+      },
+      {
+        "from": "ai-work-team-resources-glossary",
+        "topicSlug": "work-ai",
+        "path": "/topics/work-ai/",
+        "count": 1
+      },
+      {
+        "from": "ai-work-team-resources-prompts",
+        "topicSlug": "work-ai",
+        "path": "/topics/work-ai/",
+        "count": 1
+      },
+      {
+        "from": "ai-work-team-workflows-content-creation",
+        "topicSlug": "work-ai",
+        "path": "/topics/work-ai/",
+        "count": 1
+      },
+      {
+        "from": "ai-work-team-workflows-customer-reply",
+        "topicSlug": "work-ai",
+        "path": "/topics/work-ai/",
+        "count": 1
+      },
+      {
+        "from": "ai-work-team-workflows-market-research",
+        "topicSlug": "work-ai",
+        "path": "/topics/work-ai/",
+        "count": 1
+      },
+      {
+        "from": "ai-work-team-workflows-meeting-notes",
+        "topicSlug": "work-ai",
+        "path": "/topics/work-ai/",
+        "count": 1
+      },
+      {
+        "from": "analyze-company-strategy-public-info",
+        "topicSlug": "business-thinking",
+        "path": "/topics/business-thinking/",
+        "count": 1
+      },
+      {
+        "from": "how-ai-changes-cost-and-competition",
+        "topicSlug": "business-thinking",
+        "path": "/topics/business-thinking/",
+        "count": 1
+      },
+      {
+        "from": "seo-internal-links",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 1
+      },
+      {
+        "from": "seo-keywords",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 1
+      },
+      {
+        "from": "seo-on-page",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 1
+      },
+      {
+        "from": "why-business-exists-nine-questions",
+        "topicSlug": "business-thinking",
+        "path": "/topics/business-thinking/",
+        "count": 2
+      },
+      {
+        "from": "threads-monetize",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 1
+      },
+      {
+        "from": "threads-what-to-post",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 1
+      },
+      {
+        "from": "seo-how-seo-works",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 1
+      },
+      {
+        "from": "seo-self-study-guide",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 1
+      },
+      {
+        "from": "free-seo-tools",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 1
+      },
+      {
+        "from": "career-strategy-after-35",
+        "topicSlug": "learning-thinking",
+        "path": "/topics/learning-thinking/",
+        "count": 1
+      },
+      {
+        "from": "personal-brand-trust-not-reach",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 1
+      },
+      {
+        "from": "one-person-company-ai-work-system",
+        "topicSlug": "business-thinking",
+        "path": "/topics/business-thinking/",
+        "count": 1
+      },
+      {
+        "from": "one-person-company-ai-work-system",
+        "topicSlug": "work-ai",
+        "path": "/topics/work-ai/",
+        "count": 1
+      },
+      {
+        "from": "content-to-product-knowledge-business",
+        "topicSlug": "business-thinking",
+        "path": "/topics/business-thinking/",
+        "count": 1
+      },
+      {
+        "from": "content-to-product-knowledge-business",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 1
+      },
+      {
+        "from": "ai-work-team-resources-templates",
+        "topicSlug": "work-ai",
+        "path": "/topics/work-ai/",
+        "count": 1
+      },
+      {
+        "from": "ai-work-team-lesson-06",
+        "topicSlug": "work-ai",
+        "path": "/topics/work-ai/",
+        "count": 1
+      },
+      {
+        "from": "ai-work-team-lesson-05",
+        "topicSlug": "work-ai",
+        "path": "/topics/work-ai/",
+        "count": 1
+      },
+      {
+        "from": "ai-work-team-lesson-04",
+        "topicSlug": "work-ai",
+        "path": "/topics/work-ai/",
+        "count": 1
+      },
+      {
+        "from": "ai-work-team-lesson-03",
+        "topicSlug": "work-ai",
+        "path": "/topics/work-ai/",
+        "count": 1
+      },
+      {
+        "from": "ai-work-team-lesson-02",
+        "topicSlug": "work-ai",
+        "path": "/topics/work-ai/",
+        "count": 1
+      },
+      {
+        "from": "ai-batch-review-analysis",
+        "topicSlug": "work-ai",
+        "path": "/topics/work-ai/",
+        "count": 1
+      },
+      {
+        "from": "marketing-metrics-2026-what-to-track",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 1
+      },
+      {
+        "from": "website-speed-seo-checks",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 1
+      },
+      {
+        "from": "sales-forecast-4-methods",
+        "topicSlug": "business-thinking",
+        "path": "/topics/business-thinking/",
+        "count": 1
+      },
+      {
+        "from": "notebooklm-complete-guide-2026",
+        "topicSlug": "work-ai",
+        "path": "/topics/work-ai/",
+        "count": 1
+      },
+      {
+        "from": "claude-vs-chatgpt-proposal",
+        "topicSlug": "work-ai",
+        "path": "/topics/work-ai/",
+        "count": 1
+      },
+      {
+        "from": "ai-copywriting-mistakes",
+        "topicSlug": "work-ai",
+        "path": "/topics/work-ai/",
+        "count": 1
+      },
+      {
+        "from": "personal-knowledge-system-minimal",
+        "topicSlug": "work-ai",
+        "path": "/topics/work-ai/",
+        "count": 1
+      },
+      {
+        "from": "search-intent-guide",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 1
+      },
+      {
+        "from": "writing-persuasion-logic",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 2
+      },
+      {
+        "from": "digital-marketing-basics",
+        "topicSlug": "marketing-brand",
+        "path": "/topics/marketing-brand/",
+        "count": 1
+      }
+    ]
+  },
+  "derivedRelations": {
+    "byPillar": {
+      "positioning": {
+        "name": "個人探索與能力發展",
+        "hubHref": "/positioning-guide/",
+        "primaryArticles": [
+          "ai-era-skill-selection-generalist",
+          "busy-without-progress-time-energy-priorities",
+          "self-media-without-quitting-second-option",
+          "side-hustle-no-results-continue-or-stop",
+          "career-opportunity-cost-decision",
+          "deliberate-practice-knowledge-work",
+          "judgment-in-ai-era",
+          "learn-new-field-with-ai-30-days",
+          "learning-thinking-start-guide",
+          "senior-employees-ai-upskilling-strategy-not-replaced",
+          "working-professional-self-study-guide",
+          "almanack-of-naval-ravikant-book-notes",
+          "seven-habits-book-notes",
+          "visible-thinking-book-notes",
+          "career-strategy-after-35",
+          "personal-knowledge-system-minimal"
+        ],
+        "crossReferencedBy": [
+          "ai-output-quality-check",
+          "business-thinking-start-guide",
+          "content-to-product-knowledge-business",
+          "ai-work-team-lesson-04"
+        ]
+      },
+      "ai-workflow": {
+        "name": "工作方法與 AI",
+        "hubHref": "/topics/work-ai/",
+        "primaryArticles": [
+          "ai-work-efficiency-time-quality-cost",
+          "ai-output-quality-check",
+          "ai-work-start-guide",
+          "google-ai-pro-vs-free-limits-family-sharing",
+          "ai-work-team-resources-glossary",
+          "ai-work-team-resources-prompts",
+          "ai-work-team-workflows-content-creation",
+          "ai-work-team-workflows-customer-reply",
+          "ai-work-team-workflows-market-research",
+          "ai-work-team-workflows-meeting-notes",
+          "one-person-company-ai-work-system",
+          "ai-work-team-resources-templates",
+          "ai-work-team-lesson-06",
+          "ai-work-team-lesson-05",
+          "ai-work-team-lesson-04",
+          "ai-work-team-lesson-03",
+          "ai-work-team-lesson-02",
+          "ai-batch-review-analysis",
+          "notebooklm-complete-guide-2026",
+          "claude-vs-chatgpt-proposal",
+          "ai-copywriting-mistakes"
+        ],
+        "crossReferencedBy": [
+          "gsc-crawled-not-indexed-fix",
+          "judgment-in-ai-era",
+          "learn-new-field-with-ai-30-days",
+          "learning-thinking-start-guide",
+          "senior-employees-ai-upskilling-strategy-not-replaced",
+          "how-ai-changes-cost-and-competition",
+          "seo-self-study-guide",
+          "free-seo-tools",
+          "personal-knowledge-system-minimal"
+        ]
+      },
+      "threads": {
+        "name": "個人品牌與內容經營",
+        "hubHref": "/topics/marketing-brand/",
+        "primaryArticles": [
+          "threads-algorithm-guide",
+          "content-channel-trust-growth",
+          "self-media-first-month-positioning-or-posting",
+          "substack-taiwan-newsletter-guide",
+          "threads-no-traffic-diagnosis",
+          "threads-not-pro",
+          "laws-of-communication-book-notes",
+          "threads-monetize",
+          "threads-what-to-post",
+          "personal-brand-trust-not-reach",
+          "writing-persuasion-logic"
+        ],
+        "crossReferencedBy": [
+          "self-media-without-quitting-second-option",
+          "business-thinking-start-guide",
+          "marketing-positioning",
+          "storytelling-marketing-book-notes",
+          "traffic-pool-book-notes",
+          "almanack-of-naval-ravikant-book-notes",
+          "expert-secrets-book-notes",
+          "visible-thinking-book-notes",
+          "free-zero-price-business-models",
+          "ai-work-team-workflows-content-creation",
+          "personal-knowledge-system-minimal"
+        ]
+      },
+      "seo": {
+        "name": "SEO 與網站經營",
+        "hubHref": "/topics/marketing-brand/",
+        "primaryArticles": [
+          "ga4-bounce-rate-key-events-guide",
+          "gsc-crawled-not-indexed-fix",
+          "seo-internal-links",
+          "seo-keywords",
+          "seo-on-page",
+          "seo-how-seo-works",
+          "seo-self-study-guide",
+          "free-seo-tools",
+          "website-speed-seo-checks",
+          "search-intent-guide"
+        ],
+        "crossReferencedBy": [
+          "marketing-diagnosis",
+          "ai-work-team-workflows-content-creation",
+          "digital-marketing-basics"
+        ]
+      },
+      "monetization": {
+        "name": "商業思考與自我經營",
+        "hubHref": "/topics/business-thinking/",
+        "primaryArticles": [
+          "audience-is-not-a-label",
+          "business-thinking-start-guide",
+          "marketing-diagnosis",
+          "marketing-positioning",
+          "mvp-validation-and-break-even-guide",
+          "pricing-strategy-value-based-guide",
+          "storytelling-marketing-book-notes",
+          "traffic-pool-book-notes",
+          "expert-secrets-book-notes",
+          "what-i-didnt-learn-in-business-school",
+          "free-zero-price-business-models",
+          "analyze-company-strategy-public-info",
+          "how-ai-changes-cost-and-competition",
+          "why-business-exists-nine-questions",
+          "content-to-product-knowledge-business",
+          "marketing-metrics-2026-what-to-track",
+          "sales-forecast-4-methods",
+          "digital-marketing-basics"
+        ],
+        "crossReferencedBy": [
+          "self-media-without-quitting-second-option",
+          "side-hustle-no-results-continue-or-stop",
+          "content-channel-trust-growth",
+          "ga4-bounce-rate-key-events-guide",
+          "self-media-first-month-positioning-or-posting",
+          "substack-taiwan-newsletter-guide",
+          "almanack-of-naval-ravikant-book-notes",
+          "ai-work-team-workflows-customer-reply",
+          "ai-work-team-workflows-market-research",
+          "seo-keywords",
+          "threads-monetize",
+          "one-person-company-ai-work-system",
+          "ai-batch-review-analysis",
+          "ai-copywriting-mistakes",
+          "search-intent-guide",
+          "writing-persuasion-logic"
+        ]
+      }
+    },
+    "byCategory": {
+      "work-ai": {
+        "name": "工作方法與 AI",
+        "articles": [
+          "ai-work-efficiency-time-quality-cost",
+          "ai-output-quality-check",
+          "ai-work-start-guide",
+          "learn-new-field-with-ai-30-days",
+          "google-ai-pro-vs-free-limits-family-sharing",
+          "ai-work-team-resources-glossary",
+          "ai-work-team-resources-prompts",
+          "ai-work-team-workflows-content-creation",
+          "ai-work-team-workflows-customer-reply",
+          "ai-work-team-workflows-market-research",
+          "ai-work-team-workflows-meeting-notes",
+          "ai-work-team-resources-templates",
+          "ai-work-team-lesson-06",
+          "ai-work-team-lesson-05",
+          "ai-work-team-lesson-04",
+          "ai-work-team-lesson-03",
+          "ai-work-team-lesson-02",
+          "ai-batch-review-analysis",
+          "notebooklm-complete-guide-2026",
+          "claude-vs-chatgpt-proposal",
+          "ai-copywriting-mistakes",
+          "personal-knowledge-system-minimal"
+        ],
+        "subtopics": {
+          "ai-tools": {
+            "name": "AI 工具應用",
+            "articles": [
+              "ai-work-start-guide",
+              "google-ai-pro-vs-free-limits-family-sharing",
+              "ai-work-team-lesson-02",
+              "ai-batch-review-analysis",
+              "claude-vs-chatgpt-proposal",
+              "ai-copywriting-mistakes"
+            ]
+          },
+          "ai-workflows": {
+            "name": "AI 工作流程",
+            "articles": [
+              "ai-work-efficiency-time-quality-cost",
+              "ai-output-quality-check",
+              "ai-work-team-lesson-06",
+              "ai-work-team-lesson-05",
+              "ai-work-team-lesson-04",
+              "ai-work-team-lesson-03"
+            ]
+          },
+          "ai-templates": {
+            "name": "提示詞與模板",
+            "articles": [
+              "ai-work-team-resources-prompts",
+              "ai-work-team-workflows-content-creation",
+              "ai-work-team-workflows-customer-reply",
+              "ai-work-team-workflows-market-research",
+              "ai-work-team-workflows-meeting-notes",
+              "ai-work-team-resources-templates"
+            ]
+          },
+          "pkm": {
+            "name": "AI 學習與知識管理",
+            "articles": [
+              "learn-new-field-with-ai-30-days",
+              "ai-work-team-resources-glossary",
+              "notebooklm-complete-guide-2026",
+              "personal-knowledge-system-minimal"
+            ]
+          }
+        }
+      },
+      "marketing-brand": {
+        "name": "個人品牌與內容經營",
+        "articles": [
+          "threads-algorithm-guide",
+          "audience-is-not-a-label",
+          "content-channel-trust-growth",
+          "ga4-bounce-rate-key-events-guide",
+          "gsc-crawled-not-indexed-fix",
+          "marketing-diagnosis",
+          "marketing-positioning",
+          "self-media-first-month-positioning-or-posting",
+          "substack-taiwan-newsletter-guide",
+          "threads-no-traffic-diagnosis",
+          "threads-not-pro",
+          "seo-internal-links",
+          "seo-keywords",
+          "seo-on-page",
+          "threads-monetize",
+          "threads-what-to-post",
+          "seo-how-seo-works",
+          "seo-self-study-guide",
+          "free-seo-tools",
+          "personal-brand-trust-not-reach",
+          "marketing-metrics-2026-what-to-track",
+          "website-speed-seo-checks",
+          "search-intent-guide",
+          "writing-persuasion-logic",
+          "digital-marketing-basics"
+        ],
+        "subtopics": {
+          "content-seo": {
+            "name": "SEO 與網站經營",
+            "articles": [
+              "gsc-crawled-not-indexed-fix",
+              "seo-internal-links",
+              "seo-keywords",
+              "seo-on-page",
+              "seo-how-seo-works",
+              "seo-self-study-guide",
+              "free-seo-tools",
+              "website-speed-seo-checks",
+              "search-intent-guide"
+            ]
+          },
+          "threads": {
+            "name": "社群與內容經營",
+            "articles": [
+              "threads-algorithm-guide",
+              "substack-taiwan-newsletter-guide",
+              "threads-no-traffic-diagnosis",
+              "threads-not-pro",
+              "threads-monetize",
+              "threads-what-to-post",
+              "writing-persuasion-logic"
+            ]
+          },
+          "personal-brand": {
+            "name": "個人品牌與定位",
+            "articles": [
+              "content-channel-trust-growth",
+              "marketing-positioning",
+              "self-media-first-month-positioning-or-posting",
+              "personal-brand-trust-not-reach"
+            ]
+          },
+          "marketing-diagnosis": {
+            "name": "行銷與成效分析",
+            "articles": [
+              "audience-is-not-a-label",
+              "ga4-bounce-rate-key-events-guide",
+              "marketing-diagnosis",
+              "marketing-metrics-2026-what-to-track",
+              "digital-marketing-basics"
+            ]
+          }
+        }
+      },
+      "business-thinking": {
+        "name": "商業思考與自我經營",
+        "articles": [
+          "business-thinking-start-guide",
+          "mvp-validation-and-break-even-guide",
+          "pricing-strategy-value-based-guide",
+          "traffic-pool-book-notes",
+          "what-i-didnt-learn-in-business-school",
+          "free-zero-price-business-models",
+          "analyze-company-strategy-public-info",
+          "how-ai-changes-cost-and-competition",
+          "why-business-exists-nine-questions",
+          "one-person-company-ai-work-system",
+          "content-to-product-knowledge-business",
+          "sales-forecast-4-methods"
+        ],
+        "subtopics": {
+          "business-models": {
+            "name": "商業模式",
+            "articles": [
+              "business-thinking-start-guide",
+              "free-zero-price-business-models",
+              "how-ai-changes-cost-and-competition",
+              "why-business-exists-nine-questions"
+            ]
+          },
+          "validation-pricing": {
+            "name": "產品與定價",
+            "articles": [
+              "mvp-validation-and-break-even-guide",
+              "pricing-strategy-value-based-guide"
+            ]
+          },
+          "solo-monetization": {
+            "name": "創業與個人事業",
+            "articles": [
+              "one-person-company-ai-work-system",
+              "content-to-product-knowledge-business"
+            ]
+          },
+          "market-strategy": {
+            "name": "營收與經營分析",
+            "articles": [
+              "traffic-pool-book-notes",
+              "what-i-didnt-learn-in-business-school",
+              "analyze-company-strategy-public-info",
+              "sales-forecast-4-methods"
+            ]
+          }
+        }
+      },
+      "learning-thinking": {
+        "name": "學習、職涯與個人成長",
+        "articles": [
+          "ai-era-skill-selection-generalist",
+          "busy-without-progress-time-energy-priorities",
+          "self-media-without-quitting-second-option",
+          "side-hustle-no-results-continue-or-stop",
+          "career-opportunity-cost-decision",
+          "deliberate-practice-knowledge-work",
+          "judgment-in-ai-era",
+          "learning-thinking-start-guide",
+          "senior-employees-ai-upskilling-strategy-not-replaced",
+          "working-professional-self-study-guide",
+          "storytelling-marketing-book-notes",
+          "almanack-of-naval-ravikant-book-notes",
+          "expert-secrets-book-notes",
+          "laws-of-communication-book-notes",
+          "seven-habits-book-notes",
+          "visible-thinking-book-notes",
+          "career-strategy-after-35"
+        ],
+        "subtopics": {
+          "learning-methods": {
+            "name": "學習方法與思考",
+            "articles": [
+              "ai-era-skill-selection-generalist",
+              "busy-without-progress-time-energy-priorities",
+              "deliberate-practice-knowledge-work",
+              "judgment-in-ai-era",
+              "learning-thinking-start-guide",
+              "working-professional-self-study-guide"
+            ]
+          },
+          "career-options": {
+            "name": "工作能力與職涯",
+            "articles": [
+              "self-media-without-quitting-second-option",
+              "side-hustle-no-results-continue-or-stop",
+              "career-opportunity-cost-decision",
+              "senior-employees-ai-upskilling-strategy-not-replaced",
+              "career-strategy-after-35"
+            ]
+          },
+          "book-notes": {
+            "name": "書籍導讀與個人成長",
+            "articles": [
+              "storytelling-marketing-book-notes",
+              "almanack-of-naval-ravikant-book-notes",
+              "expert-secrets-book-notes",
+              "laws-of-communication-book-notes",
+              "seven-habits-book-notes",
+              "visible-thinking-book-notes"
+            ]
+          }
+        }
+      }
+    },
+    "bySeries": {
+      "打造 AI 工作團隊": [
+        {
+          "slug": "ai-work-team-workflows-content-creation",
+          "seriesOrder": 7
+        },
+        {
+          "slug": "ai-work-team-workflows-market-research",
+          "seriesOrder": 8
+        },
+        {
+          "slug": "ai-work-team-workflows-customer-reply",
+          "seriesOrder": 9
+        },
+        {
+          "slug": "ai-work-team-workflows-meeting-notes",
+          "seriesOrder": 10
+        },
+        {
+          "slug": "ai-work-team-resources-prompts",
+          "seriesOrder": 11
+        },
+        {
+          "slug": "ai-work-team-resources-glossary",
+          "seriesOrder": 13
+        }
+      ],
+      "SEO 從零開始": [
+        {
+          "slug": "search-intent-guide",
+          "seriesOrder": 2
+        },
+        {
+          "slug": "seo-keywords",
+          "seriesOrder": 3
+        },
+        {
+          "slug": "seo-on-page",
+          "seriesOrder": 4
+        },
+        {
+          "slug": "seo-internal-links",
+          "seriesOrder": 5
+        }
+      ],
+      "Threads 經營教學": [
+        {
+          "slug": "threads-what-to-post",
+          "seriesOrder": 2
+        },
+        {
+          "slug": "threads-monetize",
+          "seriesOrder": 3
+        }
+      ],
+      "行銷從診斷開始": [
+        {
+          "slug": "digital-marketing-basics",
+          "seriesOrder": 1
+        },
+        {
+          "slug": "marketing-metrics-2026-what-to-track",
+          "seriesOrder": 7
+        }
+      ]
+    },
+    "byLearningPath": [
+      {
+        "themeSlug": "work-ai",
+        "pathId": "ai-daily-workflow",
+        "label": "日常工作流入門",
+        "title": "把 AI 變成穩定工作夥伴的 4 步路線",
+        "steps": [
+          "ai-work-start-guide",
+          "ai-work-team-lesson-04",
+          "ai-work-team-lesson-03",
+          "ai-output-quality-check"
+        ]
+      },
+      {
+        "themeSlug": "work-ai",
+        "pathId": "notebooklm-pkm",
+        "label": "資料研究與知識庫",
+        "title": "用 AI 讀透資料並沉澱成個人資產",
+        "steps": [
+          "notebooklm-complete-guide-2026",
+          "claude-vs-chatgpt-proposal",
+          "personal-knowledge-system-minimal"
+        ]
+      },
+      {
+        "themeSlug": "marketing-brand",
+        "pathId": "personal-brand-threads",
+        "label": "個人品牌與 Threads",
+        "title": "從喜歡分享的事開始建立個人內容資產",
+        "steps": [
+          "personal-brand-trust-not-reach",
+          "self-media-first-month-positioning-or-posting",
+          "threads-not-pro",
+          "substack-taiwan-newsletter-guide"
+        ]
+      },
+      {
+        "themeSlug": "marketing-brand",
+        "pathId": "seo-long-term",
+        "label": "SEO 與自有網站",
+        "title": "讓文章被長期搜尋到的 SEO 4 步實戰",
+        "steps": [
+          "seo-how-seo-works",
+          "search-intent-guide",
+          "seo-keywords",
+          "seo-on-page"
+        ]
+      },
+      {
+        "themeSlug": "marketing-brand",
+        "pathId": "marketing-foundation",
+        "label": "受眾與行銷診斷",
+        "title": "從看懂受眾到拆解數字的 4 步基礎",
+        "steps": [
+          "digital-marketing-basics",
+          "audience-is-not-a-label",
+          "marketing-diagnosis",
+          "marketing-metrics-2026-what-to-track"
+        ]
+      },
+      {
+        "themeSlug": "business-thinking",
+        "pathId": "business-to-solo",
+        "label": "看懂生意與嘗試變現",
+        "title": "從理解商業到建立個人收入可能的 4 步路線",
+        "steps": [
+          "business-thinking-start-guide",
+          "mvp-validation-and-break-even-guide",
+          "content-to-product-knowledge-business",
+          "one-person-company-ai-work-system"
+        ]
+      },
+      {
+        "themeSlug": "learning-thinking",
+        "pathId": "learning-to-options",
+        "label": "學習與工作選擇權",
+        "title": "把閱讀與經驗變成持續累積的判斷力與選擇權",
+        "steps": [
+          "working-professional-self-study-guide",
+          "deliberate-practice-knowledge-work",
+          "judgment-in-ai-era",
+          "senior-employees-ai-upskilling-strategy-not-replaced"
+        ]
+      }
+    ],
+    "sharedTags": [
+      {
+        "a": "mvp-validation-and-break-even-guide",
+        "b": "pricing-strategy-value-based-guide",
+        "sharedTags": [
+          "商業模式",
+          "商業思考",
+          "知識變現"
+        ],
+        "count": 3
+      },
+      {
+        "a": "ai-work-team-resources-glossary",
+        "b": "ai-work-team-resources-prompts",
+        "sharedTags": [
+          "AI 工作流",
+          "AI 工作團隊"
+        ],
+        "count": 2
+      },
+      {
+        "a": "ai-work-team-resources-glossary",
+        "b": "ai-work-team-workflows-content-creation",
+        "sharedTags": [
+          "AI 工作流",
+          "AI 工作團隊"
+        ],
+        "count": 2
+      },
+      {
+        "a": "ai-work-team-resources-glossary",
+        "b": "ai-work-team-workflows-customer-reply",
+        "sharedTags": [
+          "AI 工作流",
+          "AI 工作團隊"
+        ],
+        "count": 2
+      },
+      {
+        "a": "ai-work-team-resources-glossary",
+        "b": "ai-work-team-workflows-market-research",
+        "sharedTags": [
+          "AI 工作流",
+          "AI 工作團隊"
+        ],
+        "count": 2
+      },
+      {
+        "a": "ai-work-team-resources-glossary",
+        "b": "ai-work-team-workflows-meeting-notes",
+        "sharedTags": [
+          "AI 工作流",
+          "AI 工作團隊"
+        ],
+        "count": 2
+      },
+      {
+        "a": "ai-work-team-resources-prompts",
+        "b": "ai-work-team-workflows-content-creation",
+        "sharedTags": [
+          "AI 工作流",
+          "AI 工作團隊"
+        ],
+        "count": 2
+      },
+      {
+        "a": "ai-work-team-resources-prompts",
+        "b": "ai-work-team-workflows-customer-reply",
+        "sharedTags": [
+          "AI 工作流",
+          "AI 工作團隊"
+        ],
+        "count": 2
+      },
+      {
+        "a": "ai-work-team-resources-prompts",
+        "b": "ai-work-team-workflows-market-research",
+        "sharedTags": [
+          "AI 工作流",
+          "AI 工作團隊"
+        ],
+        "count": 2
+      },
+      {
+        "a": "ai-work-team-resources-prompts",
+        "b": "ai-work-team-workflows-meeting-notes",
+        "sharedTags": [
+          "AI 工作流",
+          "AI 工作團隊"
+        ],
+        "count": 2
+      },
+      {
+        "a": "ai-work-team-workflows-content-creation",
+        "b": "ai-work-team-workflows-customer-reply",
+        "sharedTags": [
+          "AI 工作流",
+          "AI 工作團隊"
+        ],
+        "count": 2
+      },
+      {
+        "a": "ai-work-team-workflows-content-creation",
+        "b": "ai-work-team-workflows-market-research",
+        "sharedTags": [
+          "AI 工作流",
+          "AI 工作團隊"
+        ],
+        "count": 2
+      },
+      {
+        "a": "ai-work-team-workflows-content-creation",
+        "b": "ai-work-team-workflows-meeting-notes",
+        "sharedTags": [
+          "AI 工作流",
+          "AI 工作團隊"
+        ],
+        "count": 2
+      },
+      {
+        "a": "ai-work-team-workflows-customer-reply",
+        "b": "ai-work-team-workflows-market-research",
+        "sharedTags": [
+          "AI 工作流",
+          "AI 工作團隊"
+        ],
+        "count": 2
+      },
+      {
+        "a": "ai-work-team-workflows-customer-reply",
+        "b": "ai-work-team-workflows-meeting-notes",
+        "sharedTags": [
+          "AI 工作流",
+          "AI 工作團隊"
+        ],
+        "count": 2
+      },
+      {
+        "a": "ai-work-team-workflows-market-research",
+        "b": "ai-work-team-workflows-meeting-notes",
+        "sharedTags": [
+          "AI 工作流",
+          "AI 工作團隊"
+        ],
+        "count": 2
+      },
+      {
+        "a": "almanack-of-naval-ravikant-book-notes",
+        "b": "laws-of-communication-book-notes",
+        "sharedTags": [
+          "書籍閱讀",
+          "個人品牌"
+        ],
+        "count": 2
+      },
+      {
+        "a": "claude-vs-chatgpt-proposal",
+        "b": "ai-copywriting-mistakes",
+        "sharedTags": [
+          "行銷文案",
+          "工具比較評測"
+        ],
+        "count": 2
+      },
+      {
+        "a": "content-channel-trust-growth",
+        "b": "marketing-positioning",
+        "sharedTags": [
+          "品牌信任",
+          "個人品牌"
+        ],
+        "count": 2
+      },
+      {
+        "a": "pricing-strategy-value-based-guide",
+        "b": "why-business-exists-nine-questions",
+        "sharedTags": [
+          "商業模式",
+          "定價策略"
+        ],
+        "count": 2
+      },
+      {
+        "a": "seo-internal-links",
+        "b": "seo-keywords",
+        "sharedTags": [
+          "SEO",
+          "SEO 從零開始"
+        ],
+        "count": 2
+      },
+      {
+        "a": "seo-internal-links",
+        "b": "seo-on-page",
+        "sharedTags": [
+          "SEO",
+          "SEO 從零開始"
+        ],
+        "count": 2
+      },
+      {
+        "a": "seo-keywords",
+        "b": "seo-on-page",
+        "sharedTags": [
+          "SEO",
+          "SEO 從零開始"
+        ],
+        "count": 2
+      },
+      {
+        "a": "threads-monetize",
+        "b": "threads-what-to-post",
+        "sharedTags": [
+          "Threads",
+          "自媒體"
+        ],
+        "count": 2
+      }
+    ]
+  }
+}
