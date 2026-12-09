@@ -1,6 +1,6 @@
 ---
 title: "AI 名詞解釋：Prompt、AI 幻覺、上下文視窗與工作流"
-description: "用工作情境解釋 15 個 AI 入門名詞：Prompt、System Prompt、Context Window、Token、AI 幻覺、多模態、AI 員工、Agent、Human-in-the-loop 與影子運行等。"
+description: "用工作情境解釋 16 個 AI 入門名詞：Prompt、System Prompt、Context Window、Token、AI 幻覺、多模態、AI 員工、Skill、Agent、Human-in-the-loop 與影子運行等。"
 publishedDate: 2026-11-24T00:00:00Z
 author: "比利陳｜行銷裡的路人甲"
 tags: ["AI 工作流","AI 工作團隊"]
@@ -21,7 +21,7 @@ sources:
     url: "https://help.openai.com/"
 ---
 
-15 個入門會遇到的名詞，按使用情境分成四組。先理解工作裡什麼時候會用到，再決定要不要往下查。
+16 個入門會遇到的名詞，按使用情境分成四組。先理解工作裡什麼時候會用到，再決定要不要往下查。
 
 ## 01｜對話與輸入
 
@@ -47,6 +47,7 @@ sources:
 | 名詞 | 白話解釋 | 什麼時候會遇到 |
 | --- | --- | --- |
 | AI 員工 AI Employee | 有固定職責、工作流程與交付格式的 AI 角色，不是單次問答。 | 建立研究員、分析師、編輯或檢查員時。 |
+| Skill 技能 | 把已驗證有效、會重複執行的規則、步驟或範本打包成可重複呼叫的模組（例如固定寫作規則或審稿模板），讓對話中直接套用而不必每次重講。它比單次 Prompt 更像封裝好的工作模組，但本身不等同整條跨階段工作流程，也不是會自行規劃步驟並呼叫工具的 Agent。 | 同一類重複任務已跑出穩定做法、想減少每次重貼背景與規則時；偶爾做一次的工作不必先建立，且各平台實作與稱呼可能不同（例如 Gemini 的 Skills）。 |
 | Agent 代理 | 會自行規劃步驟、呼叫工具的 AI；需要更清楚的邊界與檢查。 | 想讓 AI 自動完成多步驟工作時；入門不必先用。 |
 
 ## 04｜導入與治理
