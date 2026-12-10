@@ -163,6 +163,7 @@ export const blogThemes: BlogTheme[] = [
           'threads-monetize',
           'threads-no-traffic-diagnosis',
           'threads-algorithm-guide',
+          'muse-threads-review-guide',
           'how-to-manage-multiple-social-media-platforms-solo',
           'substack-taiwan-newsletter-guide',
           'writing-persuasion-logic',

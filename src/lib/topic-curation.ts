@@ -63,6 +63,7 @@ export const articleOutcomes: Record<string, string> = {
   // === 5. 行銷策略、定位與廣告投放 ===
   'audience-is-not-a-label': '跳脫空泛的人口標籤，從既有客戶、購買行為，以及競品的價格、規格、通路、促銷與評價五個面向，找出真正會買單的目標客群。',
   'how-to-manage-multiple-social-media-platforms-solo': '把 YouTube、Threads、Instagram、Substack 各自定位成不同角色，找出重複做過的事情固定下來，並把「要講什麼」留給自己思考。',
+  'muse-threads-review-guide': '用 Muse 搭配 threads-cli 翻查 4,067 篇 Threads 主文，看清搜尋與資料限制、後台數據落差，以及舊文怎麼分三階段整理、哪些仍須自己判斷。',
   'content-channel-trust-growth': '把單篇內容、社群互動與長期通路串起來，讓信任隨時間複利。',
   'content-to-product-knowledge-business': '從真實被反覆問到的問題出發，把經驗整理成可交付的知識產品或服務。',
   'digital-marketing-basics': '從消費者發現需求、比較選項到下單的決策路徑，理解數位行銷的通路與資源分配。',
@@ -400,6 +401,7 @@ export const topics: Topic[] = [
       'threads-no-traffic-diagnosis',
       'threads-monetize',
       'threads-algorithm-guide',
+      'muse-threads-review-guide',
       'content-channel-trust-growth',
       'laws-of-communication-book-notes',
     ],
