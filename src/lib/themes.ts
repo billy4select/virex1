@@ -174,10 +174,11 @@ export const blogThemes: BlogTheme[] = [
         postIds: [
           'personal-brand-trust-not-reach',
           'self-media-first-month-positioning-or-posting',
+          'how-to-run-faceless-media-after-work',
           'content-channel-trust-growth',
           'marketing-positioning',
         ],
-        keywords: ['personal-brand', 'self-media', 'content-channel', 'marketing-positioning', '個人品牌'],
+        keywords: ['personal-brand', 'self-media', 'faceless-media', 'content-channel', 'marketing-positioning', '個人品牌'],
       },
       {
         slug: 'marketing-diagnosis',

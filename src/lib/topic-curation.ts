@@ -65,6 +65,7 @@ export const articleOutcomes: Record<string, string> = {
   'content-channel-trust-growth': '把單篇內容、社群互動與長期通路串起來，讓信任隨時間複利。',
   'content-to-product-knowledge-business': '從真實被反覆問到的問題出發，把經驗整理成可交付的知識產品或服務。',
   'digital-marketing-basics': '從消費者發現需求、比較選項到下單的決策路徑，理解數位行銷的通路與資源分配。',
+  'how-to-run-faceless-media-after-work': '拆解不露臉經營自媒體的 6 種內容形式、旁白與剪輯低門檻解法，回歸內容本身為觀眾提供的價值。',
   'marketing-diagnosis': '從流量、轉換率、客單價與回購率四個核心營運指標拆解問題，快速定位業績下滑的環節並決定排查順序。',
   'marketing-metrics-2026-what-to-track': '挑出真正能指導決策的指標，避免在虛榮數字與複雜報表裡迷失。',
   'marketing-positioning': '從品類與替代方案切入，找到讓顧客一眼記住的品牌與個人定位。',
@@ -345,6 +346,7 @@ export const topics: Topic[] = [
     articleIds: [
       'personal-brand-trust-not-reach',
       'self-media-first-month-positioning-or-posting',
+      'how-to-run-faceless-media-after-work',
       'self-media-without-quitting-second-option',
       'side-hustle-no-results-continue-or-stop',
       'substack-taiwan-newsletter-guide',
@@ -361,6 +363,7 @@ export const topics: Topic[] = [
     articleIds: [
       'personal-brand-trust-not-reach',
       'self-media-first-month-positioning-or-posting',
+      'how-to-run-faceless-media-after-work',
       'self-media-without-quitting-second-option',
       'threads-not-pro',
       'threads-what-to-post',
