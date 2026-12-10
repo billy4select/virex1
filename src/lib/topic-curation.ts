@@ -62,6 +62,7 @@ export const articleOutcomes: Record<string, string> = {
 
   // === 5. 行銷策略、定位與廣告投放 ===
   'audience-is-not-a-label': '跳脫空泛的人口標籤，從既有客戶、購買行為，以及競品的價格、規格、通路、促銷與評價五個面向，找出真正會買單的目標客群。',
+  'how-to-manage-multiple-social-media-platforms-solo': '把 YouTube、Threads、Instagram、Substack 各自定位成不同角色，找出重複做過的事情固定下來，並把「要講什麼」留給自己思考。',
   'content-channel-trust-growth': '把單篇內容、社群互動與長期通路串起來，讓信任隨時間複利。',
   'content-to-product-knowledge-business': '從真實被反覆問到的問題出發，把經驗整理成可交付的知識產品或服務。',
   'digital-marketing-basics': '從消費者發現需求、比較選項到下單的決策路徑，理解數位行銷的通路與資源分配。',
@@ -366,6 +367,7 @@ export const topics: Topic[] = [
       'personal-brand-trust-not-reach',
       'self-media-first-month-positioning-or-posting',
       'how-to-run-faceless-media-after-work',
+      'how-to-manage-multiple-social-media-platforms-solo',
       'self-media-without-quitting-second-option',
       'threads-not-pro',
       'threads-what-to-post',
