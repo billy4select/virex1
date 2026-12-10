@@ -150,3 +150,4 @@ sources:
 - [下一篇｜Threads 如何經營？發文頻率、留言互動與自然導流](/blog/threads-monetize/)
 - [Threads 沒流量怎麼辦？從內容定位、受眾到互動，找出流量低的原因](/blog/threads-no-traffic-diagnosis/)
 - [有說服力的文章怎麼寫？用故事與證據建立論點](/blog/writing-persuasion-logic/)
+- [一個人怎麼經營多個社群平台？YouTube、Threads、IG、Substack 的分工與流程](/blog/how-to-manage-multiple-social-media-platforms-solo/)
