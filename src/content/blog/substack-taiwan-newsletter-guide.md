@@ -196,3 +196,4 @@ Substack 的文章發布與電子報寄送整合在一起，你可以選擇發�
 - [《免費！揭開零定價的獲利祕密》重點整理與心得：四種免費商業模式解析](/blog/free-zero-price-business-models/)
 - [Threads 如何經營？發文頻率、留言互動與自然導流](/blog/threads-monetize/)
 - [瀏覽「個人品牌與內容經營」完整主題文章](/topics/marketing-brand/)
+- [一個人怎麼經營多個社群平台？YouTube、Threads、IG、Substack 的分工與流程](/blog/how-to-manage-multiple-social-media-platforms-solo/)
