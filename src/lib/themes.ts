@@ -72,8 +72,9 @@ export const blogThemes: BlogTheme[] = [
           'google-ai-pro-vs-free-limits-family-sharing',
           'ai-copywriting-mistakes',
           'ai-batch-review-analysis',
+          'how-to-use-ai-for-html-design',
         ],
-        keywords: ['claude', 'chatgpt', 'gemini', 'google-ai', 'copywriting', 'review-analysis'],
+        keywords: ['claude', 'chatgpt', 'gemini', 'google-ai', 'copywriting', 'review-analysis', 'html-design'],
       },
       {
         slug: 'ai-workflows',
