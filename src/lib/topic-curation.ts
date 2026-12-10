@@ -77,6 +77,7 @@ export const articleOutcomes: Record<string, string> = {
   // === 6. AI 工具、NotebookLM 與知識工作 ===
   'ai-batch-review-analysis': '用 AI 批次整理上百則客戶評論與留言，歸納高頻痛點並產出可排序的產品改善清單。',
   'ai-copywriting-mistakes': '從賣點提煉、餵真實受眾資料到修正 AI 長文案三大毛病的完整解法。',
+  'how-to-use-ai-for-html-design': '先找參考網站、拆解版型並整理 Design Tokens，再用截圖與提示詞讓 AI 做出有設計感的 HTML，而不是只說「做漂亮一點」。',
   'ai-output-quality-check': '建立 AI 產出交付前的查證流程，掌握資料安全邊界、成果檢查、重新提問與交叉比對，確認內容能否直接使用。',
   'ai-work-efficiency-time-quality-cost': '從準備、溝通、檢查與修改四項隱性成本出發，區分從 0 到 1 與從 1 到 100 的任務差異，提供四個實際觀察問題，幫助上班族判斷導入 AI 後工作效率是否真的提升。',
   'claude-vs-chatgpt-proposal': '比較 Claude 與 ChatGPT 在長文梳理、結構拆解與提案草擬上的實際差異。',
@@ -149,6 +150,7 @@ export const topics: Topic[] = [
       'ai-work-team-lesson-02',
       'claude-vs-chatgpt-proposal',
       'google-ai-pro-vs-free-limits-family-sharing',
+      'how-to-use-ai-for-html-design',
       'ai-work-team-resources-prompts',
     ],
   },
