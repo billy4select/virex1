@@ -1,7 +1,7 @@
 ---
 title: "Muse 經營 Threads 實測：搜尋限制、舊文整理與 4,067 篇貼文分析"
 description: "我用 Muse 回顧 2024 年 8 月到 2026 年 12 月的 Threads 貼文，共 4,067 篇主文。從搜尋、數據分析到舊文整理，記錄 AI 能幫上什麼忙，以及哪些事情還是得自己判斷。"
-publishedDate: 2026-12-11T01:00:00+08:00
+publishedDate: 2026-12-11T00:30:00+08:00
 author: "比利陳｜行銷裡的路人甲"
 tags:
   - Muse
