@@ -7,31 +7,36 @@ const schema = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
   '@id': `${canonical}#webpage`,
-  name: '你適合用文字，多一點選擇權嗎？',
-  description: '12 道大白話選擇題，看看你適合從哪條路開始。用文字和閱讀，讓專業的人多一點選擇權。',
+  name: '有專業，卻不知道怎麼開始寫？',
+  description: '給有專業、想靠文字和閱讀多一點選擇的人。12 題看你現在卡在哪裡，找出最適合先走的一條路和第一步。不用露臉，也不用辭職。',
   url: canonical,
   inLanguage: 'zh-Hant-TW',
 };
 ---
 
 <MarketingLayout
-  title={`你適合用文字，多一點選擇權嗎？ - ${siteConfig.name}`}
-  description="12 道大白話選擇題，看看你適合從哪條路開始。用文字和閱讀，讓專業的人多一點選擇權。"
+  title={`有專業，卻不知道怎麼開始寫？ - ${siteConfig.name}`}
+  description="給有專業、想靠文字和閱讀多一點選擇的人。12 題看你現在卡在哪裡，找出最適合先走的一條路和第一步。不用露臉，也不用辭職。"
   structuredData={[schema]}
 >
   <section class="page-band">
     <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-      <p class="text-sm font-semibold tracking-[0.15em] text-primary">選擇權診斷</p>
+      <p class="text-sm font-semibold tracking-[0.15em] text-primary">給有專業的人</p>
       <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-[-0.025em] text-text md:text-4xl lg:text-5xl">
-        你適合用文字，多一點選擇權嗎？
+        有專業，卻不知道怎麼開始寫？
       </h1>
       <p class="mt-4 max-w-[65ch] text-base leading-relaxed text-text-muted">
-        12 道大白話選擇題，看看你適合從哪條路開始。先別花什麼錢，也不用先辭職。
-        用文字和閱讀，讓專業的人多一點選擇權。
+        你在工作上累積了經驗，想靠文字和閱讀，讓自己多一點選擇，卻不知道第一步該做什麼。
+        這 12 題幫你看清楚：你現在卡在哪裡，最適合先走哪一條路。
       </p>
+      <div class="mt-6 grid gap-4 rounded-2xl border border-border p-5 text-sm leading-relaxed md:grid-cols-3 md:p-6">
+        <div><p class="font-bold text-text">這是給誰的</p><p class="mt-1 text-text-muted">有專業、想開始寫，或想用閱讀補判斷的人。</p></div>
+        <div><p class="font-bold text-text">測完你會知道</p><p class="mt-1 text-text-muted">你現在最強和最缺的是什麼，還有先做哪三步。</p></div>
+        <div><p class="font-bold text-text">不用先做的事</p><p class="mt-1 text-text-muted">不用露臉、不用辭職，也不用先花錢買課。</p></div>
+      </div>
       <div class="sticky top-16 z-10 mt-6 flex items-center gap-4 rounded-2xl border border-border bg-background/90 p-4 backdrop-blur">
         <div>
-          <p class="text-xs font-bold tracking-[0.14em] text-primary">綜合準備度指數</p>
+          <p class="text-xs font-bold tracking-[0.14em] text-primary">準備程度</p>
           <p class="text-3xl font-extrabold tabular-nums text-text"><span id="cd-index">0</span><span class="text-base text-text-muted"> / 100</span></p>
         </div>
         <div class="min-w-0 flex-1">
@@ -49,7 +54,7 @@ const schema = {
       <div id="cd-questions" class="space-y-6"></div>
       <aside class="md:sticky md:top-40 md:self-start">
         <div class="rounded-2xl border border-border bg-surface p-5">
-          <p class="text-xs font-bold tracking-[0.14em] text-primary">六維能力即時預覽</p>
+          <p class="text-xs font-bold tracking-[0.14em] text-primary">六個面向，即時更新</p>
           <div id="cd-radar" class="mt-3"></div>
           <div id="cd-dimlist" class="mt-3 space-y-2 text-sm"></div>
         </div>
@@ -64,7 +69,7 @@ const schema = {
       <div id="cd-top3" class="mt-6 grid gap-4 md:grid-cols-3"></div>
       <div id="cd-detail" class="mt-6 rounded-2xl border border-border p-5 md:p-6"></div>
 
-      <h3 class="mt-10 text-xl font-extrabold tracking-[-0.02em] text-text">六維能力雷達</h3>
+      <h3 class="mt-10 text-xl font-extrabold tracking-[-0.02em] text-text">六個面向的雷達圖</h3>
       <div class="mt-4 grid gap-6 md:grid-cols-2">
         <div id="cd-radar-final" class="rounded-2xl border border-border bg-surface p-5"></div>
         <div class="overflow-x-auto rounded-2xl border border-border p-5">
@@ -75,7 +80,7 @@ const schema = {
         </div>
       </div>
 
-      <h3 class="mt-10 text-xl font-extrabold tracking-[-0.02em] text-text">時間槓桿算盤</h3>
+      <h3 class="mt-10 text-xl font-extrabold tracking-[-0.02em] text-text">時間試算</h3>
       <p class="mt-2 max-w-[65ch] text-sm leading-relaxed text-text-muted">不算收入，算累積。文字寫一次，可以被讀很多次，這才是槓桿。</p>
       <div class="mt-4 grid gap-6 rounded-2xl border border-border p-5 md:grid-cols-2 md:p-6">
         <div class="space-y-5 text-sm">
@@ -95,20 +100,20 @@ const schema = {
       </div>
       <p id="cd-calc-note" class="mt-3 text-sm text-text-muted"></p>
 
-      <h3 class="mt-10 text-xl font-extrabold tracking-[-0.02em] text-text">高危避坑（Bottom 2）</h3>
+      <h3 class="mt-10 text-xl font-extrabold tracking-[-0.02em] text-text">先不要碰的兩條路</h3>
       <div class="mt-4 space-y-4">
         <div class="rounded-2xl border border-border p-5">
-          <p class="font-bold text-text">批量洗稿流量號</p>
-          <p class="mt-2 max-w-[65ch] text-sm leading-relaxed text-text-muted">用 AI 大量生成同質內容衝量，平台一直在打，讀者也留不住。你花的是時間，累積的不是資產。真人觀點才是別人抄不走的。</p>
+          <p class="font-bold text-text">大量複製貼上的流量帳號</p>
+          <p class="mt-2 max-w-[65ch] text-sm leading-relaxed text-text-muted">用 AI 大量生成很像的內容衝數量，平台一直在打，讀者也留不住。你花的是時間，累積的不是資產。真人觀點才是別人抄不走的。</p>
         </div>
         <div class="rounded-2xl border border-border p-5">
-          <p class="font-bold text-text">賣暴富課程、包接單培訓</p>
-          <p class="mt-2 max-w-[65ch] text-sm leading-relaxed text-text-muted">承諾收入、包就業這種話，信任透支一次就回不來。先把自己的路走通，再談教別人。</p>
+          <p class="font-bold text-text">賣保證賺錢、保證接案的課程</p>
+          <p class="mt-2 max-w-[65ch] text-sm leading-relaxed text-text-muted">保證收入、保證有工作這種話，信任透支一次就回不來。先把自己的路走通，再談教別人。</p>
         </div>
       </div>
 
       <div class="mt-10 flex flex-wrap gap-3">
-        <button id="cd-copy" type="button" class="rounded-xl bg-primary px-5 py-3 font-bold text-on-primary transition-transform duration-150 active:scale-[0.97]">複製我的自測報告</button>
+        <button id="cd-copy" type="button" class="rounded-xl bg-primary px-5 py-3 font-bold text-on-primary transition-transform duration-150 active:scale-[0.97]">複製我的測驗結果</button>
         <button id="cd-restart" type="button" class="rounded-xl border border-border px-5 py-3 font-bold text-text transition-transform duration-150 active:scale-[0.97]">重新測一次</button>
       </div>
       <p id="cd-copied" class="mt-3 hidden text-sm text-text-muted">已複製，貼到 Threads 或筆記裡都可以。</p>
@@ -132,18 +137,18 @@ const schema = {
       {d:1,q:'要你把工作經驗寫成一篇文章，你的感覺是？',o:['完全不知道怎麼下筆','寫得出來，但很痛苦','有想法，整理一下就能寫','我平常就有在寫']},
       {d:1,q:'你講話或寫字，別人聽得懂你的重點嗎？',o:['常被說講太繞','要解釋兩三次','大致清楚','我很擅長把複雜的事講簡單']},
       {d:2,q:'你上次主動讀完一本書，是什麼時候？',o:['想不起來','一年前吧','最近幾個月','我一直有在讀']},
-      {d:2,q:'看到一個新工具或新說法，你通常怎麼判斷？',o:['別人說好我就跟','先看評價再說','我會自己試，再下判斷','我有一套自己的判斷框架']},
+      {d:2,q:'看到一個新工具或新說法，你通常怎麼判斷？',o:['別人說好我就跟','先看評價再說','我會自己試，再下判斷','我有一套自己的判斷方法']},
       {d:3,q:'你每週能擠出多少時間給自己？',o:['幾乎沒有','一到三小時','三到六小時','六小時以上']},
-      {d:3,q:'你用 AI 工具的程度是？',o:['沒怎麼用','偶爾問問題','已經放進日常工作流','我會自己組流程和模板']},
+      {d:3,q:'你用 AI 工具的程度是？',o:['沒怎麼用','偶爾問問題','已經放進日常工作流程','我會自己組流程和範本']},
       {d:4,q:'你現在有自己的網站或電子報嗎？',o:['沒有','想過，還沒開始','有，但很少更新','有，而且持續在累積']},
       {d:4,q:'你的內容現在主要放在哪裡？',o:['還沒開始發','只在社群平台','社群加自己的網站','有自己的資產，社群只是擴散']},
       {d:5,q:'要你連續寫三個月，你覺得？',o:['第一週就放棄','看心情，斷斷續續','有題目就寫得下去','我已經持續很久了']},
-      {d:5,q:'發了沒人看，你會怎樣？',o:['馬上不想寫了','難過幾天','檢討題目，繼續寫','沒人看是常態，累積比較重要']},
+      {d:5,q:'發了沒人看，你會怎樣？',o:['馬上不想寫了','難過幾天','想一下題目，繼續寫','沒人看是常態，累積比較重要']},
     ];
     const ARTICLES = {
       faceless:['不露臉怎麼經營自媒體？下班後可以開始的經營方法','/blog/how-to-run-faceless-media-after-work/'],
       noquit:['不離職經營自媒體值得嗎？從分享、收入到工作之外的可能性','/blog/self-media-without-quitting-second-option/'],
-      naval:['《納瓦爾寶典》重點整理與心得：專屬知識與人生槓桿','/blog/almanack-of-naval-ravikant-book-notes/'],
+      naval:['《納瓦爾寶典》重點整理與心得：把經驗整理好與人生槓桿','/blog/almanack-of-naval-ravikant-book-notes/'],
       substack:['Substack 台灣怎麼用（2027）？適合誰經營、如何累積讀者與收費限制','/blog/substack-taiwan-newsletter-guide/'],
       multi:['一個人怎麼經營多個社群平台？YouTube、Threads、IG、Substack 的分工與流程','/blog/how-to-manage-multiple-social-media-platforms-solo/'],
       judgment:['如何培養判斷力？從實務經驗與持續觀察開始','/blog/judgment-in-ai-era/'],
@@ -153,52 +158,52 @@ const schema = {
       writing:['有說服力的文章怎麼寫？用故事與證據建立論點','/blog/writing-persuasion-logic/'],
     };
     const PATHS = [
-      {name:'先開始寫',type:'長線內容資產',cold:'4～10 週',w:[3,3,1,1,1,3],th:[40,35,25,25,15,40],
+      {name:'先開始寫',type:'長期累積',cold:'4～10 週',w:[3,3,1,1,1,3],th:[40,35,25,25,15,40],
        reason:'你不缺題材，缺的是把經驗寫下來的習慣。先寫短的，寫你真的試過的，不用等準備好。',
        tools:['手機備忘錄或任何筆記工具','Threads 先發短文測試反應'],
        sop:['列出最近工作上被問過的 5 個問題','挑一個，用 300 字寫你的答案和真實經驗','發出去，看留言問什麼，那就是下一篇'],
        red:'不要一開始就想寫大主題。寫你踩過的坑，比寫正確答案有人看。',
        arts:['threads','writing','noquit']},
-      {name:'先用閱讀補判斷',type:'判斷力累積',cold:'2～6 週',w:[2,1,3,1,0,2],th:[35,25,35,25,0,30],
+      {name:'先用閱讀補判斷',type:'補判斷力',cold:'2～6 週',w:[2,1,3,1,0,2],th:[35,25,35,25,0,30],
        reason:'你的問題不是不努力，是判斷還沒跟上。先問自己最近遇到什麼問題，再選書，不要為看書而看。',
        tools:['圖書館或電子書','一本筆記，記下你自己的判斷'],
        sop:['寫下你現在最卡的一個問題','找一本跟這問題有關的書，先看目錄抓框架','讀完用三句話寫你自己的結論'],
        red:'不要用 AI 代替讀書。摘要看再多，判斷還是別人的。',
        arts:['naval','judgment','pkm']},
-      {name:'先把官網和電子報當資產',type:'自有資產',cold:'6～12 週',w:[2,2,1,2,3,2],th:[40,35,25,30,35,35],
-       reason:'社群帳號不是你的資產，演算法說變就變。先把家蓋好，社群負責擴散就好。',
+      {name:'先把官網和電子報當資產',type:'自己的地方',cold:'6～12 週',w:[2,2,1,2,3,2],th:[40,35,25,30,35,35],
+       reason:'社群帳號不是你的資產，演算法說變就變。先把自己的地方建好，社群負責擴散就好。',
        tools:['自己的網站或部落格','Substack 電子報'],
-       sop:['先開電子報，寫第一封給未來的讀者','把社群上反應最好的 3 篇搬回自己家','每篇新文先發自己家，再去社群擴散'],
+       sop:['先開電子報，寫第一封給未來的讀者','把社群上反應最好的 3 篇搬回自己的網站','每篇新文先發在自己的網站，再去社群擴散'],
        red:'不要等網站完美才開始。先有地址，再慢慢裝修。',
        arts:['substack','brand','multi']},
-      {name:'先用 AI 把時間省下來',type:'效率槓桿',cold:'1～4 週',w:[2,1,2,3,0,1],th:[35,25,30,35,0,25],
+      {name:'先用 AI 把時間省下來',type:'先省時間',cold:'1～4 週',w:[2,1,2,3,0,1],th:[35,25,30,35,0,25],
        reason:'你最缺的是時間。先用 AI 處理整理和初稿，把省下的時間拿去寫只有你能寫的判斷。',
        tools:['一個你用得順手的 AI 工具','把重複工作列成清單，逐個交給 AI'],
        sop:['列出每週重複做的 3 件事','挑一件讓 AI 先做，你只檢查','省下的時間固定留給寫作或閱讀'],
        red:'AI 寫的東西要自己把關。通篇 AI 腔，讀者看得出來。',
        arts:['judgment','pkm','noquit']},
-      {name:'不露臉文字帳號',type:'低成本起步',cold:'4～8 週',w:[2,3,1,1,1,3],th:[30,35,20,25,15,40],
+      {name:'不露臉文字帳號',type:'不用花什麼錢',cold:'4～8 週',w:[2,3,1,1,1,3],th:[30,35,20,25,15,40],
        reason:'不想露臉完全沒關係。文字可以累積信任，重點是寫真的試過的東西。',
        tools:['Threads 文字帳號','一個固定的寫作時段'],
        sop:['先決定你講哪個領域，不要什麼都講','每週寫 3 篇短的，講真實經驗','回覆同領域的提問文，慢慢累積常客'],
-       red:'不要買粉、不要互追。假的數字換不到真的信任。',
+       red:'不要買追蹤、不要互相追蹤換數字。假的數字換不到真的信任。',
        arts:['faceless','threads','brand']},
-      {name:'把專業整理成知識庫',type:'專屬知識',cold:'8～16 週',w:[3,2,2,2,2,2],th:[55,40,40,35,30,40],
-       reason:'你累積的經驗已經夠厚了，缺的是整理。整理成別人查得到的東西，價值才會複利。',
-       tools:['個人知識管理系統','官網或電子報當公開層'],
-       sop:['把過去的筆記和文件先全部倒出來','依問題分類，不依日期','挑最常被問的，先整理成公開文章'],
+      {name:'把專業整理成知識庫',type:'把經驗整理好',cold:'8～16 週',w:[3,2,2,2,2,2],th:[55,40,40,35,30,40],
+       reason:'你累積的經驗已經夠厚了，缺的是整理。整理成別人查得到的東西，價值才會越累積越大。',
+       tools:['個人知識管理系統','官網或電子報當公開給別人看的部分'],
+       sop:['把過去的筆記和文件先全部整理出來','依問題分類，不依日期','挑最常被問的，先整理成公開文章'],
        red:'不要為了整理而整理。沒人問的問題，整理再漂亮也沒用。',
        arts:['pkm','writing','brand']},
-      {name:'書單系列',type:'收藏型內容',cold:'3～8 週',w:[1,2,3,1,1,2],th:[25,35,45,25,15,35],
+      {name:'書單系列',type:'容易被收藏',cold:'3～8 週',w:[1,2,3,1,1,2],th:[25,35,45,25,15,35],
        reason:'你讀的書是你的工具箱。分享你怎麼選書、怎麼用，比寫書評更有人收藏。',
        tools:['你讀過的書單','博客來或圖書館連結'],
        sop:['挑一本真的幫過你的書','寫它解決了你什麼問題，不要只寫摘要','最後留一句你自己的判斷'],
        red:'沒讀完就不要裝讀完。整理和心得要分清楚，讀者看得出來。',
        arts:['naval','judgment','threads']},
-      {name:'多平台分工',type:'擴散系統',cold:'6～12 週',w:[2,2,1,2,3,3],th:[40,40,25,40,45,45],
+      {name:'多平台分工',type:'讓更多人看到',cold:'6～12 週',w:[2,2,1,2,3,3],th:[40,40,25,40,45,45],
        reason:'你已經有內容了，缺的是分工。一個平台做資產，其他平台做擴散，不要每個都重寫。',
        tools:['官網當資產','Threads / IG / 電子報分工擴散'],
-       sop:['先決定哪個平台是你的家','同一篇內容改寫成各平台的形狀','看哪個平台帶來真的讀者，就加重那裡'],
+       sop:['先決定哪個平台是你的主場','同一篇內容改寫成適合各平台的形式','看哪個平台帶來真的讀者，就多放一點心力在那裡'],
        red:'不要每個平台都想經營好。一個人時間有限，先守住一個。',
        arts:['multi','substack','faceless']},
     ];
@@ -221,7 +226,7 @@ const schema = {
       let labels = '';
       DIMS.forEach((name, i) => { const [x, y] = pt(i, 122); labels += `<text x="${x}" y="${y}" text-anchor="middle" font-size="11" fill="var(--color-text-muted)">${name}</text>`; });
       const thPoly = th ? `<polygon points="${poly(th)}" fill="none" stroke="var(--color-text-muted)" stroke-width="1.5" stroke-dasharray="4 3"/>` : '';
-      return `<svg viewBox="0 0 260 236" class="w-full" role="img" aria-label="六維能力雷達圖">${grid}${thPoly}<polygon points="${poly(vals)}" fill="var(--color-primary)" fill-opacity="0.18" stroke="var(--color-primary)" stroke-width="2"/>${labels}</svg>`;
+      return `<svg viewBox="0 0 260 236" class="w-full" role="img" aria-label="六個面向的雷達圖圖">${grid}${thPoly}<polygon points="${poly(vals)}" fill="var(--color-primary)" fill-opacity="0.18" stroke="var(--color-primary)" stroke-width="2"/>${labels}</svg>`;
     }
     function renderQuestions() {
       $('cd-questions').innerHTML = QUESTIONS.map((q, i) => `
@@ -270,33 +275,33 @@ const schema = {
       const idx = Math.round(vals.reduce((a, b) => a + b, 0) / 6);
       const weak = DIMS[vals.indexOf(Math.min(...vals))];
       const strong = DIMS[vals.indexOf(Math.max(...vals))];
-      $('cd-verdict').textContent = `你的準備度指數是 ${idx}。最強的是「${strong}」，最弱的是「${weak}」。不用全部補，先走最適合你現在狀態的那條路。`;
+      $('cd-verdict').textContent = `你的準備程度是 ${idx}。最強的是「${strong}」，最弱的是「${weak}」。不用全部補，先走最適合你現在狀態的那條路。`;
       $('cd-top3').innerHTML = ranked.slice(0, 3).map((p, i) => `
         <button type="button" data-path="${i}" aria-pressed="${i === selected}" class="cd-path cursor-pointer rounded-2xl border p-5 text-left transition-[border-color,transform] duration-150 active:scale-[0.99] ${i === selected ? 'border-primary' : 'border-border'}">
           <p class="text-xs font-bold tracking-[0.14em] text-primary">Top ${i + 1} · 路徑 <span class="tabular-nums">${pad(p.no)}</span></p>
           <p class="mt-2 font-extrabold text-text">${p.name}</p>
-          <p class="mt-1 text-sm text-text-muted">${p.type} · 冷啟動 ${p.cold}</p>
-          <p class="mt-3 text-sm tabular-nums text-text-muted">匹配分 <span class="text-xl font-extrabold text-text">${p.score}</span></p>
+          <p class="mt-1 text-sm text-text-muted">${p.type} · 起步期 ${p.cold}</p>
+          <p class="mt-3 text-sm tabular-nums text-text-muted">適合程度 <span class="text-xl font-extrabold text-text">${p.score}</span></p>
         </button>`).join('');
       document.querySelectorAll('.cd-path').forEach((btn) => btn.addEventListener('click', () => { selected = Number(btn.dataset.path); renderResult(false); }));
       const p = ranked[selected];
       $('cd-detail').innerHTML = `
         <p class="text-xs font-bold tracking-[0.14em] text-primary">路徑 <span class="tabular-nums">${pad(p.no)}</span> · ${p.type}</p>
         <h3 class="mt-2 text-xl font-extrabold tracking-[-0.02em] text-text">${p.name}</h3>
-        <p class="mt-1 text-sm tabular-nums text-text-muted">匹配分 ${p.score} · 冷啟動 ${p.cold}</p>
+        <p class="mt-1 text-sm tabular-nums text-text-muted">適合程度 ${p.score} · 起步期 ${p.cold}</p>
         <p class="mt-4 max-w-[65ch] leading-relaxed text-text">${p.reason}</p>
-        <p class="mt-5 text-xs font-bold tracking-[0.14em] text-primary">工具棧</p>
+        <p class="mt-5 text-xs font-bold tracking-[0.14em] text-primary">會用到的工具</p>
         <ul class="mt-2 space-y-1 text-sm text-text-muted">${p.tools.map((t) => `<li>・${t}</li>`).join('')}</ul>
-        <p class="mt-5 text-xs font-bold tracking-[0.14em] text-primary">首步 3 步</p>
+        <p class="mt-5 text-xs font-bold tracking-[0.14em] text-primary">先做這 3 步</p>
         <ol class="mt-2 space-y-2 text-sm text-text">${p.sop.map((s, i) => `<li><span class="font-mono tabular-nums text-primary">${pad(i + 1)}</span>　${s}</li>`).join('')}</ol>
-        <p class="mt-5 text-xs font-bold tracking-[0.14em] text-primary">防坑紅線</p>
+        <p class="mt-5 text-xs font-bold tracking-[0.14em] text-primary">要避開的坑</p>
         <p class="mt-2 max-w-[65ch] text-sm leading-relaxed text-text-muted">${p.red}</p>
         <p class="mt-5 text-xs font-bold tracking-[0.14em] text-primary">從這篇開始</p>
         <ul class="mt-2 space-y-2 text-sm">${p.arts.map((k) => `<li><a class="font-bold text-primary underline-offset-4 hover:underline" href="${ARTICLES[k][1]}">${ARTICLES[k][0]}</a></li>`).join('')}</ul>`;
       $('cd-radar-final').innerHTML = radarSVG(vals, p.th) + '<p class="mt-2 text-center text-xs text-text-muted">橘色是你，虛線是這條路的門檻</p>';
       $('cd-table').innerHTML = DIMS.map((name, i) => {
         const diff = vals[i] - p.th[i];
-        return `<tr class="border-b border-border"><td class="py-2 pr-2 text-text">${name}</td><td class="py-2 pr-2 text-text-muted">${vals[i]} / ${p.th[i]}</td><td class="py-2 font-bold ${diff >= 0 ? 'text-primary' : 'text-text-muted'}">${diff >= 0 ? '長板 +' + diff : '短板 ' + diff}</td></tr>`;
+        return `<tr class="border-b border-border"><td class="py-2 pr-2 text-text">${name}</td><td class="py-2 pr-2 text-text-muted">${vals[i]} / ${p.th[i]}</td><td class="py-2 font-bold ${diff >= 0 ? 'text-primary' : 'text-text-muted'}">${diff >= 0 ? '強項 +' + diff : '還缺 ' + diff}</td></tr>`;
       }).join('');
       $('cd-result').classList.remove('hidden');
       if (resetSelection) $('cd-result').scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -317,7 +322,7 @@ const schema = {
     $('cd-copy').addEventListener('click', async () => {
       const vals = scores();
       const idx = Math.round(vals.reduce((a, b) => a + b, 0) / 6);
-      const text = `我的選擇權自測報告\n準備度指數 ${idx} / 100\n${DIMS.map((n, i) => `${n} ${vals[i]}`).join('、')}\n最適合的路：${ranked.slice(0, 3).map((p) => `${p.name}（匹配分 ${p.score}）`).join('、')}\n用文字和閱讀，讓專業的人多一點選擇權。\nhttps://www.billy4select.com/choice-diagnosis/`;
+      const text = `我的測驗結果\n準備程度 ${idx} / 100\n${DIMS.map((n, i) => `${n} ${vals[i]}`).join('、')}\n最適合的路：${ranked.slice(0, 3).map((p) => `${p.name}（適合程度 ${p.score}）`).join('、')}\n用文字和閱讀，讓專業的人多一點選擇權。\nhttps://www.billy4select.com/choice-diagnosis/`;
       try { await navigator.clipboard.writeText(text); $('cd-copied').classList.remove('hidden'); } catch (e) { $('cd-copied').textContent = text; $('cd-copied').classList.remove('hidden'); }
     });
     $('cd-restart').addEventListener('click', () => {
