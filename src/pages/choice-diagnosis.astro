@@ -1,0 +1,333 @@
+---
+import MarketingLayout from '@/layouts/MarketingLayout.astro';
+import { siteConfig } from '@/config';
+
+const canonical = `${siteConfig.url}/choice-diagnosis/`;
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  '@id': `${canonical}#webpage`,
+  name: '你適合用專業經營自媒體嗎？',
+  description: '工作有專業，想寫下來分享卻不知道從哪裡開始？回答 12 個問題，看你適合先做什麼。不用露臉，也不用辭職。',
+  url: canonical,
+  inLanguage: 'zh-Hant-TW',
+};
+---
+
+<MarketingLayout
+  title={`你適合用專業經營自媒體嗎？ - ${siteConfig.name}`}
+  description="工作有專業，想寫下來分享卻不知道從哪裡開始？回答 12 個問題，看你適合先做什麼。不用露臉，也不用辭職。"
+  structuredData={[schema]}
+>
+  <section class="page-band">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <p class="text-sm font-semibold tracking-[0.15em] text-primary">給有專業的人</p>
+      <h1 class="mt-3 text-3xl font-extrabold leading-tight tracking-[-0.025em] text-text md:text-4xl lg:text-5xl">
+        你適合用專業經營自媒體嗎？
+      </h1>
+      <p class="mt-4 max-w-[65ch] text-base leading-relaxed text-text-muted">
+        有專業的人，應該怎麼開始？這 12 題幫你找出那一步。
+      </p>
+      <div class="mt-6 grid gap-4 rounded-2xl border border-border p-5 text-sm leading-relaxed md:grid-cols-3 md:p-6">
+        <div><p class="font-bold text-text">這是給誰的</p><p class="mt-1 text-text-muted">工作有專業，想開始寫文章、經營自媒體的人。</p></div>
+        <div><p class="font-bold text-text">測完你會知道</p><p class="mt-1 text-text-muted">你適合先做什麼，還有第一步怎麼做。</p></div>
+        <div><p class="font-bold text-text">不用先做的事</p><p class="mt-1 text-text-muted">不用露臉、不用辭職，也不用先花錢買課。</p></div>
+      </div>
+      <div class="sticky top-16 z-10 mt-6 flex items-center gap-4 rounded-2xl border border-border bg-background/90 p-4 backdrop-blur">
+        <div>
+          <p class="text-xs font-bold tracking-[0.14em] text-primary">準備程度</p>
+          <p class="text-3xl font-extrabold tabular-nums text-text"><span id="cd-index">0</span><span class="text-base text-text-muted"> / 100</span></p>
+        </div>
+        <div class="min-w-0 flex-1">
+          <div class="h-2 overflow-hidden rounded-full bg-surface">
+            <div id="cd-bar" class="h-full rounded-full bg-primary transition-[width] duration-200" style="width:0%"></div>
+          </div>
+          <p class="mt-2 text-sm tabular-nums text-text-muted">已答 <span id="cd-answered">0</span> / 12 題，邊答邊算</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-4xl px-4 py-10 sm:px-6 lg:px-8">
+    <div class="grid gap-8 md:grid-cols-[1fr_300px]">
+      <div id="cd-questions" class="space-y-6"></div>
+      <aside class="md:sticky md:top-40 md:self-start">
+        <div class="rounded-2xl border border-border bg-surface p-5">
+          <p class="text-xs font-bold tracking-[0.14em] text-primary">六個面向，即時更新</p>
+          <div id="cd-radar" class="mt-3"></div>
+          <div id="cd-dimlist" class="mt-3 space-y-2 text-sm"></div>
+        </div>
+      </aside>
+    </div>
+
+    <div id="cd-result" class="mt-12 hidden scroll-mt-40">
+      <p class="text-sm font-semibold tracking-[0.15em] text-primary">你的結果</p>
+      <h2 class="mt-2 text-2xl font-extrabold tracking-[-0.02em] text-text md:text-3xl">先走這條路就好</h2>
+      <p id="cd-verdict" class="mt-3 max-w-[65ch] leading-relaxed text-text-muted"></p>
+
+      <div id="cd-top3" class="mt-6 grid gap-4 md:grid-cols-3"></div>
+      <div id="cd-detail" class="mt-6 rounded-2xl border border-border p-5 md:p-6"></div>
+
+      <h3 class="mt-10 text-xl font-extrabold tracking-[-0.02em] text-text">六個面向的雷達圖</h3>
+      <div class="mt-4 grid gap-6 md:grid-cols-2">
+        <div id="cd-radar-final" class="rounded-2xl border border-border bg-surface p-5"></div>
+        <div class="overflow-x-auto rounded-2xl border border-border p-5">
+          <table class="w-full text-sm tabular-nums">
+            <thead><tr class="border-b border-border text-left text-text-muted"><th class="py-2 pr-2">維度</th><th class="py-2 pr-2">你 / 門檻</th><th class="py-2">差值</th></tr></thead>
+            <tbody id="cd-table"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <h3 class="mt-10 text-xl font-extrabold tracking-[-0.02em] text-text">時間試算</h3>
+      <p class="mt-2 max-w-[65ch] text-sm leading-relaxed text-text-muted">不算收入，算累積。文字寫一次，可以被讀很多次，這才是槓桿。</p>
+      <div class="mt-4 grid gap-6 rounded-2xl border border-border p-5 md:grid-cols-2 md:p-6">
+        <div class="space-y-5 text-sm">
+          <label class="block">每週能投入工時（小時）<span id="cd-hours-v" class="float-right font-bold tabular-nums">6</span>
+            <input id="cd-hours" type="range" min="1" max="20" value="6" class="mt-2 w-full accent-[var(--color-primary)]" /></label>
+          <label class="block">每月產出（篇）<span id="cd-posts-v" class="float-right font-bold tabular-nums">6</span>
+            <input id="cd-posts" type="range" min="1" max="30" value="6" class="mt-2 w-full accent-[var(--color-primary)]" /></label>
+          <label class="block">每月工具成本（元）<span id="cd-cost-v" class="float-right font-bold tabular-nums">0</span>
+            <input id="cd-cost" type="range" min="0" max="1500" step="50" value="0" class="mt-2 w-full accent-[var(--color-primary)]" /></label>
+        </div>
+        <dl class="grid grid-cols-2 gap-4 text-sm tabular-nums">
+          <div><dt class="text-text-muted">一年累積資產</dt><dd class="mt-1 text-2xl font-extrabold text-text"><span id="cd-year">72</span> 篇</dd></div>
+          <div><dt class="text-text-muted">每月總工時</dt><dd class="mt-1 text-2xl font-extrabold text-text"><span id="cd-month-h">26</span> 小時</dd></div>
+          <div><dt class="text-text-muted">每篇有效工時</dt><dd class="mt-1 text-2xl font-extrabold text-text"><span id="cd-per-h">4.3</span> 小時</dd></div>
+          <div><dt class="text-text-muted">每篇工具成本</dt><dd class="mt-1 text-2xl font-extrabold text-text">NT$<span id="cd-per-c">0</span></dd></div>
+        </dl>
+      </div>
+      <p id="cd-calc-note" class="mt-3 text-sm text-text-muted"></p>
+
+      <h3 class="mt-10 text-xl font-extrabold tracking-[-0.02em] text-text">先不要碰的兩條路</h3>
+      <div class="mt-4 space-y-4">
+        <div class="rounded-2xl border border-border p-5">
+          <p class="font-bold text-text">大量複製貼上的流量帳號</p>
+          <p class="mt-2 max-w-[65ch] text-sm leading-relaxed text-text-muted">用 AI 大量生成很像的內容衝數量，平台一直在打，讀者也留不住。你花的是時間，累積的不是資產。真人觀點才是別人抄不走的。</p>
+        </div>
+        <div class="rounded-2xl border border-border p-5">
+          <p class="font-bold text-text">賣保證賺錢、保證接案的課程</p>
+          <p class="mt-2 max-w-[65ch] text-sm leading-relaxed text-text-muted">保證收入、保證有工作這種話，信任透支一次就回不來。先把自己的路走通，再談教別人。</p>
+        </div>
+      </div>
+
+      <div class="mt-10 flex flex-wrap gap-3">
+        <button id="cd-copy" type="button" class="rounded-xl bg-primary px-5 py-3 font-bold text-on-primary transition-transform duration-150 active:scale-[0.97]">複製我的測驗結果</button>
+        <button id="cd-restart" type="button" class="rounded-xl border border-border px-5 py-3 font-bold text-text transition-transform duration-150 active:scale-[0.97]">重新測一次</button>
+      </div>
+      <p id="cd-copied" class="mt-3 hidden text-sm text-text-muted">已複製，貼到 Threads 或筆記裡都可以。</p>
+
+      <div class="mt-12 rounded-2xl border border-border bg-surface p-5 md:p-6">
+        <p class="text-xs font-bold tracking-[0.14em] text-primary">下一步</p>
+        <p class="mt-2 max-w-[65ch] leading-relaxed text-text">把值得探索與思考的事情，整理後寄給你。不定期分享工作觀察、閱讀筆記與工具實測。</p>
+        <div class="mt-4 flex flex-wrap gap-3">
+          <a href="https://billy4select.substack.com/" target="_blank" rel="noopener" class="rounded-xl bg-primary px-5 py-3 font-bold text-on-primary transition-transform duration-150 active:scale-[0.97]">訂閱電子報</a>
+          <a href="https://www.threads.com/@billy4select" target="_blank" rel="noopener" class="rounded-xl border border-border px-5 py-3 font-bold text-text transition-transform duration-150 active:scale-[0.97]">來 Threads 找我聊聊</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const DIMS = ['專業累積','文字表達','閱讀判斷','時間槓桿','平台資產','持續產出'];
+    const QUESTIONS = [
+      {d:0,q:'你在現在這個領域，待多久了？',o:['剛入行，還在學','一到三年','三到十年','十年以上，踩過不少坑']},
+      {d:0,q:'工作上遇到問題，同事會來問你嗎？',o:['很少','偶爾','常常，我是那個被問的人','我已經在帶人或做顧問了']},
+      {d:1,q:'要你把工作經驗寫成一篇文章，你的感覺是？',o:['完全不知道怎麼下筆','寫得出來，但很痛苦','有想法，整理一下就能寫','我平常就有在寫']},
+      {d:1,q:'你講話或寫字，別人聽得懂你的重點嗎？',o:['常被說講太繞','要解釋兩三次','大致清楚','我很擅長把複雜的事講簡單']},
+      {d:2,q:'你上次主動讀完一本書，是什麼時候？',o:['想不起來','一年前吧','最近幾個月','我一直有在讀']},
+      {d:2,q:'看到一個新工具或新說法，你通常怎麼判斷？',o:['別人說好我就跟','先看評價再說','我會自己試，再下判斷','我有一套自己的判斷方法']},
+      {d:3,q:'你每週能擠出多少時間給自己？',o:['幾乎沒有','一到三小時','三到六小時','六小時以上']},
+      {d:3,q:'你用 AI 工具的程度是？',o:['沒怎麼用','偶爾問問題','已經放進日常工作流程','我會自己組流程和範本']},
+      {d:4,q:'你現在有自己的網站或電子報嗎？',o:['沒有','想過，還沒開始','有，但很少更新','有，而且持續在累積']},
+      {d:4,q:'你的內容現在主要放在哪裡？',o:['還沒開始發','只在社群平台','社群加自己的網站','有自己的資產，社群只是擴散']},
+      {d:5,q:'要你連續寫三個月，你覺得？',o:['第一週就放棄','看心情，斷斷續續','有題目就寫得下去','我已經持續很久了']},
+      {d:5,q:'發了沒人看，你會怎樣？',o:['馬上不想寫了','難過幾天','想一下題目，繼續寫','沒人看是常態，累積比較重要']},
+    ];
+    const ARTICLES = {
+      faceless:['不露臉怎麼經營自媒體？下班後可以開始的經營方法','/blog/how-to-run-faceless-media-after-work/'],
+      noquit:['不離職經營自媒體值得嗎？從分享、收入到工作之外的可能性','/blog/self-media-without-quitting-second-option/'],
+      naval:['《納瓦爾寶典》重點整理與心得：把經驗整理好與人生槓桿','/blog/almanack-of-naval-ravikant-book-notes/'],
+      substack:['Substack 台灣怎麼用（2027）？適合誰經營、如何累積讀者與收費限制','/blog/substack-taiwan-newsletter-guide/'],
+      multi:['一個人怎麼經營多個社群平台？YouTube、Threads、IG、Substack 的分工與流程','/blog/how-to-manage-multiple-social-media-platforms-solo/'],
+      judgment:['如何培養判斷力？從實務經驗與持續觀察開始','/blog/judgment-in-ai-era/'],
+      brand:['個人品牌怎麼建立？從內容定位、受眾到信任累積（2027）','/blog/personal-brand-trust-not-reach/'],
+      threads:['Threads 要發什麼？10 個發文題材與貼文寫法','/blog/threads-what-to-post/'],
+      pkm:['個人知識管理怎麼做？用 3 個步驟建立能持續使用的知識系統','/blog/personal-knowledge-system-minimal/'],
+      writing:['有說服力的文章怎麼寫？用故事與證據建立論點','/blog/writing-persuasion-logic/'],
+    };
+    const PATHS = [
+      {name:'先開始寫',type:'長期累積',cold:'4～10 週',w:[3,3,1,1,1,3],th:[40,35,25,25,15,40],
+       reason:'你不缺題材，缺的是把經驗寫下來的習慣。先寫短的，寫你真的試過的，不用等準備好。',
+       tools:['手機備忘錄或任何筆記工具','Threads 先發短文測試反應'],
+       sop:['列出最近工作上被問過的 5 個問題','挑一個，用 300 字寫你的答案和真實經驗','發出去，看留言問什麼，那就是下一篇'],
+       red:'不要一開始就想寫大主題。寫你踩過的坑，比寫正確答案有人看。',
+       arts:['threads','writing','noquit']},
+      {name:'先用閱讀補判斷',type:'補判斷力',cold:'2～6 週',w:[2,1,3,1,0,2],th:[35,25,35,25,0,30],
+       reason:'你的問題不是不努力，是判斷還沒跟上。先問自己最近遇到什麼問題，再選書，不要為看書而看。',
+       tools:['圖書館或電子書','一本筆記，記下你自己的判斷'],
+       sop:['寫下你現在最卡的一個問題','找一本跟這問題有關的書，先看目錄抓框架','讀完用三句話寫你自己的結論'],
+       red:'不要用 AI 代替讀書。摘要看再多，判斷還是別人的。',
+       arts:['naval','judgment','pkm']},
+      {name:'先把官網和電子報當資產',type:'自己的地方',cold:'6～12 週',w:[2,2,1,2,3,2],th:[40,35,25,30,35,35],
+       reason:'社群帳號不是你的資產，演算法說變就變。先把自己的地方建好，社群負責擴散就好。',
+       tools:['自己的網站或部落格','Substack 電子報'],
+       sop:['先開電子報，寫第一封給未來的讀者','把社群上反應最好的 3 篇搬回自己的網站','每篇新文先發在自己的網站，再去社群擴散'],
+       red:'不要等網站完美才開始。先有地址，再慢慢裝修。',
+       arts:['substack','brand','multi']},
+      {name:'先用 AI 把時間省下來',type:'先省時間',cold:'1～4 週',w:[2,1,2,3,0,1],th:[35,25,30,35,0,25],
+       reason:'你最缺的是時間。先用 AI 處理整理和初稿，把省下的時間拿去寫只有你能寫的判斷。',
+       tools:['一個你用得順手的 AI 工具','把重複工作列成清單，逐個交給 AI'],
+       sop:['列出每週重複做的 3 件事','挑一件讓 AI 先做，你只檢查','省下的時間固定留給寫作或閱讀'],
+       red:'AI 寫的東西要自己把關。通篇 AI 腔，讀者看得出來。',
+       arts:['judgment','pkm','noquit']},
+      {name:'不露臉文字帳號',type:'不用花什麼錢',cold:'4～8 週',w:[2,3,1,1,1,3],th:[30,35,20,25,15,40],
+       reason:'不想露臉完全沒關係。文字可以累積信任，重點是寫真的試過的東西。',
+       tools:['Threads 文字帳號','一個固定的寫作時段'],
+       sop:['先決定你講哪個領域，不要什麼都講','每週寫 3 篇短的，講真實經驗','回覆同領域的提問文，慢慢累積常客'],
+       red:'不要買追蹤、不要互相追蹤換數字。假的數字換不到真的信任。',
+       arts:['faceless','threads','brand']},
+      {name:'把專業整理成知識庫',type:'把經驗整理好',cold:'8～16 週',w:[3,2,2,2,2,2],th:[55,40,40,35,30,40],
+       reason:'你累積的經驗已經夠厚了，缺的是整理。整理成別人查得到的東西，價值才會越累積越大。',
+       tools:['個人知識管理系統','官網或電子報當公開給別人看的部分'],
+       sop:['把過去的筆記和文件先全部整理出來','依問題分類，不依日期','挑最常被問的，先整理成公開文章'],
+       red:'不要為了整理而整理。沒人問的問題，整理再漂亮也沒用。',
+       arts:['pkm','writing','brand']},
+      {name:'書單系列',type:'容易被收藏',cold:'3～8 週',w:[1,2,3,1,1,2],th:[25,35,45,25,15,35],
+       reason:'你讀的書是你的工具箱。分享你怎麼選書、怎麼用，比寫書評更有人收藏。',
+       tools:['你讀過的書單','博客來或圖書館連結'],
+       sop:['挑一本真的幫過你的書','寫它解決了你什麼問題，不要只寫摘要','最後留一句你自己的判斷'],
+       red:'沒讀完就不要裝讀完。整理和心得要分清楚，讀者看得出來。',
+       arts:['naval','judgment','threads']},
+      {name:'多平台分工',type:'讓更多人看到',cold:'6～12 週',w:[2,2,1,2,3,3],th:[40,40,25,40,45,45],
+       reason:'你已經有內容了，缺的是分工。一個平台做資產，其他平台做擴散，不要每個都重寫。',
+       tools:['官網當資產','Threads / IG / 電子報分工擴散'],
+       sop:['先決定哪個平台是你的主場','同一篇內容改寫成適合各平台的形式','看哪個平台帶來真的讀者，就多放一點心力在那裡'],
+       red:'不要每個平台都想經營好。一個人時間有限，先守住一個。',
+       arts:['multi','substack','faceless']},
+    ];
+
+    const answers = new Array(12).fill(null);
+    const $ = (id) => document.getElementById(id);
+    const pad = (n) => String(n).padStart(2, '0');
+
+    function scores() {
+      const sum = [0,0,0,0,0,0], cnt = [0,0,0,0,0,0];
+      QUESTIONS.forEach((q, i) => { if (answers[i] !== null) { sum[q.d] += answers[i]; cnt[q.d]++; } });
+      return DIMS.map((_, d) => cnt[d] ? Math.round((sum[d] / (cnt[d] * 3)) * 100) : 0);
+    }
+    function radarSVG(vals, th) {
+      const cx = 130, cy = 118, R = 82;
+      const pt = (i, v) => { const a = (Math.PI * 2 * i) / 6 - Math.PI / 2; return [cx + R * (v / 100) * Math.cos(a), cy + R * (v / 100) * Math.sin(a)]; };
+      const poly = (arr) => arr.map((v, i) => pt(i, v).map((n) => n.toFixed(1)).join(',')).join(' ');
+      let grid = '';
+      [25, 50, 75, 100].forEach((g) => { grid += `<polygon points="${poly([g,g,g,g,g,g])}" fill="none" stroke="var(--color-border)" stroke-width="1"/>`; });
+      let labels = '';
+      DIMS.forEach((name, i) => { const [x, y] = pt(i, 122); labels += `<text x="${x}" y="${y}" text-anchor="middle" font-size="11" fill="var(--color-text-muted)">${name}</text>`; });
+      const thPoly = th ? `<polygon points="${poly(th)}" fill="none" stroke="var(--color-text-muted)" stroke-width="1.5" stroke-dasharray="4 3"/>` : '';
+      return `<svg viewBox="0 0 260 236" class="w-full" role="img" aria-label="六個面向的雷達圖圖">${grid}${thPoly}<polygon points="${poly(vals)}" fill="var(--color-primary)" fill-opacity="0.18" stroke="var(--color-primary)" stroke-width="2"/>${labels}</svg>`;
+    }
+    function renderQuestions() {
+      $('cd-questions').innerHTML = QUESTIONS.map((q, i) => `
+        <fieldset class="rounded-2xl border border-border p-5">
+          <legend class="sr-only">第 ${i + 1} 題</legend>
+          <p class="text-xs font-bold tracking-[0.14em] text-primary"><span class="tabular-nums">${pad(i + 1)}</span> · ${DIMS[q.d]}</p>
+          <p class="mt-2 font-bold text-text">${q.q}</p>
+          <div class="mt-4 grid gap-2">
+            ${q.o.map((opt, v) => `
+              <button type="button" data-q="${i}" data-v="${v}" aria-pressed="${answers[i] === v}"
+                class="cd-opt rounded-xl border px-4 py-3 text-left text-sm transition-[color,background-color,border-color,transform] duration-150 active:scale-[0.99] ${answers[i] === v ? 'border-primary bg-primary font-bold text-on-primary' : 'border-border text-text'}">${opt}</button>`).join('')}
+          </div>
+        </fieldset>`).join('');
+      document.querySelectorAll('.cd-opt').forEach((btn) => btn.addEventListener('click', () => {
+        answers[Number(btn.dataset.q)] = Number(btn.dataset.v);
+        renderQuestions(); renderPreview();
+        if (answers.every((a) => a !== null)) renderResult();
+      }));
+    }
+    function renderPreview() {
+      const vals = scores();
+      const answered = answers.filter((a) => a !== null).length;
+      const idx = answered ? Math.round(vals.reduce((a, b) => a + b, 0) / 6) : 0;
+      $('cd-index').textContent = idx;
+      $('cd-bar').style.width = idx + '%';
+      $('cd-answered').textContent = answered;
+      $('cd-radar').innerHTML = radarSVG(vals, null);
+      $('cd-dimlist').innerHTML = DIMS.map((name, i) => `
+        <div class="flex items-center gap-2"><span class="w-16 shrink-0 text-text-muted">${name}</span>
+        <span class="h-1.5 flex-1 overflow-hidden rounded-full bg-background"><span class="block h-full rounded-full bg-primary" style="width:${vals[i]}%"></span></span>
+        <span class="w-8 shrink-0 text-right font-bold tabular-nums text-text">${vals[i]}</span></div>`).join('');
+    }
+    function matchPaths(vals) {
+      return PATHS.map((p, i) => {
+        const wsum = p.w.reduce((a, b) => a + b, 0);
+        let s = p.w.reduce((acc, w, d) => acc + w * vals[d], 0) / wsum;
+        let deficit = 0;
+        p.th.forEach((t, d) => { if (vals[d] < t) deficit += (t - vals[d]) * 0.35; });
+        return { ...p, no: i + 1, score: Math.max(5, Math.min(99, Math.round(s - deficit + 18))) };
+      }).sort((a, b) => b.score - a.score);
+    }
+    let ranked = [], selected = 0;
+    function renderResult(resetSelection = true) {
+      const vals = scores();
+      ranked = matchPaths(vals); if (resetSelection) selected = 0;
+      const idx = Math.round(vals.reduce((a, b) => a + b, 0) / 6);
+      const weak = DIMS[vals.indexOf(Math.min(...vals))];
+      const strong = DIMS[vals.indexOf(Math.max(...vals))];
+      $('cd-verdict').textContent = `你的準備程度是 ${idx}。最強的是「${strong}」，最弱的是「${weak}」。不用全部補，先走最適合你現在狀態的那條路。`;
+      $('cd-top3').innerHTML = ranked.slice(0, 3).map((p, i) => `
+        <button type="button" data-path="${i}" aria-pressed="${i === selected}" class="cd-path cursor-pointer rounded-2xl border p-5 text-left transition-[border-color,transform] duration-150 active:scale-[0.99] ${i === selected ? 'border-primary' : 'border-border'}">
+          <p class="text-xs font-bold tracking-[0.14em] text-primary">Top ${i + 1} · 路徑 <span class="tabular-nums">${pad(p.no)}</span></p>
+          <p class="mt-2 font-extrabold text-text">${p.name}</p>
+          <p class="mt-1 text-sm text-text-muted">${p.type} · 起步期 ${p.cold}</p>
+          <p class="mt-3 text-sm tabular-nums text-text-muted">適合程度 <span class="text-xl font-extrabold text-text">${p.score}</span></p>
+        </button>`).join('');
+      document.querySelectorAll('.cd-path').forEach((btn) => btn.addEventListener('click', () => { selected = Number(btn.dataset.path); renderResult(false); }));
+      const p = ranked[selected];
+      $('cd-detail').innerHTML = `
+        <p class="text-xs font-bold tracking-[0.14em] text-primary">路徑 <span class="tabular-nums">${pad(p.no)}</span> · ${p.type}</p>
+        <h3 class="mt-2 text-xl font-extrabold tracking-[-0.02em] text-text">${p.name}</h3>
+        <p class="mt-1 text-sm tabular-nums text-text-muted">適合程度 ${p.score} · 起步期 ${p.cold}</p>
+        <p class="mt-4 max-w-[65ch] leading-relaxed text-text">${p.reason}</p>
+        <p class="mt-5 text-xs font-bold tracking-[0.14em] text-primary">會用到的工具</p>
+        <ul class="mt-2 space-y-1 text-sm text-text-muted">${p.tools.map((t) => `<li>・${t}</li>`).join('')}</ul>
+        <p class="mt-5 text-xs font-bold tracking-[0.14em] text-primary">先做這 3 步</p>
+        <ol class="mt-2 space-y-2 text-sm text-text">${p.sop.map((s, i) => `<li><span class="font-mono tabular-nums text-primary">${pad(i + 1)}</span>　${s}</li>`).join('')}</ol>
+        <p class="mt-5 text-xs font-bold tracking-[0.14em] text-primary">要避開的坑</p>
+        <p class="mt-2 max-w-[65ch] text-sm leading-relaxed text-text-muted">${p.red}</p>
+        <p class="mt-5 text-xs font-bold tracking-[0.14em] text-primary">從這篇開始</p>
+        <ul class="mt-2 space-y-2 text-sm">${p.arts.map((k) => `<li><a class="font-bold text-primary underline-offset-4 hover:underline" href="${ARTICLES[k][1]}">${ARTICLES[k][0]}</a></li>`).join('')}</ul>`;
+      $('cd-radar-final').innerHTML = radarSVG(vals, p.th) + '<p class="mt-2 text-center text-xs text-text-muted">橘色是你，虛線是這條路的門檻</p>';
+      $('cd-table').innerHTML = DIMS.map((name, i) => {
+        const diff = vals[i] - p.th[i];
+        return `<tr class="border-b border-border"><td class="py-2 pr-2 text-text">${name}</td><td class="py-2 pr-2 text-text-muted">${vals[i]} / ${p.th[i]}</td><td class="py-2 font-bold ${diff >= 0 ? 'text-primary' : 'text-text-muted'}">${diff >= 0 ? '強項 +' + diff : '還缺 ' + diff}</td></tr>`;
+      }).join('');
+      $('cd-result').classList.remove('hidden');
+      if (resetSelection) $('cd-result').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+    function calc() {
+      const h = Number($('cd-hours').value), posts = Number($('cd-posts').value), cost = Number($('cd-cost').value);
+      $('cd-hours-v').textContent = h; $('cd-posts-v').textContent = posts; $('cd-cost-v').textContent = cost;
+      const monthH = Math.round(h * 4.33);
+      $('cd-year').textContent = posts * 12;
+      $('cd-month-h').textContent = monthH;
+      $('cd-per-h').textContent = (monthH / posts).toFixed(1);
+      $('cd-per-c').textContent = Math.round(cost / posts);
+      $('cd-calc-note').textContent = posts >= 8
+        ? '這個節奏一年累積得很快，重點是別斷。斷了就降篇數，不要歸零。'
+        : '篇數不用多，持續比較重要。一年後回頭看，你會謝謝現在開始的自己。';
+    }
+    ['cd-hours', 'cd-posts', 'cd-cost'].forEach((id) => $(id).addEventListener('input', calc));
+    $('cd-copy').addEventListener('click', async () => {
+      const vals = scores();
+      const idx = Math.round(vals.reduce((a, b) => a + b, 0) / 6);
+      const text = `我的測驗結果\n準備程度 ${idx} / 100\n${DIMS.map((n, i) => `${n} ${vals[i]}`).join('、')}\n最適合的路：${ranked.slice(0, 3).map((p) => `${p.name}（適合程度 ${p.score}）`).join('、')}\n用文字和閱讀，讓專業的人多一點選擇權。\nhttps://www.billy4select.com/choice-diagnosis/`;
+      try { await navigator.clipboard.writeText(text); $('cd-copied').classList.remove('hidden'); } catch (e) { $('cd-copied').textContent = text; $('cd-copied').classList.remove('hidden'); }
+    });
+    $('cd-restart').addEventListener('click', () => {
+      answers.fill(null); $('cd-result').classList.add('hidden'); $('cd-copied').classList.add('hidden');
+      renderQuestions(); renderPreview(); window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    renderQuestions(); renderPreview(); calc();
+  </script>
+</MarketingLayout>
